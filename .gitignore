@@ -12,3 +12,15 @@
 /cad/out/
 /cad/.venv/
 /cad/**/__pycache__/
+
+# KiCad (hardware/): tool scratch, backups and per-user state
+/hardware/.work/
+/hardware/**/*-backups/
+/hardware/**/.history/
+/hardware/**/*.kicad_prl
+/hardware/**/fp-info-cache
+/hardware/**/~*.lck
+/hardware/**/_autosave-*
+/hardware/**/*-bak
+/hardware/**/output/
+/hardware/**/*.bak

@@ -1,0 +1,31 @@
+#!/usr/bin/env bash
+# Starts the pinned KiCad MCP server behind our allowlist (guard.ts). See hardware/README.md.
+set -euo pipefail
+
+# Don't go below 4.21.3: it stops project files choosing settings and executables.
+version=4.21.3
+# Freezes the dependencies too. Move it together with the version.
+exclude_newer=2026-11-21T00:00:00Z
+
+root="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
+work="$root/hardware/.work"
+mkdir -p "$work/tmp" "$work/out"
+
+# The Flatpak sees neither the host's /tmp nor uses KiCad's default socket path.
+export TMPDIR="$work/tmp"
+export KICAD_MCP_KICAD_CLI="$root/tools/kicad/kicad-cli"
+export KICAD_API_SOCKET="${KICAD_API_SOCKET:-ipc://$HOME/.var/app/org.kicad.KiCad/cache/tmp/kicad/api.sock}"
+export KICAD_MCP_WORKSPACE_ROOT="$root/hardware"
+export KICAD_MCP_OUTPUT_DIR="$work/out"
+
+# Read-only, local, no telemetry. Set explicitly, so a global config can't loosen it.
+export KICAD_MCP_OPERATING_MODE=readonly
+export KICAD_MCP_ENABLE_EXPERIMENTAL_TOOLS=false
+export KICAD_MCP_PROFILE=critic
+export KICAD_MCP_TRANSPORT=stdio
+export KICAD_MCP_TELEMETRY_ENABLED=false
+unset OTEL_EXPORTER_OTLP_ENDPOINT
+
+exec node "$root/tools/kicad/mcp-filter.ts" "$work/out" \
+  mise exec -C "$root" -- uvx --no-python-downloads --python 3.14 --no-build \
+  --exclude-newer "$exclude_newer" --from "kicad-mcp-pro==$version" kicad-mcp-pro "$@"

@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+# kicad-cli from the KiCad Flatpak, for tools that expect one executable.
+set -euo pipefail
+
+# The sandbox has its own /tmp: KiCad would report "Saved" and the file would be lost.
+for arg in "$@"; do
+  case "${arg#*=}" in
+    /tmp | /tmp/*)
+      echo "kicad-cli: the KiCad Flatpak can't see $arg; use a path under your home directory" >&2
+      exit 64
+      ;;
+  esac
+done
+
+exec flatpak run --command=kicad-cli org.kicad.KiCad "$@"

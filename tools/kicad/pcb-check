@@ -1,0 +1,35 @@
+#!/usr/bin/env bash
+# ERC and DRC for every KiCad project in hardware/, or in the directory given.
+set -euo pipefail
+
+root="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
+cli="$root/tools/kicad/kicad-cli"
+dir="$(realpath "${1:-$root/hardware}")"
+reports="$root/hardware/.work/reports"
+mkdir -p "$reports"
+
+mapfile -t projects < <(find "$dir" -name '.?*' -prune -o -name '*.kicad_pro' -print | sort)
+if [ "${#projects[@]}" -eq 0 ]; then
+  echo "no KiCad project in $dir yet"
+  exit 0
+fi
+
+status=0
+for pro in "${projects[@]}"; do
+  base="${pro%.kicad_pro}"
+  name="$(basename "$base")"
+  if [ -f "$base.kicad_sch" ]; then
+    echo "== $name: electrical rules"
+    "$cli" sch erc --exit-code-violations --format json -o "$reports/$name-erc.json" "$base.kicad_sch" || status=1
+  fi
+  # KiCad creates the board file with the project; it stays empty until layout starts.
+  if [ -f "$base.kicad_pcb" ] && grep -q '(footprint' "$base.kicad_pcb"; then
+    echo "== $name: design rules"
+    "$cli" pcb drc --schematic-parity --exit-code-violations --format json -o "$reports/$name-drc.json" "$base.kicad_pcb" || status=1
+  else
+    echo "== $name: design rules skipped, no footprints on the board yet"
+  fi
+done
+
+echo "reports: $reports"
+exit "$status"
