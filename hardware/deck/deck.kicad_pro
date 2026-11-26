@@ -303,7 +303,7 @@
   "schematic": {
     "annotate_start_num": 0,
     "annotation": {
-      "method": 0,
+      "method": 1,
       "sort_order": 0
     },
     "bom_export_filename": "${PROJECTNAME}.csv",
@@ -430,13 +430,77 @@
         "uuid": "2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5"
       }
     ],
-    "used_designators": "#FLG1,#PWR1-12,C1-3,D1,J1,L1,R1,SW1,U1",
+    "used_designators": "#FLG1,#PWR1-192,C1-48,D1-16,J1-16,L1-16,R1-16,SW1-16,U1-16",
     "variants": []
   },
   "sheets": [
     [
       "2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5",
       "deck"
+    ],
+    [
+      "286c3891-4630-4e00-87b1-1a0a452432f7",
+      "Key 1"
+    ],
+    [
+      "b76f635d-0198-4913-9959-5478a7ba1b75",
+      "Key 2"
+    ],
+    [
+      "ac574f2f-0556-4dbf-aa3e-cdc7e0a9a6fb",
+      "Key 3"
+    ],
+    [
+      "d760ad98-824c-4ac7-831e-e894207dda4a",
+      "Key 4"
+    ],
+    [
+      "16b4b04b-ccb2-4075-abd4-b43db371adc8",
+      "Key 5"
+    ],
+    [
+      "68adbed8-7647-41f3-8455-133eb6ca8d61",
+      "Key 6"
+    ],
+    [
+      "d6d56f3f-a50f-4df8-848c-500d1d70b9d5",
+      "Key 7"
+    ],
+    [
+      "5ec1ad35-85ca-4234-a510-27961c26fddd",
+      "Key 8"
+    ],
+    [
+      "081097a5-90db-4326-a0c6-97de3e5876cf",
+      "Key 9"
+    ],
+    [
+      "4054de71-815c-42ed-822e-dc3f08cc9411",
+      "Key 10"
+    ],
+    [
+      "37340df5-cd0c-452b-99ba-e355894da0bd",
+      "Key 11"
+    ],
+    [
+      "feaee568-470f-4f7b-8df0-1cd1d5a1bc35",
+      "Key 12"
+    ],
+    [
+      "423ac8cd-1090-4100-a4e7-3ebf3e2443fc",
+      "Key 13"
+    ],
+    [
+      "fcb7fec0-0d54-4742-a849-3c4811f98ad1",
+      "Key 14"
+    ],
+    [
+      "0fe70111-5f92-4bf7-bd3d-244e539dc2d7",
+      "Key 15"
+    ],
+    [
+      "028de450-de16-4cc1-8c7c-baa07e74e5ec",
+      "Key 16"
     ]
   ],
   "text_variables": {},
