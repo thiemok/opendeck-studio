@@ -3,10 +3,1290 @@
 	(generator "eeschema")
 	(generator_version "10.0")
 	(uuid "2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5")
-	(paper "A4")
+	(paper "A3")
 	(lib_symbols)
+	(label "DC_B"
+		(at 72.39 80.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "00f6f1fa-5424-42a9-b628-e90923ab079c")
+	)
+	(label "COL_1"
+		(at 140.97 77.47 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "063b72d7-765a-466d-981e-d1d8d448a5a0")
+	)
+	(label "COL_3"
+		(at 323.85 77.47 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "06c7e627-fc9d-4ca3-b139-64828952a8e1")
+	)
+	(label "SCLK_A"
+		(at 165.1 58.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "09179013-e269-4912-bee6-ffd768a38751")
+	)
+	(label "SCLK_B"
+		(at 255.27 82.55 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "09de3384-0e43-4631-a53c-e4fc7a75035c")
+	)
+	(label "BL_PWM"
+		(at 49.53 87.63 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0e8eee60-723a-4ba6-b26b-cc91d9a14b75")
+	)
+	(label "CS_8"
+		(at 393.7 63.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0f36407c-0911-405f-b3b5-9aea575cf686")
+	)
+	(label "CS_13"
+		(at 255.27 87.63 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0fa849da-24a9-4adf-9702-50105a93f5c3")
+	)
+	(label "DC_B"
+		(at 300.99 80.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "10898e0b-216b-4777-8ce4-9187847406d4")
+	)
+	(label "COL_3"
+		(at 325.12 53.34 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "10a2695c-c288-4b9a-b117-042de169b9c6")
+	)
+	(label "MOSI_B"
+		(at 392.43 85.09 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "117fb304-959e-4186-a001-4787fd23b353")
+	)
+	(label "ROW_1"
+		(at 187.96 55.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "12780efd-c088-4073-bc04-56aa58dc95a6")
+	)
+	(label "DC_B"
+		(at 392.43 80.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "178bd791-b0b0-4d65-86c6-6232d44ed91b")
+	)
+	(label "SCLK_B"
+		(at 300.99 82.55 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "17dc2687-12cb-4c7a-9f25-cbf51963055f")
+	)
+	(label "MOSI_A"
+		(at 347.98 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "19d10bc9-9e56-4404-ac16-1ce376e78fd0")
+	)
+	(label "SCLK_A"
+		(at 256.54 58.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1b6c2f4f-d260-4998-8b8b-632d3883b5ba")
+	)
+	(label "MOSI_A"
+		(at 210.82 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1ce7441b-abb3-4116-bfa7-0ed4b44a7744")
+	)
+	(label "RST"
+		(at 347.98 53.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1e244118-d2a8-4559-b633-31d350bae242")
+	)
+	(label "CS_15"
+		(at 346.71 87.63 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "23b9131c-7377-4e5f-8a77-4c5cd926aba8")
+	)
+	(label "MOSI_B"
+		(at 255.27 85.09 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "28a7d70e-ff39-4c61-a544-e33aade02688")
+	)
+	(label "RST"
+		(at 165.1 53.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2a6d61c1-d842-4534-ad94-673a85815d3e")
+	)
+	(label "DC_B"
+		(at 346.71 80.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2b59f80f-0191-4601-8a71-d6a38e6c0d65")
+	)
+	(label "ROW_3"
+		(at 186.69 80.01 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "2b679f54-8158-48aa-a057-6f07bb15d075")
+	)
+	(label "SCLK_B"
+		(at 209.55 82.55 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2c492c84-ea91-4cf6-addb-6b09b7607bfd")
+	)
+	(label "DC_B"
+		(at 163.83 80.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2c8d2603-e355-443b-86ea-251ce438e3ef")
+	)
+	(label "DC_B"
+		(at 255.27 80.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2debbcf7-2e8c-4b51-8084-4931f2cf6d1c")
+	)
+	(label "DC_A"
+		(at 393.7 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "35e48f53-deb8-4828-9132-ee12d6021830")
+	)
+	(label "BL_PWM"
+		(at 142.24 63.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3a825ed2-2db8-4e9a-88bb-625adc6aecad")
+	)
+	(label "ROW_2"
+		(at 232.41 80.01 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3c9a3d45-cc8c-4ff2-95fb-b523b74365f9")
+	)
+	(label "ROW_3"
+		(at 278.13 80.01 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3e0f79ba-456f-421e-aedc-903fc787b7d7")
+	)
+	(label "SCLK_B"
+		(at 72.39 82.55 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3ff12606-42ec-42ca-bde8-cfd09afc66cd")
+	)
+	(label "COL_2"
+		(at 232.41 77.47 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4175d3a9-5a44-4101-8b3e-239271db841a")
+	)
+	(label "CS_9"
+		(at 72.39 87.63 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "41f2226d-94e0-45d8-8a6b-ca1562fc701e")
+	)
+	(label "COL_0"
+		(at 49.53 77.47 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "45b3b4c3-92b3-4b58-8675-89e9fd8a7551")
+	)
+	(label "COL_0"
+		(at 95.25 77.47 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4815ba76-c335-42bd-b180-9ed0ddb7a1cd")
+	)
+	(label "RST"
+		(at 163.83 77.47 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4a043641-6b25-456f-8de6-b7ccfad874af")
+	)
+	(label "COL_0"
+		(at 50.8 53.34 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4b0ab2b0-2107-48b1-936f-72f56184c165")
+	)
+	(label "ROW_0"
+		(at 325.12 55.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4c689bb6-f3e6-4522-95e7-99f3fdfcc2ab")
+	)
+	(label "COL_0"
+		(at 96.52 53.34 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4d4bf5c7-0bec-4ae6-884a-71d70506e583")
+	)
+	(label "CS_14"
+		(at 300.99 87.63 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4df62cff-fec0-44aa-9a9b-1a1e40925b04")
+	)
+	(label "ROW_0"
+		(at 50.8 55.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4efdcf59-d2b0-45e2-99bc-89537f541895")
+	)
+	(label "RST"
+		(at 210.82 53.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "53c4a0e2-e718-41b4-a528-4783c338d172")
+	)
+	(label "SCLK_A"
+		(at 302.26 58.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "53f8a462-d312-490b-8580-b296467e9da0")
+	)
+	(label "MOSI_B"
+		(at 346.71 85.09 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "547e8a70-8ca7-4a93-a131-00395a88a6f3")
+	)
+	(label "DC_B"
+		(at 209.55 80.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "558cb6b7-3c31-4cda-b163-f45d6249f6df")
+	)
+	(label "CS_6"
+		(at 302.26 63.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "566711c6-f963-4b2d-b5dc-6dca9d721478")
+	)
+	(label "RST"
+		(at 393.7 53.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "583a24a3-c7b3-4b41-bb4b-78ca8e710840")
+	)
+	(label "BL_PWM"
+		(at 325.12 63.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "5b2256f0-5297-450e-8d8d-6aa21da17cc8")
+	)
+	(label "MOSI_B"
+		(at 209.55 85.09 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5da1fb4f-8404-4f90-bc14-eb22a98f42e9")
+	)
+	(label "BL_PWM"
+		(at 187.96 63.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "5f71d7b7-7dd3-4537-9f06-5423eaa21bdb")
+	)
+	(label "SCLK_A"
+		(at 347.98 58.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "632bc89c-6ad1-4b8e-a0df-9bf2d1f1b780")
+	)
+	(label "CS_1"
+		(at 73.66 63.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "634a31a8-ef9b-4194-952a-1f702517cf3f")
+	)
+	(label "SCLK_A"
+		(at 393.7 58.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "63aec7bc-2b70-4f09-a486-211fdcf17de6")
+	)
+	(label "MOSI_B"
+		(at 72.39 85.09 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6404108f-0460-436f-8a52-8331a474756a")
+	)
+	(label "CS_2"
+		(at 119.38 63.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "66fa748f-2c53-44ce-9665-2bcfc500f1fd")
+	)
+	(label "BL_PWM"
+		(at 140.97 87.63 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "69d7661b-1590-4727-81b6-3c578af87768")
+	)
+	(label "CS_3"
+		(at 165.1 63.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6f5115c9-d536-4d4c-97f1-1b9d9d647aa1")
+	)
+	(label "DC_B"
+		(at 118.11 80.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6f711825-2351-4249-aeba-65b830e9984b")
+	)
+	(label "BL_PWM"
+		(at 369.57 87.63 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "725988bc-f964-4feb-99b8-9c5e4a7941ac")
+	)
+	(label "ROW_3"
+		(at 95.25 80.01 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "75648837-77d8-4937-b9ea-9bf495e86f6d")
+	)
+	(label "BL_PWM"
+		(at 232.41 87.63 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "7a0d82d5-7a6c-4eeb-bae6-b3c5388ffcd2")
+	)
+	(label "COL_3"
+		(at 370.84 53.34 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "7c0d9730-af57-421d-9c1c-34deddd289ed")
+	)
+	(label "COL_2"
+		(at 233.68 53.34 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "7d67b061-64dd-4821-baa9-193277357668")
+	)
+	(label "MOSI_A"
+		(at 393.7 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7ee9a35d-a66a-49b3-bb17-db360e49d956")
+	)
+	(label "MOSI_B"
+		(at 300.99 85.09 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7f90cc30-efef-42fb-8fec-76918d2bc4ca")
+	)
+	(label "DC_A"
+		(at 256.54 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "80e1eb05-85ae-4c69-a9bb-1244f56c2f91")
+	)
+	(label "COL_1"
+		(at 187.96 53.34 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "814233a9-e26b-4690-80bb-3e2be345f1c6")
+	)
+	(label "RST"
+		(at 118.11 77.47 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "81bb0246-2e07-491e-98d1-3d4240c371d6")
+	)
+	(label "CS_12"
+		(at 209.55 87.63 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "869cd52f-54fa-42d1-b817-4c82d90f09b4")
+	)
+	(label "RST"
+		(at 256.54 53.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "89309638-3f0e-4399-a52f-37f38262fa9a")
+	)
+	(label "SCLK_B"
+		(at 163.83 82.55 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8bce39a3-c026-472a-8eef-1acde7c17af1")
+	)
+	(label "ROW_0"
+		(at 142.24 55.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8c692687-ff88-439d-ad20-fc705c266e00")
+	)
+	(label "ROW_2"
+		(at 49.53 80.01 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8ce6c9c9-953f-443d-bba0-60ef1954e2e3")
+	)
+	(label "SCLK_B"
+		(at 392.43 82.55 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8f0e6a5a-5d21-41cc-bbaf-3d09aef05c83")
+	)
+	(label "MOSI_A"
+		(at 256.54 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8fa697f4-6805-4597-be59-54e0699ed3d8")
+	)
+	(label "ROW_1"
+		(at 279.4 55.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "90d99bdb-02ab-49d9-b65f-79687bfa729f")
+	)
+	(label "SCLK_A"
+		(at 73.66 58.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "92759a1e-dcdc-48ee-8e2c-9dfe2c4ca5f8")
+	)
+	(label "CS_10"
+		(at 118.11 87.63 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "93625c2f-1d70-43fc-bfd0-9e50daec8cb9")
+	)
+	(label "DC_A"
+		(at 165.1 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "93d1c8c0-a48f-4ad8-8889-a928c17ca30e")
+	)
+	(label "BL_PWM"
+		(at 323.85 87.63 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "94f68169-9a86-4328-b9b1-0fef511c0eab")
+	)
+	(label "CS_7"
+		(at 347.98 63.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9a037b5b-e566-4d8e-bd2b-79405ebc92c5")
+	)
+	(label "MOSI_B"
+		(at 163.83 85.09 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9de63a6f-b4bd-4d45-b873-9988bf05b0e7")
+	)
+	(label "DC_A"
+		(at 73.66 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a05fdc9d-f3cb-4b3f-b526-a9dda9e36d16")
+	)
+	(label "BL_PWM"
+		(at 96.52 63.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a075ac50-c432-4f40-8b37-b109911abb66")
+	)
+	(label "MOSI_A"
+		(at 165.1 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a1f45b91-8d5b-40ea-85f0-8643b76d6434")
+	)
+	(label "COL_1"
+		(at 186.69 77.47 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a4269ad1-2050-4747-a26b-70329acc9e6f")
+	)
+	(label "SCLK_A"
+		(at 119.38 58.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a4c98841-e787-487a-aef9-dd629818ee8f")
+	)
+	(label "MOSI_A"
+		(at 73.66 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a5f22c40-928d-4ed1-b880-42cb33764641")
+	)
+	(label "DC_A"
+		(at 302.26 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a69c3a1c-61e4-4791-82af-1b4e2985a221")
+	)
+	(label "ROW_2"
+		(at 140.97 80.01 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a7b7cafc-7330-4e1c-a4c4-e29071eb79f3")
+	)
+	(label "RST"
+		(at 72.39 77.47 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a8ee4666-72f1-476e-b9af-4777c606baa4")
+	)
+	(label "MOSI_A"
+		(at 302.26 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a945554a-1613-4743-9d22-7ff48554575d")
+	)
+	(label "RST"
+		(at 209.55 77.47 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ab3b9af6-0b8f-4b9b-8fb9-ba2626beed19")
+	)
+	(label "MOSI_B"
+		(at 118.11 85.09 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ad1e391a-9ada-4546-96cc-4170da2c91e7")
+	)
+	(label "BL_PWM"
+		(at 95.25 87.63 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ae15cb07-8e7d-4c39-b687-5c8bf1237381")
+	)
+	(label "RST"
+		(at 302.26 53.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b135f779-1a13-43f2-a6c4-d58991974441")
+	)
+	(label "BL_PWM"
+		(at 50.8 63.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b1f1a187-96ba-46f3-a367-c376e27eede7")
+	)
+	(label "COL_2"
+		(at 278.13 77.47 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b32ea658-f5f1-48a2-9036-f272f192a1b8")
+	)
+	(label "ROW_1"
+		(at 96.52 55.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b3402a3c-98e2-4dd7-8f2b-c442fbdb488d")
+	)
+	(label "MOSI_A"
+		(at 119.38 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b60eedef-aefb-4410-9c4f-02e6d9b2c58d")
+	)
+	(label "RST"
+		(at 392.43 77.47 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "be22539a-b328-42d1-ad74-0205dbf35fcc")
+	)
+	(label "BL_PWM"
+		(at 370.84 63.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c40ffbb4-b265-4d3c-884c-4379e7ab7f58")
+	)
+	(label "BL_PWM"
+		(at 186.69 87.63 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c44290e3-fddf-4e71-8e93-f5148807b736")
+	)
+	(label "CS_11"
+		(at 163.83 87.63 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c4ff0640-416f-4b54-b981-505ea47198c0")
+	)
+	(label "SCLK_B"
+		(at 346.71 82.55 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ccfae017-9c91-4e9b-8272-ec58c0e125b6")
+	)
+	(label "COL_1"
+		(at 142.24 53.34 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d0d3b9ee-6edb-4f71-a270-c0410791bda9")
+	)
+	(label "CS_5"
+		(at 256.54 63.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d1232c57-27a0-4b8f-af27-d7c8f49dfc09")
+	)
+	(label "BL_PWM"
+		(at 233.68 63.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d859426a-e4e8-4ff2-86ec-45da5adfa006")
+	)
+	(label "COL_3"
+		(at 369.57 77.47 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d98c94a8-2dc8-4955-b6f7-f0071f327eb3")
+	)
+	(label "ROW_2"
+		(at 323.85 80.01 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d9d2cea3-aced-4eca-b0dc-3488103c45ba")
+	)
+	(label "ROW_3"
+		(at 369.57 80.01 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d9df3804-bbb0-4dcf-a6d0-538d57b565cf")
+	)
+	(label "RST"
+		(at 73.66 53.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "dd665bca-1df0-44ba-affd-823a38f69c58")
+	)
+	(label "BL_PWM"
+		(at 279.4 63.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "decfb010-1594-4168-b5f8-f932b443fa35")
+	)
+	(label "DC_A"
+		(at 119.38 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "dfab9ac9-0b82-420f-94f9-4ccf7e4ab4bb")
+	)
+	(label "SCLK_A"
+		(at 210.82 58.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "dfcfd251-c45e-4c78-9bda-fa6a5b26ebcd")
+	)
+	(label "SCLK_B"
+		(at 118.11 82.55 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "dfde7f18-2fe4-41d8-8be9-6b54f953f283")
+	)
+	(label "RST"
+		(at 300.99 77.47 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e04d0779-cc4e-4de7-a300-dfa4068a4b49")
+	)
+	(label "CS_16"
+		(at 392.43 87.63 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e0a3904d-8100-4f86-b4c1-f5742f3027af")
+	)
+	(label "ROW_1"
+		(at 370.84 55.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e19806c2-fd96-4daf-adb7-6a1b8b48fa96")
+	)
+	(label "CS_4"
+		(at 210.82 63.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e2f0de3f-a464-4126-bd37-48c3befa51ba")
+	)
+	(label "DC_A"
+		(at 210.82 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e2fbbc2d-f62f-44ae-b7b2-aeaa52dbd099")
+	)
+	(label "RST"
+		(at 346.71 77.47 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e87dafeb-902d-47ac-8d83-d8e08a5c71a2")
+	)
+	(label "DC_A"
+		(at 347.98 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e9f2fef6-6de8-4d33-89e1-c821e03a2b4f")
+	)
+	(label "BL_PWM"
+		(at 278.13 87.63 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ea5d8597-7c0b-48f6-ba1a-264f76920a6e")
+	)
+	(label "RST"
+		(at 255.27 77.47 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ed577552-3bc7-4e9f-9ab5-29e444b7f0ef")
+	)
+	(label "ROW_0"
+		(at 233.68 55.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f80d95c2-d64f-47ae-ac85-b95d715c6ae7")
+	)
+	(label "COL_2"
+		(at 279.4 53.34 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f9a172a5-6fee-4dfc-af27-652424d4bb22")
+	)
+	(label "RST"
+		(at 119.38 53.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fa68b5cc-55f9-42ce-a353-24fcda6a9cf1")
+	)
 	(sheet
-		(at 255.27 63.5)
+		(at 369.57 74.93)
 		(size 22.86 13.97)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -22,7 +1302,7 @@
 		)
 		(uuid "028de450-de16-4cc1-8c7c-baa07e74e5ec")
 		(property "Sheetname" "Key 16"
-			(at 255.27 62.7884 0)
+			(at 369.57 74.2184 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -33,7 +1313,7 @@
 			)
 		)
 		(property "Sheetfile" "key.kicad_sch"
-			(at 255.27 78.0546 0)
+			(at 369.57 89.4846 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -44,7 +1324,7 @@
 			)
 		)
 		(pin "ROW" passive
-			(at 255.27 68.58 180)
+			(at 369.57 80.01 180)
 			(uuid "6627bdf1-7faa-4552-932f-aee8d73ebad7")
 			(effects
 				(font
@@ -54,7 +1334,7 @@
 			)
 		)
 		(pin "BL_PWM" input
-			(at 255.27 76.2 180)
+			(at 369.57 87.63 180)
 			(uuid "8a8e018d-83db-48e0-9356-144212313578")
 			(effects
 				(font
@@ -64,7 +1344,7 @@
 			)
 		)
 		(pin "DC" input
-			(at 278.13 68.58 0)
+			(at 392.43 80.01 0)
 			(uuid "bd4aebcd-a3f6-4c6a-99d8-b8f883a62b59")
 			(effects
 				(font
@@ -74,7 +1354,7 @@
 			)
 		)
 		(pin "COL" passive
-			(at 255.27 66.04 180)
+			(at 369.57 77.47 180)
 			(uuid "137cd575-e1b9-429b-bd53-e32cdb904aca")
 			(effects
 				(font
@@ -84,7 +1364,7 @@
 			)
 		)
 		(pin "SCLK" input
-			(at 278.13 71.12 0)
+			(at 392.43 82.55 0)
 			(uuid "d3970b2b-a3bc-4a8a-a0dd-811990978c46")
 			(effects
 				(font
@@ -94,7 +1374,7 @@
 			)
 		)
 		(pin "MOSI" input
-			(at 278.13 73.66 0)
+			(at 392.43 85.09 0)
 			(uuid "9a4f4f6f-7513-4a21-8429-cdcadac8724d")
 			(effects
 				(font
@@ -104,7 +1384,7 @@
 			)
 		)
 		(pin "CS" input
-			(at 278.13 76.2 0)
+			(at 392.43 87.63 0)
 			(uuid "896f20c6-38cb-48bf-9683-f385ca9e1f1e")
 			(effects
 				(font
@@ -114,7 +1394,7 @@
 			)
 		)
 		(pin "RST" input
-			(at 278.13 66.04 0)
+			(at 392.43 77.47 0)
 			(uuid "334803b9-1929-4b7d-a514-93054e0f09fa")
 			(effects
 				(font
@@ -132,7 +1412,7 @@
 		)
 	)
 	(sheet
-		(at 24.13 63.5)
+		(at 49.53 74.93)
 		(size 22.86 13.97)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -148,7 +1428,7 @@
 		)
 		(uuid "081097a5-90db-4326-a0c6-97de3e5876cf")
 		(property "Sheetname" "Key 9"
-			(at 24.13 62.7884 0)
+			(at 49.53 74.2184 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -159,7 +1439,7 @@
 			)
 		)
 		(property "Sheetfile" "key.kicad_sch"
-			(at 24.13 78.0546 0)
+			(at 49.53 89.4846 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -170,7 +1450,7 @@
 			)
 		)
 		(pin "ROW" passive
-			(at 24.13 68.58 180)
+			(at 49.53 80.01 180)
 			(uuid "7e22a994-0250-4f95-b929-befbe31294a2")
 			(effects
 				(font
@@ -180,7 +1460,7 @@
 			)
 		)
 		(pin "BL_PWM" input
-			(at 24.13 76.2 180)
+			(at 49.53 87.63 180)
 			(uuid "a99ecfef-4774-4d7e-8b05-fbf62631bdfa")
 			(effects
 				(font
@@ -190,7 +1470,7 @@
 			)
 		)
 		(pin "DC" input
-			(at 46.99 68.58 0)
+			(at 72.39 80.01 0)
 			(uuid "9bfa369f-ece2-491f-a0ff-72326642b2e9")
 			(effects
 				(font
@@ -200,7 +1480,7 @@
 			)
 		)
 		(pin "COL" passive
-			(at 24.13 66.04 180)
+			(at 49.53 77.47 180)
 			(uuid "cf5d4e86-0c4d-4434-bbab-51dc4a1195ee")
 			(effects
 				(font
@@ -210,7 +1490,7 @@
 			)
 		)
 		(pin "SCLK" input
-			(at 46.99 71.12 0)
+			(at 72.39 82.55 0)
 			(uuid "fc81602b-ddf9-40d1-aa5a-386b3ac6cd3f")
 			(effects
 				(font
@@ -220,7 +1500,7 @@
 			)
 		)
 		(pin "MOSI" input
-			(at 46.99 73.66 0)
+			(at 72.39 85.09 0)
 			(uuid "3e97f305-3202-4a63-9044-b99154fc8758")
 			(effects
 				(font
@@ -230,7 +1510,7 @@
 			)
 		)
 		(pin "CS" input
-			(at 46.99 76.2 0)
+			(at 72.39 87.63 0)
 			(uuid "287b8c1e-9721-4135-9776-a381de75e7c7")
 			(effects
 				(font
@@ -240,7 +1520,7 @@
 			)
 		)
 		(pin "RST" input
-			(at 46.99 66.04 0)
+			(at 72.39 77.47 0)
 			(uuid "252617ce-6985-4cb9-81e2-b472d8827bb1")
 			(effects
 				(font
@@ -258,7 +1538,7 @@
 		)
 	)
 	(sheet
-		(at 224.79 63.5)
+		(at 323.85 74.93)
 		(size 22.86 13.97)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -274,7 +1554,7 @@
 		)
 		(uuid "0fe70111-5f92-4bf7-bd3d-244e539dc2d7")
 		(property "Sheetname" "Key 15"
-			(at 224.79 62.7884 0)
+			(at 323.85 74.2184 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -285,7 +1565,7 @@
 			)
 		)
 		(property "Sheetfile" "key.kicad_sch"
-			(at 224.79 78.0546 0)
+			(at 323.85 89.4846 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -296,7 +1576,7 @@
 			)
 		)
 		(pin "ROW" passive
-			(at 224.79 68.58 180)
+			(at 323.85 80.01 180)
 			(uuid "23522878-d22f-4506-852c-117851248c5f")
 			(effects
 				(font
@@ -306,7 +1586,7 @@
 			)
 		)
 		(pin "BL_PWM" input
-			(at 224.79 76.2 180)
+			(at 323.85 87.63 180)
 			(uuid "8431697f-93c5-48bb-b712-e187b40fa6eb")
 			(effects
 				(font
@@ -316,7 +1596,7 @@
 			)
 		)
 		(pin "DC" input
-			(at 247.65 68.58 0)
+			(at 346.71 80.01 0)
 			(uuid "376bab0e-98b8-4175-9e6c-37121cd66558")
 			(effects
 				(font
@@ -326,7 +1606,7 @@
 			)
 		)
 		(pin "COL" passive
-			(at 224.79 66.04 180)
+			(at 323.85 77.47 180)
 			(uuid "423505b6-e641-4165-b452-e97b4263fdbe")
 			(effects
 				(font
@@ -336,7 +1616,7 @@
 			)
 		)
 		(pin "SCLK" input
-			(at 247.65 71.12 0)
+			(at 346.71 82.55 0)
 			(uuid "f6eb63d4-e1dc-4859-9ced-b20529f1d0ad")
 			(effects
 				(font
@@ -346,7 +1626,7 @@
 			)
 		)
 		(pin "MOSI" input
-			(at 247.65 73.66 0)
+			(at 346.71 85.09 0)
 			(uuid "fb8d599e-c4d5-406d-9586-83dec6fadc7b")
 			(effects
 				(font
@@ -356,7 +1636,7 @@
 			)
 		)
 		(pin "CS" input
-			(at 247.65 76.2 0)
+			(at 346.71 87.63 0)
 			(uuid "731e3b47-d7a7-4469-a406-bf95404115a2")
 			(effects
 				(font
@@ -366,7 +1646,7 @@
 			)
 		)
 		(pin "RST" input
-			(at 247.65 66.04 0)
+			(at 346.71 77.47 0)
 			(uuid "fc65e877-f609-414d-aab4-3e663b0833dc")
 			(effects
 				(font
@@ -384,7 +1664,7 @@
 		)
 	)
 	(sheet
-		(at 162.56 36.83)
+		(at 233.68 50.8)
 		(size 22.86 13.97)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -400,7 +1680,7 @@
 		)
 		(uuid "16b4b04b-ccb2-4075-abd4-b43db371adc8")
 		(property "Sheetname" "Key 5"
-			(at 162.56 36.1184 0)
+			(at 233.68 50.0884 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -411,7 +1691,7 @@
 			)
 		)
 		(property "Sheetfile" "key.kicad_sch"
-			(at 162.56 51.3846 0)
+			(at 233.68 65.3546 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -422,7 +1702,7 @@
 			)
 		)
 		(pin "ROW" passive
-			(at 162.56 41.91 180)
+			(at 233.68 55.88 180)
 			(uuid "35d19792-640a-44c2-ba35-0a208aecf67f")
 			(effects
 				(font
@@ -432,7 +1712,7 @@
 			)
 		)
 		(pin "BL_PWM" input
-			(at 162.56 49.53 180)
+			(at 233.68 63.5 180)
 			(uuid "053f0eea-73d1-4521-839a-6d2013064b92")
 			(effects
 				(font
@@ -442,7 +1722,7 @@
 			)
 		)
 		(pin "DC" input
-			(at 185.42 41.91 0)
+			(at 256.54 55.88 0)
 			(uuid "cee8e16e-b8c3-48d3-9bb4-7453fb5e18d8")
 			(effects
 				(font
@@ -452,7 +1732,7 @@
 			)
 		)
 		(pin "COL" passive
-			(at 162.56 39.37 180)
+			(at 233.68 53.34 180)
 			(uuid "d68e6c82-f380-4c2d-b075-2ffee0befec1")
 			(effects
 				(font
@@ -462,7 +1742,7 @@
 			)
 		)
 		(pin "SCLK" input
-			(at 185.42 44.45 0)
+			(at 256.54 58.42 0)
 			(uuid "311fe73d-ee0e-442c-ac94-59b827a4a2af")
 			(effects
 				(font
@@ -472,7 +1752,7 @@
 			)
 		)
 		(pin "MOSI" input
-			(at 185.42 46.99 0)
+			(at 256.54 60.96 0)
 			(uuid "f446b306-8f0e-4ad7-aaac-851b7ee3783a")
 			(effects
 				(font
@@ -482,7 +1762,7 @@
 			)
 		)
 		(pin "CS" input
-			(at 185.42 49.53 0)
+			(at 256.54 63.5 0)
 			(uuid "ab6b9ce7-b30f-4c54-89b6-6fd40666edf6")
 			(effects
 				(font
@@ -492,7 +1772,7 @@
 			)
 		)
 		(pin "RST" input
-			(at 185.42 39.37 0)
+			(at 256.54 53.34 0)
 			(uuid "6565499e-1fd9-4f2b-b773-37b70ce1e212")
 			(effects
 				(font
@@ -510,7 +1790,7 @@
 		)
 	)
 	(sheet
-		(at 24.13 36.83)
+		(at 50.8 50.8)
 		(size 22.86 13.97)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -526,7 +1806,7 @@
 		)
 		(uuid "286c3891-4630-4e00-87b1-1a0a452432f7")
 		(property "Sheetname" "Key 1"
-			(at 24.13 36.1184 0)
+			(at 50.8 50.0884 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -537,7 +1817,7 @@
 			)
 		)
 		(property "Sheetfile" "key.kicad_sch"
-			(at 24.13 51.3846 0)
+			(at 50.8 65.3546 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -548,7 +1828,7 @@
 			)
 		)
 		(pin "ROW" passive
-			(at 24.13 41.91 180)
+			(at 50.8 55.88 180)
 			(uuid "ec45feab-85cf-4661-bb7c-b0eb1646b480")
 			(effects
 				(font
@@ -558,7 +1838,7 @@
 			)
 		)
 		(pin "BL_PWM" input
-			(at 24.13 49.53 180)
+			(at 50.8 63.5 180)
 			(uuid "7fb5ec48-1779-4442-8ca9-aba38ef22be9")
 			(effects
 				(font
@@ -568,7 +1848,7 @@
 			)
 		)
 		(pin "DC" input
-			(at 46.99 41.91 0)
+			(at 73.66 55.88 0)
 			(uuid "5f1d46e9-900b-469a-8a98-7eb6a25aa0be")
 			(effects
 				(font
@@ -578,7 +1858,7 @@
 			)
 		)
 		(pin "COL" passive
-			(at 24.13 39.37 180)
+			(at 50.8 53.34 180)
 			(uuid "62827e8e-758a-4c75-b2e7-ae12e04c6a59")
 			(effects
 				(font
@@ -588,7 +1868,7 @@
 			)
 		)
 		(pin "SCLK" input
-			(at 46.99 44.45 0)
+			(at 73.66 58.42 0)
 			(uuid "bd68f64e-4b61-447f-9638-c50c2e5d4643")
 			(effects
 				(font
@@ -598,7 +1878,7 @@
 			)
 		)
 		(pin "MOSI" input
-			(at 46.99 46.99 0)
+			(at 73.66 60.96 0)
 			(uuid "3b84f41d-bc20-4b45-a19c-fd30752f6c23")
 			(effects
 				(font
@@ -608,7 +1888,7 @@
 			)
 		)
 		(pin "CS" input
-			(at 46.99 49.53 0)
+			(at 73.66 63.5 0)
 			(uuid "4d97c57a-d59b-476c-bf89-d8d694cf4b06")
 			(effects
 				(font
@@ -618,7 +1898,7 @@
 			)
 		)
 		(pin "RST" input
-			(at 46.99 39.37 0)
+			(at 73.66 53.34 0)
 			(uuid "1ad3f232-b6a3-42e3-ba8c-3510571309be")
 			(effects
 				(font
@@ -636,7 +1916,7 @@
 		)
 	)
 	(sheet
-		(at 86.36 63.5)
+		(at 140.97 74.93)
 		(size 22.86 13.97)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -652,7 +1932,7 @@
 		)
 		(uuid "37340df5-cd0c-452b-99ba-e355894da0bd")
 		(property "Sheetname" "Key 11"
-			(at 86.36 62.7884 0)
+			(at 140.97 74.2184 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -663,7 +1943,7 @@
 			)
 		)
 		(property "Sheetfile" "key.kicad_sch"
-			(at 86.36 78.0546 0)
+			(at 140.97 89.4846 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -674,7 +1954,7 @@
 			)
 		)
 		(pin "ROW" passive
-			(at 86.36 68.58 180)
+			(at 140.97 80.01 180)
 			(uuid "60ec531d-cfe5-4725-9521-9140aaaa1488")
 			(effects
 				(font
@@ -684,7 +1964,7 @@
 			)
 		)
 		(pin "BL_PWM" input
-			(at 86.36 76.2 180)
+			(at 140.97 87.63 180)
 			(uuid "254bfbe4-76b6-4d39-9573-ad88b52950b3")
 			(effects
 				(font
@@ -694,7 +1974,7 @@
 			)
 		)
 		(pin "DC" input
-			(at 109.22 68.58 0)
+			(at 163.83 80.01 0)
 			(uuid "b25d4de7-7a6d-48dd-9e34-892c676b6364")
 			(effects
 				(font
@@ -704,7 +1984,7 @@
 			)
 		)
 		(pin "COL" passive
-			(at 86.36 66.04 180)
+			(at 140.97 77.47 180)
 			(uuid "db19c0aa-e9a3-4866-887e-61614925b4fe")
 			(effects
 				(font
@@ -714,7 +1994,7 @@
 			)
 		)
 		(pin "SCLK" input
-			(at 109.22 71.12 0)
+			(at 163.83 82.55 0)
 			(uuid "56479ef2-81b8-406c-bc79-e9a866251ea2")
 			(effects
 				(font
@@ -724,7 +2004,7 @@
 			)
 		)
 		(pin "MOSI" input
-			(at 109.22 73.66 0)
+			(at 163.83 85.09 0)
 			(uuid "0d995aba-829a-4668-a62a-a0c046dda771")
 			(effects
 				(font
@@ -734,7 +2014,7 @@
 			)
 		)
 		(pin "CS" input
-			(at 109.22 76.2 0)
+			(at 163.83 87.63 0)
 			(uuid "3af1b7ec-60d3-40db-948f-28ca64d12176")
 			(effects
 				(font
@@ -744,7 +2024,7 @@
 			)
 		)
 		(pin "RST" input
-			(at 109.22 66.04 0)
+			(at 163.83 77.47 0)
 			(uuid "54dfc7c5-dbc7-4593-a7ce-fb232781ca6a")
 			(effects
 				(font
@@ -762,7 +2042,7 @@
 		)
 	)
 	(sheet
-		(at 55.88 63.5)
+		(at 95.25 74.93)
 		(size 22.86 13.97)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -778,7 +2058,7 @@
 		)
 		(uuid "4054de71-815c-42ed-822e-dc3f08cc9411")
 		(property "Sheetname" "Key 10"
-			(at 55.88 62.7884 0)
+			(at 95.25 74.2184 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -789,7 +2069,7 @@
 			)
 		)
 		(property "Sheetfile" "key.kicad_sch"
-			(at 55.88 78.0546 0)
+			(at 95.25 89.4846 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -800,7 +2080,7 @@
 			)
 		)
 		(pin "ROW" passive
-			(at 55.88 68.58 180)
+			(at 95.25 80.01 180)
 			(uuid "50bedf80-adc0-4493-8ac0-80f599d022a8")
 			(effects
 				(font
@@ -810,7 +2090,7 @@
 			)
 		)
 		(pin "BL_PWM" input
-			(at 55.88 76.2 180)
+			(at 95.25 87.63 180)
 			(uuid "4840062a-10cb-420c-ac15-9d094a3edeab")
 			(effects
 				(font
@@ -820,7 +2100,7 @@
 			)
 		)
 		(pin "DC" input
-			(at 78.74 68.58 0)
+			(at 118.11 80.01 0)
 			(uuid "185715e1-8c92-4955-8d50-95f0cffc6e45")
 			(effects
 				(font
@@ -830,7 +2110,7 @@
 			)
 		)
 		(pin "COL" passive
-			(at 55.88 66.04 180)
+			(at 95.25 77.47 180)
 			(uuid "cf3c384f-825c-4ae2-a97a-29830fe3e0a6")
 			(effects
 				(font
@@ -840,7 +2120,7 @@
 			)
 		)
 		(pin "SCLK" input
-			(at 78.74 71.12 0)
+			(at 118.11 82.55 0)
 			(uuid "03a521eb-8c71-461e-ba94-699dce701806")
 			(effects
 				(font
@@ -850,7 +2130,7 @@
 			)
 		)
 		(pin "MOSI" input
-			(at 78.74 73.66 0)
+			(at 118.11 85.09 0)
 			(uuid "8d0b2981-84df-4621-b681-5fff4a39e851")
 			(effects
 				(font
@@ -860,7 +2140,7 @@
 			)
 		)
 		(pin "CS" input
-			(at 78.74 76.2 0)
+			(at 118.11 87.63 0)
 			(uuid "e5e683ff-a0a9-4778-a3bb-b1006314500c")
 			(effects
 				(font
@@ -870,7 +2150,7 @@
 			)
 		)
 		(pin "RST" input
-			(at 78.74 66.04 0)
+			(at 118.11 77.47 0)
 			(uuid "0a113996-1d12-46b3-a3c6-b5624d8bed63")
 			(effects
 				(font
@@ -888,7 +2168,7 @@
 		)
 	)
 	(sheet
-		(at 162.56 63.5)
+		(at 232.41 74.93)
 		(size 22.86 13.97)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -904,7 +2184,7 @@
 		)
 		(uuid "423ac8cd-1090-4100-a4e7-3ebf3e2443fc")
 		(property "Sheetname" "Key 13"
-			(at 162.56 62.7884 0)
+			(at 232.41 74.2184 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -915,7 +2195,7 @@
 			)
 		)
 		(property "Sheetfile" "key.kicad_sch"
-			(at 162.56 78.0546 0)
+			(at 232.41 89.4846 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -926,7 +2206,7 @@
 			)
 		)
 		(pin "ROW" passive
-			(at 162.56 68.58 180)
+			(at 232.41 80.01 180)
 			(uuid "dbed293f-ce0f-4557-b0ed-cfba0528674a")
 			(effects
 				(font
@@ -936,7 +2216,7 @@
 			)
 		)
 		(pin "BL_PWM" input
-			(at 162.56 76.2 180)
+			(at 232.41 87.63 180)
 			(uuid "7f7638cc-e997-4ba9-8829-f20ae72688eb")
 			(effects
 				(font
@@ -946,7 +2226,7 @@
 			)
 		)
 		(pin "DC" input
-			(at 185.42 68.58 0)
+			(at 255.27 80.01 0)
 			(uuid "344ceeed-8446-41e9-97ec-e2d7c8250738")
 			(effects
 				(font
@@ -956,7 +2236,7 @@
 			)
 		)
 		(pin "COL" passive
-			(at 162.56 66.04 180)
+			(at 232.41 77.47 180)
 			(uuid "4b2d034f-474f-4188-bf0d-535ba2c4cee0")
 			(effects
 				(font
@@ -966,7 +2246,7 @@
 			)
 		)
 		(pin "SCLK" input
-			(at 185.42 71.12 0)
+			(at 255.27 82.55 0)
 			(uuid "80bf24cf-ca09-46a7-9b37-307e73bfd76b")
 			(effects
 				(font
@@ -976,7 +2256,7 @@
 			)
 		)
 		(pin "MOSI" input
-			(at 185.42 73.66 0)
+			(at 255.27 85.09 0)
 			(uuid "616e7c2e-b259-4853-9aae-e79a802f3d18")
 			(effects
 				(font
@@ -986,7 +2266,7 @@
 			)
 		)
 		(pin "CS" input
-			(at 185.42 76.2 0)
+			(at 255.27 87.63 0)
 			(uuid "8022e1c2-f91d-4ec4-8de4-258d185e6608")
 			(effects
 				(font
@@ -996,7 +2276,7 @@
 			)
 		)
 		(pin "RST" input
-			(at 185.42 66.04 0)
+			(at 255.27 77.47 0)
 			(uuid "c08a6017-0c93-4f28-b068-0f476f4efcd0")
 			(effects
 				(font
@@ -1014,7 +2294,7 @@
 		)
 	)
 	(sheet
-		(at 255.27 36.83)
+		(at 370.84 50.8)
 		(size 22.86 13.97)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1030,7 +2310,7 @@
 		)
 		(uuid "5ec1ad35-85ca-4234-a510-27961c26fddd")
 		(property "Sheetname" "Key 8"
-			(at 255.27 36.1184 0)
+			(at 370.84 50.0884 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1041,7 +2321,7 @@
 			)
 		)
 		(property "Sheetfile" "key.kicad_sch"
-			(at 255.27 51.3846 0)
+			(at 370.84 65.3546 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1052,7 +2332,7 @@
 			)
 		)
 		(pin "ROW" passive
-			(at 255.27 41.91 180)
+			(at 370.84 55.88 180)
 			(uuid "7f0bed6a-159b-4185-8fd7-6a6209ae239b")
 			(effects
 				(font
@@ -1062,7 +2342,7 @@
 			)
 		)
 		(pin "BL_PWM" input
-			(at 255.27 49.53 180)
+			(at 370.84 63.5 180)
 			(uuid "6620fc5f-2f12-493e-998a-7c8bf34a82f0")
 			(effects
 				(font
@@ -1072,7 +2352,7 @@
 			)
 		)
 		(pin "DC" input
-			(at 278.13 41.91 0)
+			(at 393.7 55.88 0)
 			(uuid "a47bb4df-c5e0-473d-acbd-1556bb730f1b")
 			(effects
 				(font
@@ -1082,7 +2362,7 @@
 			)
 		)
 		(pin "COL" passive
-			(at 255.27 39.37 180)
+			(at 370.84 53.34 180)
 			(uuid "80fcb130-baa0-4aab-958c-d8d2e011bc07")
 			(effects
 				(font
@@ -1092,7 +2372,7 @@
 			)
 		)
 		(pin "SCLK" input
-			(at 278.13 44.45 0)
+			(at 393.7 58.42 0)
 			(uuid "9a13f277-a5c5-40c4-a07f-9ac0fa18b16a")
 			(effects
 				(font
@@ -1102,7 +2382,7 @@
 			)
 		)
 		(pin "MOSI" input
-			(at 278.13 46.99 0)
+			(at 393.7 60.96 0)
 			(uuid "f81b3265-d0a9-4ca6-92d6-0836b735eb50")
 			(effects
 				(font
@@ -1112,7 +2392,7 @@
 			)
 		)
 		(pin "CS" input
-			(at 278.13 49.53 0)
+			(at 393.7 63.5 0)
 			(uuid "9444caa1-ae14-4506-a793-d0bba2ae1dd5")
 			(effects
 				(font
@@ -1122,7 +2402,7 @@
 			)
 		)
 		(pin "RST" input
-			(at 278.13 39.37 0)
+			(at 393.7 53.34 0)
 			(uuid "09e5bf5a-d65a-44e5-95a4-56ac92b63ac3")
 			(effects
 				(font
@@ -1140,7 +2420,7 @@
 		)
 	)
 	(sheet
-		(at 194.31 36.83)
+		(at 279.4 50.8)
 		(size 22.86 13.97)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1156,7 +2436,7 @@
 		)
 		(uuid "68adbed8-7647-41f3-8455-133eb6ca8d61")
 		(property "Sheetname" "Key 6"
-			(at 194.31 36.1184 0)
+			(at 279.4 50.0884 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1167,7 +2447,7 @@
 			)
 		)
 		(property "Sheetfile" "key.kicad_sch"
-			(at 194.31 51.3846 0)
+			(at 279.4 65.3546 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1178,7 +2458,7 @@
 			)
 		)
 		(pin "ROW" passive
-			(at 194.31 41.91 180)
+			(at 279.4 55.88 180)
 			(uuid "e714f2d9-21e9-4cd5-a41a-42a08f88b983")
 			(effects
 				(font
@@ -1188,7 +2468,7 @@
 			)
 		)
 		(pin "BL_PWM" input
-			(at 194.31 49.53 180)
+			(at 279.4 63.5 180)
 			(uuid "775df8de-f635-4815-89dd-261a71443835")
 			(effects
 				(font
@@ -1198,7 +2478,7 @@
 			)
 		)
 		(pin "DC" input
-			(at 217.17 41.91 0)
+			(at 302.26 55.88 0)
 			(uuid "a03be7ca-9aa1-4bb1-b1ff-b2f44e09ea11")
 			(effects
 				(font
@@ -1208,7 +2488,7 @@
 			)
 		)
 		(pin "COL" passive
-			(at 194.31 39.37 180)
+			(at 279.4 53.34 180)
 			(uuid "6ccd36fc-6496-4604-97be-43409a9ff34b")
 			(effects
 				(font
@@ -1218,7 +2498,7 @@
 			)
 		)
 		(pin "SCLK" input
-			(at 217.17 44.45 0)
+			(at 302.26 58.42 0)
 			(uuid "9aeacf10-6f52-4d0d-8fad-edaeaa80e96d")
 			(effects
 				(font
@@ -1228,7 +2508,7 @@
 			)
 		)
 		(pin "MOSI" input
-			(at 217.17 46.99 0)
+			(at 302.26 60.96 0)
 			(uuid "6cd874d7-10d3-4f3a-9448-9aac5f856b0e")
 			(effects
 				(font
@@ -1238,7 +2518,7 @@
 			)
 		)
 		(pin "CS" input
-			(at 217.17 49.53 0)
+			(at 302.26 63.5 0)
 			(uuid "ea928774-58bc-4a21-85e6-c9f4962643d5")
 			(effects
 				(font
@@ -1248,7 +2528,7 @@
 			)
 		)
 		(pin "RST" input
-			(at 217.17 39.37 0)
+			(at 302.26 53.34 0)
 			(uuid "cb66a65c-043f-457e-9704-14a54dc2bb27")
 			(effects
 				(font
@@ -1266,7 +2546,7 @@
 		)
 	)
 	(sheet
-		(at 86.36 36.83)
+		(at 142.24 50.8)
 		(size 22.86 13.97)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1282,7 +2562,7 @@
 		)
 		(uuid "ac574f2f-0556-4dbf-aa3e-cdc7e0a9a6fb")
 		(property "Sheetname" "Key 3"
-			(at 86.36 36.1184 0)
+			(at 142.24 50.0884 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1293,7 +2573,7 @@
 			)
 		)
 		(property "Sheetfile" "key.kicad_sch"
-			(at 86.36 51.3846 0)
+			(at 142.24 65.3546 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1304,7 +2584,7 @@
 			)
 		)
 		(pin "ROW" passive
-			(at 86.36 41.91 180)
+			(at 142.24 55.88 180)
 			(uuid "7beee498-8aea-4034-bef9-1f6cf4e81a81")
 			(effects
 				(font
@@ -1314,7 +2594,7 @@
 			)
 		)
 		(pin "BL_PWM" input
-			(at 86.36 49.53 180)
+			(at 142.24 63.5 180)
 			(uuid "50dd3a14-f7ec-4dc9-815c-bf9a143cc4a8")
 			(effects
 				(font
@@ -1324,7 +2604,7 @@
 			)
 		)
 		(pin "DC" input
-			(at 109.22 41.91 0)
+			(at 165.1 55.88 0)
 			(uuid "ee8f97d9-97bc-4f7f-a25b-0ca6c66f93da")
 			(effects
 				(font
@@ -1334,7 +2614,7 @@
 			)
 		)
 		(pin "COL" passive
-			(at 86.36 39.37 180)
+			(at 142.24 53.34 180)
 			(uuid "079444cd-1723-4bb6-b778-3529907e53f0")
 			(effects
 				(font
@@ -1344,7 +2624,7 @@
 			)
 		)
 		(pin "SCLK" input
-			(at 109.22 44.45 0)
+			(at 165.1 58.42 0)
 			(uuid "255bbc0e-1600-468c-a137-89bd134824a8")
 			(effects
 				(font
@@ -1354,7 +2634,7 @@
 			)
 		)
 		(pin "MOSI" input
-			(at 109.22 46.99 0)
+			(at 165.1 60.96 0)
 			(uuid "48b9d560-4091-4255-ac68-d223fdf709f8")
 			(effects
 				(font
@@ -1364,7 +2644,7 @@
 			)
 		)
 		(pin "CS" input
-			(at 109.22 49.53 0)
+			(at 165.1 63.5 0)
 			(uuid "4bf03432-2364-449d-957c-49eb1bbe2fe2")
 			(effects
 				(font
@@ -1374,7 +2654,7 @@
 			)
 		)
 		(pin "RST" input
-			(at 109.22 39.37 0)
+			(at 165.1 53.34 0)
 			(uuid "e88a431b-bfb5-4ac0-a5c2-f6c17632a9a1")
 			(effects
 				(font
@@ -1392,7 +2672,7 @@
 		)
 	)
 	(sheet
-		(at 55.88 36.83)
+		(at 96.52 50.8)
 		(size 22.86 13.97)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1408,7 +2688,7 @@
 		)
 		(uuid "b76f635d-0198-4913-9959-5478a7ba1b75")
 		(property "Sheetname" "Key 2"
-			(at 55.88 36.1184 0)
+			(at 96.52 50.0884 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1419,7 +2699,7 @@
 			)
 		)
 		(property "Sheetfile" "key.kicad_sch"
-			(at 55.88 51.3846 0)
+			(at 96.52 65.3546 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1430,7 +2710,7 @@
 			)
 		)
 		(pin "ROW" passive
-			(at 55.88 41.91 180)
+			(at 96.52 55.88 180)
 			(uuid "0e8b4f68-b2b3-41b3-8469-211ffce375ef")
 			(effects
 				(font
@@ -1440,7 +2720,7 @@
 			)
 		)
 		(pin "BL_PWM" input
-			(at 55.88 49.53 180)
+			(at 96.52 63.5 180)
 			(uuid "b17b9207-6b51-4d72-852e-88cd7ebd7446")
 			(effects
 				(font
@@ -1450,7 +2730,7 @@
 			)
 		)
 		(pin "DC" input
-			(at 78.74 41.91 0)
+			(at 119.38 55.88 0)
 			(uuid "d7221db2-9440-458a-bb30-6c96ad032f7d")
 			(effects
 				(font
@@ -1460,7 +2740,7 @@
 			)
 		)
 		(pin "COL" passive
-			(at 55.88 39.37 180)
+			(at 96.52 53.34 180)
 			(uuid "4087c833-ddac-4958-b42c-ac59b1b044f5")
 			(effects
 				(font
@@ -1470,7 +2750,7 @@
 			)
 		)
 		(pin "SCLK" input
-			(at 78.74 44.45 0)
+			(at 119.38 58.42 0)
 			(uuid "6f92fb66-59fb-43e0-9615-e8dd9f3a2564")
 			(effects
 				(font
@@ -1480,7 +2760,7 @@
 			)
 		)
 		(pin "MOSI" input
-			(at 78.74 46.99 0)
+			(at 119.38 60.96 0)
 			(uuid "0ea8901f-e36d-4161-ae01-0eb06e6cd1f4")
 			(effects
 				(font
@@ -1490,7 +2770,7 @@
 			)
 		)
 		(pin "CS" input
-			(at 78.74 49.53 0)
+			(at 119.38 63.5 0)
 			(uuid "14a21ca7-9ef3-46ba-bde3-48f126e5ded6")
 			(effects
 				(font
@@ -1500,7 +2780,7 @@
 			)
 		)
 		(pin "RST" input
-			(at 78.74 39.37 0)
+			(at 119.38 53.34 0)
 			(uuid "67c38511-fcb6-4c57-a057-0c53071d2b5c")
 			(effects
 				(font
@@ -1518,7 +2798,7 @@
 		)
 	)
 	(sheet
-		(at 224.79 36.83)
+		(at 325.12 50.8)
 		(size 22.86 13.97)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1534,7 +2814,7 @@
 		)
 		(uuid "d6d56f3f-a50f-4df8-848c-500d1d70b9d5")
 		(property "Sheetname" "Key 7"
-			(at 224.79 36.1184 0)
+			(at 325.12 50.0884 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1545,7 +2825,7 @@
 			)
 		)
 		(property "Sheetfile" "key.kicad_sch"
-			(at 224.79 51.3846 0)
+			(at 325.12 65.3546 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1556,7 +2836,7 @@
 			)
 		)
 		(pin "ROW" passive
-			(at 224.79 41.91 180)
+			(at 325.12 55.88 180)
 			(uuid "62b31754-f6d7-4459-aa5c-c9ea09270acd")
 			(effects
 				(font
@@ -1566,7 +2846,7 @@
 			)
 		)
 		(pin "BL_PWM" input
-			(at 224.79 49.53 180)
+			(at 325.12 63.5 180)
 			(uuid "e0ebee98-3e87-4c49-ba8f-9d53144a640c")
 			(effects
 				(font
@@ -1576,7 +2856,7 @@
 			)
 		)
 		(pin "DC" input
-			(at 247.65 41.91 0)
+			(at 347.98 55.88 0)
 			(uuid "5f99347a-bc41-46dd-bc15-cee6ce08f60c")
 			(effects
 				(font
@@ -1586,7 +2866,7 @@
 			)
 		)
 		(pin "COL" passive
-			(at 224.79 39.37 180)
+			(at 325.12 53.34 180)
 			(uuid "6ac75fb9-6f57-4719-968c-6fe5d9c11730")
 			(effects
 				(font
@@ -1596,7 +2876,7 @@
 			)
 		)
 		(pin "SCLK" input
-			(at 247.65 44.45 0)
+			(at 347.98 58.42 0)
 			(uuid "933d4273-5ea3-439b-b226-72e4d692ba39")
 			(effects
 				(font
@@ -1606,7 +2886,7 @@
 			)
 		)
 		(pin "MOSI" input
-			(at 247.65 46.99 0)
+			(at 347.98 60.96 0)
 			(uuid "7b17548c-4db2-4bb1-a1a6-3a12f18a955e")
 			(effects
 				(font
@@ -1616,7 +2896,7 @@
 			)
 		)
 		(pin "CS" input
-			(at 247.65 49.53 0)
+			(at 347.98 63.5 0)
 			(uuid "3220e487-ac92-49d4-82ec-708270228fe9")
 			(effects
 				(font
@@ -1626,7 +2906,7 @@
 			)
 		)
 		(pin "RST" input
-			(at 247.65 39.37 0)
+			(at 347.98 53.34 0)
 			(uuid "1368dafc-b7fb-474b-a692-b136df1686e4")
 			(effects
 				(font
@@ -1644,7 +2924,7 @@
 		)
 	)
 	(sheet
-		(at 116.84 36.83)
+		(at 187.96 50.8)
 		(size 22.86 13.97)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1660,7 +2940,7 @@
 		)
 		(uuid "d760ad98-824c-4ac7-831e-e894207dda4a")
 		(property "Sheetname" "Key 4"
-			(at 116.84 36.1184 0)
+			(at 187.96 50.0884 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1671,7 +2951,7 @@
 			)
 		)
 		(property "Sheetfile" "key.kicad_sch"
-			(at 116.84 51.3846 0)
+			(at 187.96 65.3546 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1682,7 +2962,7 @@
 			)
 		)
 		(pin "ROW" passive
-			(at 116.84 41.91 180)
+			(at 187.96 55.88 180)
 			(uuid "5f28de71-43d8-4e7f-9651-90a217d0d314")
 			(effects
 				(font
@@ -1692,7 +2972,7 @@
 			)
 		)
 		(pin "BL_PWM" input
-			(at 116.84 49.53 180)
+			(at 187.96 63.5 180)
 			(uuid "577162e1-1f30-4e2a-bec1-0c5976ca3f70")
 			(effects
 				(font
@@ -1702,7 +2982,7 @@
 			)
 		)
 		(pin "DC" input
-			(at 139.7 41.91 0)
+			(at 210.82 55.88 0)
 			(uuid "53a3cb34-3708-4a5e-a958-ce2856ba55a9")
 			(effects
 				(font
@@ -1712,7 +2992,7 @@
 			)
 		)
 		(pin "COL" passive
-			(at 116.84 39.37 180)
+			(at 187.96 53.34 180)
 			(uuid "6cb3f761-2bd7-4f27-95c8-5f6cf8917e8e")
 			(effects
 				(font
@@ -1722,7 +3002,7 @@
 			)
 		)
 		(pin "SCLK" input
-			(at 139.7 44.45 0)
+			(at 210.82 58.42 0)
 			(uuid "61ebb731-4cb0-4e98-aba1-d1b1d932c953")
 			(effects
 				(font
@@ -1732,7 +3012,7 @@
 			)
 		)
 		(pin "MOSI" input
-			(at 139.7 46.99 0)
+			(at 210.82 60.96 0)
 			(uuid "818dab55-ed7a-46ea-9cf5-c1aef5bb9e91")
 			(effects
 				(font
@@ -1742,7 +3022,7 @@
 			)
 		)
 		(pin "CS" input
-			(at 139.7 49.53 0)
+			(at 210.82 63.5 0)
 			(uuid "4145e495-5d42-41a8-a18e-385348617894")
 			(effects
 				(font
@@ -1752,7 +3032,7 @@
 			)
 		)
 		(pin "RST" input
-			(at 139.7 39.37 0)
+			(at 210.82 53.34 0)
 			(uuid "88c6afcf-0631-4945-91d6-e527b80a9e41")
 			(effects
 				(font
@@ -1770,7 +3050,7 @@
 		)
 	)
 	(sheet
-		(at 194.31 63.5)
+		(at 278.13 74.93)
 		(size 22.86 13.97)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1786,7 +3066,7 @@
 		)
 		(uuid "fcb7fec0-0d54-4742-a849-3c4811f98ad1")
 		(property "Sheetname" "Key 14"
-			(at 194.31 62.7884 0)
+			(at 278.13 74.2184 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1797,7 +3077,7 @@
 			)
 		)
 		(property "Sheetfile" "key.kicad_sch"
-			(at 194.31 78.0546 0)
+			(at 278.13 89.4846 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1808,7 +3088,7 @@
 			)
 		)
 		(pin "ROW" passive
-			(at 194.31 68.58 180)
+			(at 278.13 80.01 180)
 			(uuid "d54ba6d6-7122-41f0-ae4b-c5541432ff19")
 			(effects
 				(font
@@ -1818,7 +3098,7 @@
 			)
 		)
 		(pin "BL_PWM" input
-			(at 194.31 76.2 180)
+			(at 278.13 87.63 180)
 			(uuid "5361376f-67f6-406a-bcbb-8c3187880515")
 			(effects
 				(font
@@ -1828,7 +3108,7 @@
 			)
 		)
 		(pin "DC" input
-			(at 217.17 68.58 0)
+			(at 300.99 80.01 0)
 			(uuid "7ea0b2f5-1f6f-46d4-81e7-1decccc06200")
 			(effects
 				(font
@@ -1838,7 +3118,7 @@
 			)
 		)
 		(pin "COL" passive
-			(at 194.31 66.04 180)
+			(at 278.13 77.47 180)
 			(uuid "afde33cf-2cd1-4a75-b731-2db65167a126")
 			(effects
 				(font
@@ -1848,7 +3128,7 @@
 			)
 		)
 		(pin "SCLK" input
-			(at 217.17 71.12 0)
+			(at 300.99 82.55 0)
 			(uuid "854da22e-90d3-4dd3-94bb-04e90fd03602")
 			(effects
 				(font
@@ -1858,7 +3138,7 @@
 			)
 		)
 		(pin "MOSI" input
-			(at 217.17 73.66 0)
+			(at 300.99 85.09 0)
 			(uuid "454894af-d53c-4176-9fd5-3268dd569579")
 			(effects
 				(font
@@ -1868,7 +3148,7 @@
 			)
 		)
 		(pin "CS" input
-			(at 217.17 76.2 0)
+			(at 300.99 87.63 0)
 			(uuid "6b826a18-5808-4c25-a1e7-a4ac27a3c258")
 			(effects
 				(font
@@ -1878,7 +3158,7 @@
 			)
 		)
 		(pin "RST" input
-			(at 217.17 66.04 0)
+			(at 300.99 77.47 0)
 			(uuid "e8846923-588e-4ce7-9a60-927effa47ea9")
 			(effects
 				(font
@@ -1896,7 +3176,7 @@
 		)
 	)
 	(sheet
-		(at 116.84 63.5)
+		(at 186.69 74.93)
 		(size 22.86 13.97)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1912,7 +3192,7 @@
 		)
 		(uuid "feaee568-470f-4f7b-8df0-1cd1d5a1bc35")
 		(property "Sheetname" "Key 12"
-			(at 116.84 62.7884 0)
+			(at 186.69 74.2184 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1923,7 +3203,7 @@
 			)
 		)
 		(property "Sheetfile" "key.kicad_sch"
-			(at 116.84 78.0546 0)
+			(at 186.69 89.4846 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1934,7 +3214,7 @@
 			)
 		)
 		(pin "ROW" passive
-			(at 116.84 68.58 180)
+			(at 186.69 80.01 180)
 			(uuid "d24e91ef-6fa0-4d4b-be7e-e4fb393d4126")
 			(effects
 				(font
@@ -1944,7 +3224,7 @@
 			)
 		)
 		(pin "BL_PWM" input
-			(at 116.84 76.2 180)
+			(at 186.69 87.63 180)
 			(uuid "38f9d0fc-ffad-4838-ad05-c1e9162ef1d2")
 			(effects
 				(font
@@ -1954,7 +3234,7 @@
 			)
 		)
 		(pin "DC" input
-			(at 139.7 68.58 0)
+			(at 209.55 80.01 0)
 			(uuid "6fda81c9-a725-491a-836c-86f5931ad724")
 			(effects
 				(font
@@ -1964,7 +3244,7 @@
 			)
 		)
 		(pin "COL" passive
-			(at 116.84 66.04 180)
+			(at 186.69 77.47 180)
 			(uuid "697c9036-8195-442e-af70-5347692974d1")
 			(effects
 				(font
@@ -1974,7 +3254,7 @@
 			)
 		)
 		(pin "SCLK" input
-			(at 139.7 71.12 0)
+			(at 209.55 82.55 0)
 			(uuid "79700bf4-e095-449a-9757-d0d69de63371")
 			(effects
 				(font
@@ -1984,7 +3264,7 @@
 			)
 		)
 		(pin "MOSI" input
-			(at 139.7 73.66 0)
+			(at 209.55 85.09 0)
 			(uuid "24659210-10a0-45cd-bed9-d5926af049f6")
 			(effects
 				(font
@@ -1994,7 +3274,7 @@
 			)
 		)
 		(pin "CS" input
-			(at 139.7 76.2 0)
+			(at 209.55 87.63 0)
 			(uuid "77d63974-0512-4510-a3cb-a26552c0c713")
 			(effects
 				(font
@@ -2004,7 +3284,7 @@
 			)
 		)
 		(pin "RST" input
-			(at 139.7 66.04 0)
+			(at 209.55 77.47 0)
 			(uuid "b8f3332d-1f31-4ccc-837b-0d8e22375e38")
 			(effects
 				(font
