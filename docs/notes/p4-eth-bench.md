@@ -2,7 +2,7 @@
 
 Does the PoC deck run on the Waveshare ESP32-P4-ETH over wired Ethernet, powered over PoE? And does the board fit under the side section, for THI-83? This note holds the runbook, the numbers and the recommendation. The plan is [2026-11-27-1330-feat-esp32-p4-eth-port-plan.md](../plans/2026-11-27-1330-feat-esp32-p4-eth-port-plan.md), and the wiring is in [deck-wiring.md](deck-wiring.md) (ESP32-P4-ETH column).
 
-> **Status:** waves 1 and 2 run on 2026-11-27, waves 3 and 4 on 2026-12-06 (PR #11). Steps 1 to 4 and 7 pass, step 2 after two firmware fixes and step 4 after a bench wiring fix, both recorded below. Steps 5 and 6 have bare-board results only; they, 8 and 9 are still to run on the rewired bench.
+> **Status:** waves 1 and 2 run on 2026-11-27, waves 3 and 4 on 2026-12-06 (PR #11). Steps 1 to 5 and 7 pass, step 2 after two firmware fixes and step 4 after a bench wiring fix, both recorded below. Step 6 has a bare-board reading only; it, 8 and 9 are still to run on the rewired bench.
 
 ## What the desk research settled
 
@@ -71,6 +71,7 @@ The PoC bench was rewired from the Feather to the P4-ETH as in [deck-wiring-p4-e
 | Step | Result |
 |---|---|
 | 4. Keys, OLED, encoder, buttons | **Pass, after a wiring fix.** The MCP23017 and the OLED answer at boot, and both keys show the test pattern and Companion's images. Key A three times and key B once moved `presses` from 1 to 3, so both keys work through the expander, and four detents clockwise moved `count` from 3 to 7: right direction, `CLOCKWISE_SIGN = -1` stays. |
+| 5. PoE only | **Pass (full bench).** With USB-C unplugged, the board cold-booted on PoE alone after a cable replug: both keys and the OLED showed the test pattern and then Companion's images, and the deck re-registered 46 s after the replug. Key A twice and key B once moved `presses` from 3 to 4, and two detents clockwise moved `count` from 7 to 9. |
 
 At first both keys stayed black with the backlight on while the OLED and inputs worked. The cause was on the bench: key B's CS and RST wires were swapped. Selecting key B therefore pulled the shared RST line low, which reset key A after its init, and key B was never selected. Neither drive strength nor SPI clock had anything to do with it. What found it was reading the panels' registers back over the 3-wire data line (RDDPM `0x0A`, RDDCOLMOD `0x0C`, bit-banged): key A took every write, at every speed, until key B was selected, and then read back its reset defaults. Static meter checks can't show this, so for the next bench, read the panel state back first.
 
