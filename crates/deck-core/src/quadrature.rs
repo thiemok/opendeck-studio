@@ -136,4 +136,24 @@ mod tests {
         }
         assert_eq!(total, 3);
     }
+
+    #[test]
+    fn detent_counter_counts_through_the_limit_reset_both_ways() {
+        const ANTICLOCKWISE: [(bool, bool); 4] =
+            [(true, false), (true, true), (false, true), (false, false)];
+        // A limit of two detents makes three cycles cross the reset at least once.
+        let limit = 8;
+        for (cycle, expected) in [(CLOCKWISE, 3), (ANTICLOCKWISE, -3)] {
+            let mut q = Quadrature::new(false, false, limit);
+            let mut detents = DetentCounter::new(4, limit, q.count());
+            let mut total = 0;
+            for _ in 0..3 {
+                for &(a, b) in &cycle {
+                    q.update(a, b);
+                    total += detents.update(q.count());
+                }
+            }
+            assert_eq!(total, expected);
+        }
+    }
 }
