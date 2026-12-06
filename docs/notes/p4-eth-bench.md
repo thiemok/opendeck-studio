@@ -2,7 +2,7 @@
 
 Does the PoC deck run on the Waveshare ESP32-P4-ETH over wired Ethernet, powered over PoE? And does the board fit under the side section, for THI-83? This note holds the runbook, the numbers and the recommendation. The plan is [2026-11-27-1330-feat-esp32-p4-eth-port-plan.md](../plans/2026-11-27-1330-feat-esp32-p4-eth-port-plan.md), and the wiring is in [deck-wiring.md](deck-wiring.md) (ESP32-P4-ETH column).
 
-> **Status:** waves 1 and 2 run on 2026-11-27, waves 3 and 4 on 2026-12-06 (PR #11). Steps 1 to 8 pass, step 2 after two firmware fixes and step 4 after a bench wiring fix, both recorded below. Step 9, the fit, is still to measure.
+> **Status:** waves 1 and 2 run on 2026-11-27, waves 3 and 4 on 2026-12-06 (PR #11). All nine steps pass, step 2 after two firmware fixes and step 4 after a bench wiring fix, both recorded below.
 
 ## What the desk research settled
 
@@ -79,7 +79,15 @@ At first both keys stayed black with the backlight on while the OLED and inputs 
 
 ## Fit (R18)
 
-On paper, the board is 78 × 21 mm (from Waveshare's outline drawing), and the side section is 71.2 × 80 mm. Laid lengthwise along the 80 mm side, the bare board fits with about 2 mm to spare. The PoE module's size, the stack height, and the RJ45 jack's direction still have to be measured (runbook step 9).
+**Fits.** Measured on the bench on 2026-12-06 (step 9), against the 71.2 × 80 mm side section:
+
+| | Measured | Against the side section |
+|---|---|---|
+| Board | 78 × 21 mm, as Waveshare's outline drawing says | 21 mm across the 71.2 mm side leaves plenty of room |
+| RJ45 jack | Faces the end opposite USB-C and sticks out about 0.8 mm past the board edge | 78.8 mm along the 80 mm side leaves about 1.2 mm, so the jack can sit flush with the end edge and take the cable from outside |
+| USB-C | At the other end | About 1.2 mm from the opposite end edge when the jack sits at its edge |
+| PoE module | Sits within the board outline | No overhang |
+| Stack height | About 24 mm, including the parts under the P4-ETH | Rough: measured in the breadboard, on the breadboard version with header pins pointing down, so a board without those pins comes out lower. The plan sets no height budget for the side section; THI-83's case design has to check it |
 
 ## Recommendation for THI-83
 
