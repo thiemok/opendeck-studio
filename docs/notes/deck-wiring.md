@@ -12,7 +12,9 @@ How the two Waveshare 0.85" ScreenKey Module B keys, the 1.3" OLED/encoder modul
 
 ![Wiring diagram: Feather ESP32 V2 to two ScreenKeys and the OLED/encoder module](deck-wiring.svg)
 
-[`deck-wiring.svg`](deck-wiring.svg) is hand-maintained and shows the Feather. Whenever a pin changes, update the tables below, the board's pin setup in `firmware/src/board/` and, for the Feather, the diagram in the same commit.
+![Wiring diagram: Waveshare ESP32-P4-ETH to two ScreenKeys and the OLED/encoder module](deck-wiring-p4-eth.svg)
+
+The diagrams are hand-maintained, one per board: [`deck-wiring.svg`](deck-wiring.svg) for the Feather and [`deck-wiring-p4-eth.svg`](deck-wiring-p4-eth.svg) for the ESP32-P4-ETH. Whenever a pin changes, update the tables below, the board's pin setup in `firmware/src/board/` and that board's diagram in the same commit. The P4-ETH diagram gives each pin's header position (left or right header, pin number) as read from Waveshare's PCB image; it is not yet checked against a board, so match the GPIO labels on the silkscreen.
 
 On the ESP32-P4-ETH, every part sits on the two 20-pin headers, away from the Ethernet RMII pins (GPIO28–31, 34, 35, 49–52), the SD slot (GPIO39–44), the console (GPIO37, GPIO38) and the strapping pins. Power comes from the header's 3V3 pin.
 
