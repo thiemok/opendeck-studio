@@ -2,7 +2,7 @@
 
 Does the PoC deck run on the Waveshare ESP32-P4-ETH over wired Ethernet, powered over PoE? And does the board fit under the side section, for THI-83? This note holds the runbook, the numbers and the recommendation. The plan is [2026-11-27-1330-feat-esp32-p4-eth-port-plan.md](../plans/2026-11-27-1330-feat-esp32-p4-eth-port-plan.md), and the wiring is in [deck-wiring.md](deck-wiring.md) (ESP32-P4-ETH column).
 
-> **Status:** waves 1 and 2 run on 2026-11-27, waves 3 and 4 on 2026-12-06 (PR #11). Steps 1 to 5 and 7 pass, step 2 after two firmware fixes and step 4 after a bench wiring fix, both recorded below; step 6 has a bare-board reading only. Steps 8 and 9 and the full-bench draw are still to run on the rewired bench.
+> **Status:** waves 1 and 2 run on 2026-11-27, waves 3 and 4 on 2026-12-06 (PR #11). Steps 1 to 4 and 7 pass, step 2 after two firmware fixes and step 4 after a bench wiring fix, both recorded below. Steps 5 and 6 have bare-board results only; they, 8 and 9 are still to run on the rewired bench.
 
 ## What the desk research settled
 
