@@ -11,7 +11,7 @@ The user is designing this board to learn PCB design, and it is their first: no 
 - The schematic is only visible as saved, so ask the user to save before a review.
 - For what connects to what, trust only KiCad's own netlist (`tools/kicad/kicad-cli sch export netlist`). On 2026-11-22 `sch_get_connectivity_graph` reported `pins=none` for a GND net that had two pins (power symbols placed directly on pins), so don't use it or `sch_trace_net` for reviews.
 - `pcb_get_selection` returns only types and ids. Look the ids up in the board before talking about "this part".
-- When you edit a symbol, check a render with its hidden fields made visible: the Symbol Editor shows them, and `sym export svg --include-hidden-fields` doesn't. Keep filled fields out of the body.
+- When you edit a symbol, check what the Symbol Editor shows, which no CLI render does: hidden fields (`sym export svg --include-hidden-fields` doesn't show them) and each pin's electrical-type label ("Power input" and so on, drawn past the pin's free end, about 1.27 mm per character). Keep filled fields out of the body and clear of those labels, and check by geometry, not only by a render.
 - Send `pcbparts` part searches only.
 
 Setup and traps: @README.md
