@@ -91,4 +91,23 @@ At first both keys stayed black with the backlight on while the OLED and inputs 
 
 ## Recommendation for THI-83
 
-Waiting for the results. It will say whether to mount the P4-ETH as a daughter board under the side section or copy its circuit onto the deck board, and it will include the fit (R18) and power (R17) results (R19).
+**Mount the stock P4-ETH, with its PoE module, as a daughter board under the side section for the next deck board. Leave copying its circuit for a later revision.** Three conditions below still need checking.
+
+Why a daughter board:
+
+- **Everything on it is proven on the bench.** All nine runbook steps pass on the unmodified board: Ethernet and Companion, A/B boot, keys, OLED, encoder and buttons, PoE-only operation, and page changes in 509 ms, half the Feather's time. A/B boot works on the P4 (step 3), so the plan's open question about OTA support on the P4 is settled for the bootloader side.
+- **Copying is the risky part.** The P4-ETH's value is its Ethernet: the IP101 PHY, the RMII wiring, the magnetics and the PoE power stage. Those are the parts of the board that are hardest to lay out right. The PoE module also has no published design to copy (see step 6), so copying would mean designing a powered-device stage from scratch.
+- **It fits.** The board with its module is 78.8 × 21 mm including the jack, against the 71.2 × 80 mm side section, and the RJ45 jack can sit flush with the end edge.
+
+Conditions on this pick, none of them measured yet:
+
+1. **Power for the full deck.** The 1.0 W in step 6 is the PoC bench: two ScreenKeys, the OLED and the expander. `bench 16 draw` sends 16 images, but only two panels exist, so a deck with a panel per key is not measured. A rough upper bound: the PoC parts add 0.3 W to the bare board's 0.7 W, so at most about 0.15 W per key with its backlight, and 16 keys come to about 0.7 + 16 × 0.15 ≈ 3 W. That is well inside the 12.95 W that Class 0 allows at the device, but the PoE module's own 5 V output limit is unknown. Measure a deck with all its panels, or get the module's rating from Waveshare, before committing.
+2. **Height and margins in the case.** The stack is about 24 mm, measured with breadboard pins pointing down, and a board-to-board connector adds to it. The 1.2 mm left along the 80 mm side comes before case walls, tolerances and mounting. The case design has to check both.
+3. **Pins.** A daughter board offers only the header pins the P4-ETH brings out, minus those the bench map uses (KTD14). Count what is left in [deck-wiring.md](deck-wiring.md) against the deck's full pin list before the board design.
+
+What the daughter board brings along, either way:
+
+- **Serial reset coupling.** The CH343's DTR and RTS lines drive EN and GPIO35, which is the PHY's TXD1, so a host holding DTR and RTS at different levels disturbs Ethernet (wave 2). That's harmless in the deck, where nothing sits on USB, but it matters on the bench.
+- **Firmware.** Ethernet is an unstable module in esp-hal. The transmit-checksum workaround stays until an esp-hal release includes #6192. The encoder is decoded in a GPIO interrupt, because esp-hal has no pulse-counter driver for the P4.
+
+A later revision can copy the circuit once the deck board is otherwise settled. It then needs its own PoE stage, and the Ethernet layout work above.
