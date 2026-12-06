@@ -7,8 +7,9 @@
 //! reads it unchanged.
 //!
 //! Every level change is decoded; none is skipped by time. Contact bounce toggles one phase
-//! back and forth, which Gray-code decoding counts as +1 and −1 that cancel, and the encoder
-//! module's RC filter on each phase removes short glitches. Skipping an edge instead would
+//! back and forth, which Gray-code decoding counts as +1 and −1 that cancel, and the RC filter
+//! on each phase of the OLED/encoder board (`docs/notes/oled-encoder-module.md`) removes
+//! short glitches. Skipping an edge instead would
 //! leave the decoder's state stale and lose the next real step.
 
 /// Quadrature state from two phase levels: bit 1 is phase A, bit 0 is phase B.

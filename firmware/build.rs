@@ -1,5 +1,5 @@
 fn main() {
-    let xtensa = std::env::var("TARGET").is_ok_and(|t| t.starts_with("xtensa-"));
+    let xtensa = std::env::var("CARGO_CFG_TARGET_ARCH").is_ok_and(|arch| arch == "xtensa");
     if std::env::var_os("CARGO_FEATURE_BOARD_FEATHER").is_some() {
         wifi_credentials();
     }
