@@ -94,6 +94,11 @@ mod tests {
         assert_eq!(q.count(), 0);
         feed(&mut q, &[(true, false)]);
         assert_eq!(q.count(), 1);
+
+        // The other diagonal, 01 ↔ 10, changes no count either way.
+        let mut q = Quadrature::new(false, true, LIMIT);
+        feed(&mut q, &[(true, false), (false, true)]);
+        assert_eq!(q.count(), 0);
     }
 
     #[test]

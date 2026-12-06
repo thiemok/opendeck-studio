@@ -14,7 +14,7 @@
   <text x="150" y="118" text-anchor="middle" font-size="11" font-weight="700" fill="#1a1a1a">USB-C</text>
   <text x="150" y="150" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1a1a">Waveshare</text>
   <text x="150" y="170" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1a1a">ESP32-P4-ETH</text>
-  <text x="150" y="1136" text-anchor="middle" font-size="11" fill="#555">Ln / Rn: header side, pin n (unverified, see notes)</text>
+  <text x="150" y="1136" text-anchor="middle" font-size="11" fill="#555">Ln / Rn: header side, pin n</text>
 
   <!-- MCP23017 breakout -->
   <rect x="400" y="440" width="180" height="460" rx="14" fill="#fbeef3" stroke="#6b3a52" stroke-width="2"/>
@@ -206,7 +206,7 @@
 
   <!-- Notes -->
   <g font-size="13" fill="#333">
-    <text x="40" y="1190">Header positions (Ln / Rn) come from Waveshare's PCB image and are not yet checked on a board: match the silkscreen GPIO labels.</text>
+    <text x="40" y="1190">Header positions (Ln / Rn) come from Waveshare's PCB image and match the board's silkscreen (checked 2026-12-06).</text>
     <text x="40" y="1210">* Internal pull-ups on: the P4 decodes the encoder in the GPIO interrupt, so the phases must not float without the module.</text>
     <text x="40" y="1230">Keep off: RMII (GPIO28–31, 34, 35, 49–52), SD (GPIO39–44), console (GPIO37, 38). Power the bench from 3V3, never VBUS or VSYS.</text>
     <text x="40" y="1250">Dashed grey: bench-only second wire from key A's KEY pin to GPIO27, for the edge-to-detection timing. Remove it after the bench.</text>

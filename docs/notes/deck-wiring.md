@@ -6,7 +6,7 @@ How the two Waveshare 0.85" ScreenKey Module B keys, the 1.3" OLED/encoder modul
 > - **Key A** was calibrated on the bench on 2026-11-15 (U8 in [the PoC plan](../plans/2026-11-13-1722-feat-companion-network-deck-poc-plan.md)), with one Feather ESP32 V2 (ESP32-PICO-V3-02, rev v3.0) and one ScreenKey Module B.
 > - **Key B and the OLED/encoder module** (P3) were checked on the bench on 2026-11-16 with the direct pins of that time (U13 and U14).
 > - **The MCP23017 wiring** (THI-89, [plan](../plans/2026-11-21-1733-feat-mcp23017-key-inputs-bench-plan.md)) replaced those direct pins on 2026-11-21. The keys' KEY, CS and RST and the module's three buttons now go through the expander. The firmware follows the same pins. Checked on the bench on 2026-11-22; results in [io-expander-bench.md](io-expander-bench.md).
-> - **The ESP32-P4-ETH column** (THI-84, [plan](../plans/2026-11-27-1330-feat-esp32-p4-eth-port-plan.md), KTD14) was chosen from the board's schematic and is not yet checked on the bench. Bench results go in [p4-eth-bench.md](p4-eth-bench.md).
+> - **The ESP32-P4-ETH column** (THI-84, [plan](../plans/2026-11-27-1330-feat-esp32-p4-eth-port-plan.md), KTD14) was chosen from the board's schematic and checked on the bench on 2026-12-06: the keys, OLED and encoder work on it, and the header positions match the board's silkscreen. Results in [p4-eth-bench.md](p4-eth-bench.md), wave 4.
 
 ## Wiring
 
@@ -14,7 +14,7 @@ How the two Waveshare 0.85" ScreenKey Module B keys, the 1.3" OLED/encoder modul
 
 ![Wiring diagram: Waveshare ESP32-P4-ETH to two ScreenKeys and the OLED/encoder module](deck-wiring-p4-eth.svg)
 
-The diagrams are hand-maintained, one per board: [`deck-wiring.svg`](deck-wiring.svg) for the Feather and [`deck-wiring-p4-eth.svg`](deck-wiring-p4-eth.svg) for the ESP32-P4-ETH. Whenever a pin changes, update the tables below, the board's pin setup in `firmware/src/board/` and that board's diagram in the same commit. The P4-ETH diagram gives each pin's header position (left or right header, pin number) as read from Waveshare's PCB image; it is not yet checked against a board, so match the GPIO labels on the silkscreen.
+The diagrams are hand-maintained, one per board: [`deck-wiring.svg`](deck-wiring.svg) for the Feather and [`deck-wiring-p4-eth.svg`](deck-wiring-p4-eth.svg) for the ESP32-P4-ETH. Whenever a pin changes, update the tables below, the board's pin setup in `firmware/src/board/` and that board's diagram in the same commit. The P4-ETH diagram gives each pin's header position (left or right header, pin number) as read from Waveshare's PCB image and checked against the board's silkscreen on 2026-12-06.
 
 On the ESP32-P4-ETH, every part sits on the two 20-pin headers, away from the Ethernet RMII pins (GPIO28–31, 34, 35, 49–52), the SD slot (GPIO39–44), the console (GPIO37, GPIO38) and the strapping pins. Power comes from the header's 3V3 pin.
 
@@ -67,7 +67,7 @@ The Key A and Key B columns are the Feather's pins.
 
 ### OLED/encoder module
 
-The module has its own 10 kΩ pull-ups on every signal, so the input-only pins work without internal pull-ups. The encoder phases stay on direct pins, because the PCNT counter needs them, and avoid GPIO36 and GPIO39, which the ESP32 errata say can see short low glitches (KTD25 in the PoC plan). The three buttons go through the expander.
+The module has its own 10 kΩ pull-ups on every signal, so the input-only pins work without internal pull-ups. The encoder phases stay on direct pins on both boards: the Feather counts them in its PCNT counter, and the P4-ETH decodes them in the GPIO interrupt, with internal pull-ups on (it has no PCNT driver). On the Feather they also avoid GPIO36 and GPIO39, which the ESP32 errata say can see short low glitches (KTD25 in the PoC plan). The three buttons go through the expander.
 
 | Module pin | Feather ESP32 V2 | ESP32-P4-ETH | Notes |
 |---|---|---|---|
