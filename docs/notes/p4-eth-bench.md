@@ -2,7 +2,7 @@
 
 Does the PoC deck run on the Waveshare ESP32-P4-ETH over wired Ethernet, powered over PoE? And does the board fit under the side section, for THI-83? This note holds the runbook, the numbers and the recommendation. The plan is [2026-11-27-1330-feat-esp32-p4-eth-port-plan.md](../plans/2026-11-27-1330-feat-esp32-p4-eth-port-plan.md), and the wiring is in [deck-wiring.md](deck-wiring.md) (ESP32-P4-ETH column).
 
-> **Status:** waves 1 and 2 run on 2026-11-27 (PR #11). Steps 1, 2, 3 and 5 pass, step 2 after two firmware fixes recorded below; step 6 has a bare-board reading only. The steps that need the PoC bench, PoE or the Feather are still to do.
+> **Status:** waves 1 and 2 run on 2026-11-27, wave 3 on 2026-12-06 (PR #11). Steps 1, 2, 3, 5 and 7 pass, step 2 after two firmware fixes recorded below; step 6 has a bare-board reading only. Steps 4, 8 and 9 and the full-bench draw need the PoC bench rewired to the P4-ETH.
 
 ## What the desk research settled
 
@@ -55,6 +55,14 @@ Bench caveat: holding the serial port open with DTR and RTS at different levels 
 The boot log on a bare board, as expected without the PoC parts: `opendeck booting: chip "ESP32-P4" rev v3.2, free heap 163840 B`, `deckcfg found at 0x610000, 64 KB`, then warnings that the MCP23017 and the OLED did not answer on I²C.
 
 Opening the serial port resets the board through the CH343's DTR/RTS lines, as on the Feather.
+
+### Wave 3: Feather retest (2026-12-06)
+
+The Feather ESP32 V2 PoC bench, flashed from the merged board-layer firmware (`cargo run --release`, default `board-feather`), against Companion 5.1.3 from `tools/fake-deck` with the hardware deck page. Inputs were checked from Companion's side, through the page's custom variables.
+
+| Step | Result |
+|---|---|
+| 7. Feather retest | **Pass.** It joins Wi-Fi, registers as `opendeck-e89f6d325784` with `png` images, and the MCP23017 and OLED answer at boot. The keys and the OLED show the test page and update with input. Key A three times and key B twice left `presses` at 1 (A adds, B subtracts), so both keys work through the expander. Pushing the encoder reset `count`, and three detents clockwise then read `count` 3: turns count, in the right direction. BACK and CONFIRM are only logged on the deck, never sent to Companion, so they were not checked here; nothing looked wrong. |
 
 ## Fit (R18)
 
