@@ -26,6 +26,7 @@ Collected while designing this board. Values marked "from memory" are worth chec
 ### Checking the design
 
 - ERC only checks electrical rules. It can't see a swapped pin, a missing connection between two passive parts, or a misspelt power symbol (`+3.3V` is a different net from `+3V3`). Compare each connection with the datasheet, pin by pin, and read the netlist rather than the drawing.
+- A power symbol's Value is its net name. To change a supply, swap the symbol (`+5V` for `+3V3`); never edit the Value, and never replace-all a supply name, which renames every symbol on every sheet and shorts the rails together.
 - A new or changed ERC finding is a clue. For example, an extra "Input Power pin not driven" means a new supply net appeared.
 - Read pin numbers off the symbol, never by position: a pin's number sits above its line, next to its neighbour's.
 
