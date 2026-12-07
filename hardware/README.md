@@ -35,7 +35,7 @@ Collected while designing this board. Values marked "from memory" are worth chec
 - Type each pin by what it really does, so ERC checks something true. An open-drain output is "Open collector", not "Output": then ERC requires its pull-up.
 - One power output per net. A module that supplies the board: one GND pin "Power output", the others "Passive".
 - `PWR_FLAG` only where power really enters the board, on that pin. A flag anywhere else hides a missing supply.
-- X (no-connect) only where the datasheet allows a floating pin. On this board, X also means "don't use"; open means "usable spare". The TCA8418's unused rows and columns need 10k pull-ups instead.
+- X (no-connect) only where the datasheet allows a floating pin. On this board, X also means "don't use"; usable spare MCU pins go to a spare-pin header (J102) for rework. The TCA8418's unused rows and columns need 10k pull-ups instead.
 
 ### Drawing
 
