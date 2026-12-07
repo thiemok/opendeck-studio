@@ -19,6 +19,37 @@ The KiCad project for the deck's board ([THI-83](https://linear.app/thiemos-proj
 
 `mise run pcb-check [dir]` runs both checks and fails on any violation. Reports go to `hardware/.work/reports/`.
 
+## Rules of thumb
+
+Collected while designing this board. Values marked "from memory" are worth checking against a datasheet when they matter.
+
+### Checking the design
+
+- ERC only checks electrical rules. It can't see a swapped pin, a missing connection between two passive parts, or a misspelt power symbol (`+3.3V` is a different net from `+3V3`). Compare each connection with the datasheet, pin by pin, and read the netlist rather than the drawing.
+- A new or changed ERC finding is a clue. For example, an extra "Input Power pin not driven" means a new supply net appeared.
+- Read pin numbers off the symbol, never by position: a pin's number sits above its line, next to its neighbour's.
+
+### Pin types
+
+- Type each pin by what it really does, so ERC checks something true. An open-drain output is "Open collector", not "Output": then ERC requires its pull-up.
+- One power output per net. A module that supplies the board: one GND pin "Power output", the others "Passive".
+- `PWR_FLAG` only where power really enters the board, on that pin. A flag anywhere else hides a missing supply.
+- X (no-connect) only where the datasheet allows a floating pin. On this board, X also means "don't use"; open means "usable spare". The TCA8418's unused rows and columns need 10k pull-ups instead.
+
+### Drawing
+
+- Wires inside a functional block, labels between blocks, power symbols for supplies, sheet pins for what leaves a sheet.
+- In a sheet used several times, notes name roles ("input capacitor"), not references (C2), which differ per copy.
+- Symbols: the connection point goes outside the body, on the 100 mil grid. Check each new symbol's pins against the datasheet twice.
+
+### Circuits
+
+- Every chip gets 100 nF at its supply pin, with a short path to its ground pin.
+- I²C pull-ups: between a lower limit (the weakest chip must pull the line below 0.4 V, about 2.9 V ÷ 3 mA ≈ 1k at 3.3 V) and an upper limit (the 300 ns rise time at 400 kHz, about 300 ns ÷ (0.85 × bus capacitance); the I²C figures are from memory of NXP's UM10204). Start at 2.2k for 400 kHz at 3.3 V. Pull-ups on other boards add in parallel.
+- Key matrix: one diode per switch, cathode towards the column the scanner drives low.
+- Mechanical encoders: 10k pull-up at the contact, 100 Ω in series and 100 nF at the MCU pin, against contact bounce.
+- Before using an MCU pin, check its power domain. On the ESP32-P4-ETH, GPIO46–48 run from a firmware-set regulator.
+
 ## The MCP servers
 
 **`kicad`** is [KiCad MCP Pro](https://github.com/oaslananka/kicad-mcp-pro), started by [`tools/kicad/mcp-server`](../tools/kicad/mcp-server).
