@@ -8,6 +8,7 @@ The KiCad project for the deck's board ([THI-83](https://linear.app/thiemos-proj
 2. Start it once, finish the welcome wizard, and turn on *Preferences → Plugins → Enable KiCad API*.
 3. Have Node 24 or later and uv's Python 3.14 (the one `cad/` uses). The MCP launcher doesn't download Python.
 4. Start Claude Code in the repo and approve the `kicad` and `pcbparts` servers.
+5. Install the key switch footprints: *Tools → Plugin and Content Manager → Libraries → Keyswitch Kicad Library* ([kiswitch](https://github.com/kiswitch/kiswitch), MIT / CC-BY-SA 4.0). The keys use its `SW_Hotswap_Kailh_Choc_V1V2`. KiCad projects can't declare library dependencies, so without it the board still opens (it keeps its own copy of each footprint), but the schematic's footprint links don't resolve and "Update PCB from Schematic" fails for the keys.
 
 ## What Claude can see
 
