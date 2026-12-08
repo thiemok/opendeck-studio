@@ -5,6 +5,195 @@
 	(uuid "2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5")
 	(paper "A3")
 	(lib_symbols
+		(symbol "74xGxx:74AHCT1G125"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -2.54 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "74AHCT1G125"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Single Buffer Gate Tri-State, Low-Voltage CMOS"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Single Gate Buff Tri-State LVC CMOS"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT* SG-*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "74AHCT1G125_0_1"
+				(polyline
+					(pts
+						(xy -7.62 6.35) (xy -7.62 -6.35) (xy 5.08 0) (xy -7.62 6.35)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "74AHCT1G125_1_1"
+				(pin input inverted
+					(at 0 10.16 270)
+					(length 7.62)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -15.24 0 0)
+					(length 7.62)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -5.08 -10.16 90)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin tri_state line
+					(at 12.7 0 180)
+					(length 7.62)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -5.08 10.16 270)
+					(length 5.08)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector_Generic:Conn_01x06"
 			(pin_names
 				(offset 1.016)
@@ -269,195 +458,6 @@
 						)
 					)
 					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "74xGxx:74AHCT1G125"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at -2.54 3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "74AHCT1G125"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Single Buffer Gate Tri-State, Low-Voltage CMOS"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "Single Gate Buff Tri-State LVC CMOS"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "SOT* SG-*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "74AHCT1G125_0_1"
-				(polyline
-					(pts
-						(xy -7.62 6.35) (xy -7.62 -6.35) (xy 5.08 0) (xy -7.62 6.35)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(symbol "74AHCT1G125_1_1"
-				(pin input inverted
-					(at 0 10.16 270)
-					(length 7.62)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -15.24 0 0)
-					(length 7.62)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -5.08 -10.16 90)
-					(length 5.08)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin tri_state line
-					(at 12.7 0 180)
-					(length 7.62)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -5.08 10.16 270)
-					(length 5.08)
-					(name "VCC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4099,6 +4099,17 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "Spare GPIOs: pads only, not fitted. Wire or a header\nfor rework on this first board."
+		(exclude_from_sim no)
+		(at 200.66 203.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2b52f1ab-f3f3-4f44-b693-12307c11cbd5")
+	)
 	(text "Keypad scanner"
 		(exclude_from_sim no)
 		(at 113.03 95.25 0)
@@ -4275,6 +4286,16 @@
 	)
 	(wire
 		(pts
+			(xy 198.12 148.59) (xy 193.04 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0136a9c7-2846-49f6-b98d-1399d516f0f1")
+	)
+	(wire
+		(pts
 			(xy 170.18 152.4) (xy 170.18 166.37)
 		)
 		(stroke
@@ -4315,6 +4336,16 @@
 	)
 	(wire
 		(pts
+			(xy 198.12 151.13) (xy 193.04 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2591d846-b69f-44af-bcec-870d265e3488")
+	)
+	(wire
+		(pts
 			(xy 344.17 204.47) (xy 308.61 204.47)
 		)
 		(stroke
@@ -4332,6 +4363,16 @@
 			(type default)
 		)
 		(uuid "2c7712e9-bda6-424d-9f1c-e6a48ba86121")
+	)
+	(wire
+		(pts
+			(xy 220.98 185.42) (xy 213.36 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ea4741f-6ce0-4d9b-8505-6b5d703e741b")
 	)
 	(wire
 		(pts
@@ -4355,6 +4396,16 @@
 	)
 	(wire
 		(pts
+			(xy 233.68 125.73) (xy 238.76 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "343d0af2-b33d-49aa-a538-2fa90881ed0e")
+	)
+	(wire
+		(pts
 			(xy 157.48 129.54) (xy 157.48 137.16)
 		)
 		(stroke
@@ -4372,6 +4423,16 @@
 			(type default)
 		)
 		(uuid "3a9e2dff-8cda-4563-8fa9-af158027219d")
+	)
+	(wire
+		(pts
+			(xy 198.12 123.19) (xy 193.04 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3bde5d02-042a-482a-a60d-d3424cecda03")
 	)
 	(wire
 		(pts
@@ -4535,6 +4596,16 @@
 	)
 	(wire
 		(pts
+			(xy 220.98 180.34) (xy 215.9 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "89ac0bc9-4cc8-4e3c-8aa7-1c820c21e6f8")
+	)
+	(wire
+		(pts
 			(xy 198.12 115.57) (xy 193.04 115.57)
 		)
 		(stroke
@@ -4542,6 +4613,26 @@
 			(type default)
 		)
 		(uuid "8b6f288e-d94b-49ed-a9ee-09d3e7107241")
+	)
+	(wire
+		(pts
+			(xy 220.98 182.88) (xy 213.36 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8fe9590c-d47a-4872-8be0-93436c8dd2af")
+	)
+	(wire
+		(pts
+			(xy 220.98 193.04) (xy 215.9 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "90def031-b742-4a3f-adf2-e9dbb40c4c62")
 	)
 	(wire
 		(pts
@@ -4572,6 +4663,16 @@
 			(type default)
 		)
 		(uuid "9e1d6a6a-851d-4063-8d07-f7b5f5cecbb7")
+	)
+	(wire
+		(pts
+			(xy 220.98 187.96) (xy 213.36 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5e69044-7ff4-4b11-a9f3-a0df9f9587f6")
 	)
 	(wire
 		(pts
@@ -4745,6 +4846,16 @@
 	)
 	(wire
 		(pts
+			(xy 220.98 190.5) (xy 213.36 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f20cc20d-6635-4203-9042-858712189ddd")
+	)
+	(wire
+		(pts
 			(xy 139.7 154.94) (xy 160.02 154.94)
 		)
 		(stroke
@@ -4862,6 +4973,16 @@
 			(justify right bottom)
 		)
 		(uuid "06c7e627-fc9d-4ca3-b139-64828952a8e1")
+	)
+	(label "SPARE_GPIO33"
+		(at 213.36 190.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "08651ba7-a098-4637-a20a-e812b39b295e")
 	)
 	(label "SCLK_A"
 		(at 165.1 58.42 0)
@@ -5152,6 +5273,16 @@
 			(justify right bottom)
 		)
 		(uuid "2b679f54-8158-48aa-a057-6f07bb15d075")
+	)
+	(label "SPARE_GPIO18"
+		(at 213.36 187.96 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "2bb96a51-79b6-4664-b52b-1965c8aa4d65")
 	)
 	(label "SCLK_B"
 		(at 209.55 82.55 0)
@@ -5573,6 +5704,16 @@
 		)
 		(uuid "5b2256f0-5297-450e-8d8d-6aa21da17cc8")
 	)
+	(label "SPARE_GPIO3"
+		(at 213.36 185.42 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "5bd48c5b-411a-4445-89c3-a7a7fd3d7fe8")
+	)
 	(label "MOSI_B"
 		(at 209.55 85.09 0)
 		(effects
@@ -5693,6 +5834,16 @@
 		)
 		(uuid "69d7661b-1590-4727-81b6-3c578af87768")
 	)
+	(label "SPARE_GPIO33"
+		(at 238.76 125.73 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6b57b827-689d-4b78-ae18-d66afa4b0e2a")
+	)
 	(label "CS_3"
 		(at 165.1 63.5 0)
 		(effects
@@ -5772,6 +5923,16 @@
 			(justify left bottom)
 		)
 		(uuid "76ab78ed-e347-4a41-a948-128d8cadc0c3")
+	)
+	(label "SPARE_GPIO2"
+		(at 213.36 182.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "7817abe5-6ab6-4e38-a38c-6e2738f51b8f")
 	)
 	(label "BL_PWM"
 		(at 232.41 87.63 180)
@@ -6393,6 +6554,16 @@
 		)
 		(uuid "ccfae017-9c91-4e9b-8272-ec58c0e125b6")
 	)
+	(label "SPARE_GPIO18"
+		(at 193.04 123.19 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "cd41096c-d0a5-4e66-a24b-6f8b5dbf4692")
+	)
 	(label "I2C_SDA"
 		(at 193.04 156.21 180)
 		(effects
@@ -6753,6 +6924,16 @@
 		)
 		(uuid "f9a172a5-6fee-4dfc-af27-652424d4bb22")
 	)
+	(label "SPARE_GPIO2"
+		(at 193.04 151.13 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f9e75ec0-5eb7-46ff-b158-ea3dc85d1abf")
+	)
 	(label "RST"
 		(at 119.38 53.34 0)
 		(effects
@@ -6772,6 +6953,16 @@
 			(justify left bottom)
 		)
 		(uuid "fbc18623-2c91-4326-aab3-5d653391db38")
+	)
+	(label "SPARE_GPIO3"
+		(at 193.04 148.59 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "fbcf33f0-75b8-4c3d-8c20-c3800d02eac6")
 	)
 	(label "COL_5"
 		(at 139.7 149.86 0)
@@ -9153,6 +9344,99 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector_Generic:Conn_01x06")
+		(at 226.06 185.42 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "501612ce-540c-4b6f-8bf5-2f2e8b40469e")
+		(property "Reference" "J102"
+			(at 228.6 185.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SPARE_GPIO"
+			(at 228.6 187.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical"
+			(at 226.06 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 226.06 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Spare GPIO pads for rework: bare 2.54 mm holes, not fitted"
+			(at 226.06 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a119e37a-ba01-4ccb-a20e-4a924d0cd871")
+		)
+		(pin "2"
+			(uuid "b68188f7-fbb8-4156-a30d-9cdc5954436b")
+		)
+		(pin "3"
+			(uuid "d0a21b83-d5a6-466b-aebd-0636dafaa77e")
+		)
+		(pin "4"
+			(uuid "9bac2187-e091-4eb6-82c6-ea70b9fe6257")
+		)
+		(pin "5"
+			(uuid "fa491fdb-36d5-4983-a659-bb18461a31cf")
+		)
+		(pin "6"
+			(uuid "d975877d-f628-464c-a0ea-bb5fc5e97152")
+		)
+		(instances
+			(project "deck"
+				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5"
+					(reference "J102")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:D")
 		(at 327.66 113.03 180)
 		(unit 1)
@@ -10160,6 +10444,84 @@
 			(project "deck"
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5"
 					(reference "D103")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 215.9 193.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "77670832-4246-432d-8981-26ef7a1e5612")
+		(property "Reference" "#PWR0151"
+			(at 215.9 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 215.9 198.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 215.9 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 215.9 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 215.9 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7b0adc7e-f912-4da3-b5bf-24aeec71fe6e")
+		)
+		(instances
+			(project "deck"
+				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5"
+					(reference "#PWR0151")
 					(unit 1)
 				)
 			)
@@ -13053,6 +13415,84 @@
 			(project "deck"
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5"
 					(reference "#PWR0103")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 215.9 180.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f02f26a5-9bb7-41b3-a7c2-946c7b422fc8")
+		(property "Reference" "#PWR0150"
+			(at 215.9 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 215.9 175.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 215.9 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 215.9 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 215.9 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "12c80c2e-8b00-4069-8cf5-f4b213355e99")
+		)
+		(instances
+			(project "deck"
+				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5"
+					(reference "#PWR0150")
 					(unit 1)
 				)
 			)
@@ -16076,468 +16516,6 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 215.9 180.34 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f02f26a5-9bb7-41b3-a7c2-946c7b422fc8")
-		(property "Reference" "#PWR0150"
-			(at 215.9 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 215.9 175.26 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 215.9 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 215.9 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 215.9 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "12c80c2e-8b00-4069-8cf5-f4b213355e99")
-		)
-		(instances
-			(project "deck"
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5"
-					(reference "#PWR0150")
-					(unit 1)
-				)
-			)
-		)
-	)
-
-	(symbol
-		(lib_id "power:GND")
-		(at 215.9 193.04 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "77670832-4246-432d-8981-26ef7a1e5612")
-		(property "Reference" "#PWR0151"
-			(at 215.9 199.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 215.9 198.12 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 215.9 193.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 215.9 193.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 215.9 193.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7b0adc7e-f912-4da3-b5bf-24aeec71fe6e")
-		)
-		(instances
-			(project "deck"
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5"
-					(reference "#PWR0151")
-					(unit 1)
-				)
-			)
-		)
-	)
-
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x06")
-		(at 226.06 185.42 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "501612ce-540c-4b6f-8bf5-2f2e8b40469e")
-		(property "Reference" "J102"
-			(at 228.6 185.42 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "SPARE_GPIO"
-			(at 228.6 187.96 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical"
-			(at 226.06 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 226.06 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Spare GPIO pads for rework: bare 2.54 mm holes, not fitted"
-			(at 226.06 185.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a119e37a-ba01-4ccb-a20e-4a924d0cd871")
-		)
-		(pin "2"
-			(uuid "b68188f7-fbb8-4156-a30d-9cdc5954436b")
-		)
-		(pin "3"
-			(uuid "d0a21b83-d5a6-466b-aebd-0636dafaa77e")
-		)
-		(pin "4"
-			(uuid "9bac2187-e091-4eb6-82c6-ea70b9fe6257")
-		)
-		(pin "5"
-			(uuid "fa491fdb-36d5-4983-a659-bb18461a31cf")
-		)
-		(pin "6"
-			(uuid "d975877d-f628-464c-a0ea-bb5fc5e97152")
-		)
-		(instances
-			(project "deck"
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5"
-					(reference "J102")
-					(unit 1)
-				)
-			)
-		)
-	)
-
-	(wire
-		(pts
-			(xy 220.98 180.34) (xy 215.9 180.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "89ac0bc9-4cc8-4e3c-8aa7-1c820c21e6f8")
-	)
-
-	(wire
-		(pts
-			(xy 220.98 193.04) (xy 215.9 193.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "90def031-b742-4a3f-adf2-e9dbb40c4c62")
-	)
-
-	(wire
-		(pts
-			(xy 220.98 182.88) (xy 213.36 182.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8fe9590c-d47a-4872-8be0-93436c8dd2af")
-	)
-
-	(label "SPARE_GPIO2"
-		(at 213.36 182.88 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "7817abe5-6ab6-4e38-a38c-6e2738f51b8f")
-	)
-
-	(wire
-		(pts
-			(xy 220.98 185.42) (xy 213.36 185.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2ea4741f-6ce0-4d9b-8505-6b5d703e741b")
-	)
-
-	(label "SPARE_GPIO3"
-		(at 213.36 185.42 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "5bd48c5b-411a-4445-89c3-a7a7fd3d7fe8")
-	)
-
-	(wire
-		(pts
-			(xy 220.98 187.96) (xy 213.36 187.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a5e69044-7ff4-4b11-a9f3-a0df9f9587f6")
-	)
-
-	(label "SPARE_GPIO18"
-		(at 213.36 187.96 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "2bb96a51-79b6-4664-b52b-1965c8aa4d65")
-	)
-
-	(wire
-		(pts
-			(xy 220.98 190.5) (xy 213.36 190.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f20cc20d-6635-4203-9042-858712189ddd")
-	)
-
-	(label "SPARE_GPIO33"
-		(at 213.36 190.5 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "08651ba7-a098-4637-a20a-e812b39b295e")
-	)
-
-	(wire
-		(pts
-			(xy 198.12 123.19) (xy 193.04 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3bde5d02-042a-482a-a60d-d3424cecda03")
-	)
-
-	(label "SPARE_GPIO18"
-		(at 193.04 123.19 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "cd41096c-d0a5-4e66-a24b-6f8b5dbf4692")
-	)
-
-	(wire
-		(pts
-			(xy 198.12 148.59) (xy 193.04 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0136a9c7-2846-49f6-b98d-1399d516f0f1")
-	)
-
-	(label "SPARE_GPIO3"
-		(at 193.04 148.59 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "fbcf33f0-75b8-4c3d-8c20-c3800d02eac6")
-	)
-
-	(wire
-		(pts
-			(xy 198.12 151.13) (xy 193.04 151.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2591d846-b69f-44af-bcec-870d265e3488")
-	)
-
-	(label "SPARE_GPIO2"
-		(at 193.04 151.13 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "f9e75ec0-5eb7-46ff-b158-ea3dc85d1abf")
-	)
-
-	(wire
-		(pts
-			(xy 233.68 125.73) (xy 238.76 125.73)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "343d0af2-b33d-49aa-a538-2fa90881ed0e")
-	)
-
-	(label "SPARE_GPIO33"
-		(at 238.76 125.73 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "6b57b827-689d-4b78-ae18-d66afa4b0e2a")
-	)
-
-	(text "Spare GPIOs: pads only, not fitted. Wire or a header\nfor rework on this first board."
-		(exclude_from_sim no)
-		(at 200.66 203.2 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "2b52f1ab-f3f3-4f44-b693-12307c11cbd5")
-	)
-
 	(sheet_instances
 		(path "/"
 			(page "1")
