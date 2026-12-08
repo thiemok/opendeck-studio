@@ -2084,7 +2084,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_SK6812_EC15_1.5x1.5mm"
 			(at 241.3 127 0)
 			(hide yes)
 			(show_name no)
@@ -2108,6 +2108,17 @@
 		)
 		(property "Description" "Addressable RGB LED, 1.5x1.5 mm, 5 mA per colour, GRB, 3.7-5.5 V"
 			(at 241.3 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2890035"
+			(at 241.3 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2256,7 +2267,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_SK6812_EC15_1.5x1.5mm"
 			(at 241.3 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -2280,6 +2291,17 @@
 		)
 		(property "Description" "Addressable RGB LED, 1.5x1.5 mm, 5 mA per colour, GRB, 3.7-5.5 V"
 			(at 241.3 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2890035"
+			(at 241.3 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2597,7 +2619,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_SK6812_EC15_1.5x1.5mm"
 			(at 165.1 127 0)
 			(hide yes)
 			(show_name no)
@@ -2621,6 +2643,17 @@
 		)
 		(property "Description" "Addressable RGB LED, 1.5x1.5 mm, 5 mA per colour, GRB, 3.7-5.5 V"
 			(at 165.1 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2890035"
+			(at 165.1 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2687,7 +2720,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_SK6812_EC15_1.5x1.5mm"
 			(at 241.3 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -2711,6 +2744,17 @@
 		)
 		(property "Description" "Addressable RGB LED, 1.5x1.5 mm, 5 mA per colour, GRB, 3.7-5.5 V"
 			(at 241.3 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2890035"
+			(at 241.3 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2777,7 +2821,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_SK6812_EC15_1.5x1.5mm"
 			(at 127 127 0)
 			(hide yes)
 			(show_name no)
@@ -2801,6 +2845,17 @@
 		)
 		(property "Description" "Addressable RGB LED, 1.5x1.5 mm, 5 mA per colour, GRB, 3.7-5.5 V"
 			(at 127 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2890035"
+			(at 127 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2953,7 +3008,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_SK6812_EC15_1.5x1.5mm"
 			(at 50.8 127 0)
 			(hide yes)
 			(show_name no)
@@ -2977,6 +3032,17 @@
 		)
 		(property "Description" "Addressable RGB LED, 1.5x1.5 mm, 5 mA per colour, GRB, 3.7-5.5 V"
 			(at 50.8 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2890035"
+			(at 50.8 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3706,7 +3772,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_SK6812_EC15_1.5x1.5mm"
 			(at 127 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -3730,6 +3796,17 @@
 		)
 		(property "Description" "Addressable RGB LED, 1.5x1.5 mm, 5 mA per colour, GRB, 3.7-5.5 V"
 			(at 127 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2890035"
+			(at 127 203.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5452,7 +5529,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_SK6812_EC15_1.5x1.5mm"
 			(at 88.9 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -5476,6 +5553,17 @@
 		)
 		(property "Description" "Addressable RGB LED, 1.5x1.5 mm, 5 mA per colour, GRB, 3.7-5.5 V"
 			(at 88.9 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2890035"
+			(at 88.9 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6374,7 +6462,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_SK6812_EC15_1.5x1.5mm"
 			(at 127 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -6398,6 +6486,17 @@
 		)
 		(property "Description" "Addressable RGB LED, 1.5x1.5 mm, 5 mA per colour, GRB, 3.7-5.5 V"
 			(at 127 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2890035"
+			(at 127 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7461,7 +7560,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_SK6812_EC15_1.5x1.5mm"
 			(at 165.1 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -7485,6 +7584,17 @@
 		)
 		(property "Description" "Addressable RGB LED, 1.5x1.5 mm, 5 mA per colour, GRB, 3.7-5.5 V"
 			(at 165.1 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2890035"
+			(at 165.1 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7883,7 +7993,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_SK6812_EC15_1.5x1.5mm"
 			(at 241.3 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -7907,6 +8017,17 @@
 		)
 		(property "Description" "Addressable RGB LED, 1.5x1.5 mm, 5 mA per colour, GRB, 3.7-5.5 V"
 			(at 241.3 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2890035"
+			(at 241.3 203.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8886,7 +9007,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_SK6812_EC15_1.5x1.5mm"
 			(at 50.8 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -8910,6 +9031,17 @@
 		)
 		(property "Description" "Addressable RGB LED, 1.5x1.5 mm, 5 mA per colour, GRB, 3.7-5.5 V"
 			(at 50.8 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2890035"
+			(at 50.8 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9058,7 +9190,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_SK6812_EC15_1.5x1.5mm"
 			(at 88.9 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -9082,6 +9214,17 @@
 		)
 		(property "Description" "Addressable RGB LED, 1.5x1.5 mm, 5 mA per colour, GRB, 3.7-5.5 V"
 			(at 88.9 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2890035"
+			(at 88.9 203.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9148,7 +9291,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_SK6812_EC15_1.5x1.5mm"
 			(at 88.9 127 0)
 			(hide yes)
 			(show_name no)
@@ -9172,6 +9315,17 @@
 		)
 		(property "Description" "Addressable RGB LED, 1.5x1.5 mm, 5 mA per colour, GRB, 3.7-5.5 V"
 			(at 88.9 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2890035"
+			(at 88.9 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9567,7 +9721,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_SK6812_EC15_1.5x1.5mm"
 			(at 203.2 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -9591,6 +9745,17 @@
 		)
 		(property "Description" "Addressable RGB LED, 1.5x1.5 mm, 5 mA per colour, GRB, 3.7-5.5 V"
 			(at 203.2 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2890035"
+			(at 203.2 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9821,7 +9986,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_SK6812_EC15_1.5x1.5mm"
 			(at 203.2 127 0)
 			(hide yes)
 			(show_name no)
@@ -9845,6 +10010,17 @@
 		)
 		(property "Description" "Addressable RGB LED, 1.5x1.5 mm, 5 mA per colour, GRB, 3.7-5.5 V"
 			(at 203.2 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2890035"
+			(at 203.2 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10329,7 +10505,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_SK6812_EC15_1.5x1.5mm"
 			(at 203.2 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -10353,6 +10529,17 @@
 		)
 		(property "Description" "Addressable RGB LED, 1.5x1.5 mm, 5 mA per colour, GRB, 3.7-5.5 V"
 			(at 203.2 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2890035"
+			(at 203.2 203.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10756,7 +10943,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_SK6812_EC15_1.5x1.5mm"
 			(at 50.8 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -10780,6 +10967,17 @@
 		)
 		(property "Description" "Addressable RGB LED, 1.5x1.5 mm, 5 mA per colour, GRB, 3.7-5.5 V"
 			(at 50.8 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2890035"
+			(at 50.8 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11186,7 +11384,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_SK6812_EC15_1.5x1.5mm"
 			(at 165.1 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -11210,6 +11408,17 @@
 		)
 		(property "Description" "Addressable RGB LED, 1.5x1.5 mm, 5 mA per colour, GRB, 3.7-5.5 V"
 			(at 165.1 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2890035"
+			(at 165.1 203.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12847,7 +13056,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_SK6812_EC15_1.5x1.5mm"
 			(at 50.8 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -12871,6 +13080,17 @@
 		)
 		(property "Description" "Addressable RGB LED, 1.5x1.5 mm, 5 mA per colour, GRB, 3.7-5.5 V"
 			(at 50.8 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2890035"
+			(at 50.8 203.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13434,7 +13654,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_SK6812_EC15_1.5x1.5mm"
 			(at 127 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -13458,6 +13678,17 @@
 		)
 		(property "Description" "Addressable RGB LED, 1.5x1.5 mm, 5 mA per colour, GRB, 3.7-5.5 V"
 			(at 127 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2890035"
+			(at 127 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13606,7 +13837,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_SK6812_EC15_1.5x1.5mm"
 			(at 165.1 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -13630,6 +13861,17 @@
 		)
 		(property "Description" "Addressable RGB LED, 1.5x1.5 mm, 5 mA per colour, GRB, 3.7-5.5 V"
 			(at 165.1 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2890035"
+			(at 165.1 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14715,7 +14957,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_SK6812_EC15_1.5x1.5mm"
 			(at 88.9 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -14739,6 +14981,17 @@
 		)
 		(property "Description" "Addressable RGB LED, 1.5x1.5 mm, 5 mA per colour, GRB, 3.7-5.5 V"
 			(at 88.9 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2890035"
+			(at 88.9 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14805,7 +15058,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_SK6812_EC15_1.5x1.5mm"
 			(at 203.2 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -14829,6 +15082,17 @@
 		)
 		(property "Description" "Addressable RGB LED, 1.5x1.5 mm, 5 mA per colour, GRB, 3.7-5.5 V"
 			(at 203.2 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2890035"
+			(at 203.2 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
