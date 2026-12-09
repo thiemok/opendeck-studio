@@ -892,7 +892,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "opendeck:SK6805-EC15"
+		(symbol "opendeck:SK6812MINI-EA"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -909,7 +909,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "SK6805-EC15"
+			(property "Value" "SK6812MINI-EA"
 				(at 1.27 8.89 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -920,7 +920,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 				(at 0 -25.4 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -931,7 +931,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2108251530_OPSCO-Optoelectronics-SK6805-EC15_C2890035.pdf"
+			(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304101800_OPSCO-Optoelectronics-SK6812MINI-EA_C5378731.pdf"
 				(at 0 -27.94 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -942,7 +942,7 @@
 					)
 				)
 			)
-			(property "Description" "Addressable RGB LED, 1.5x1.5 mm, 5 mA per colour, GRB, 3.7-5.5 V"
+			(property "Description" "Addressable RGB LED, reverse mount (sits on the back, shines through a board cut-out), 3.2x2.8 mm, 12 mA per colour, GRB, 3.7-5.5 V"
 				(at 0 -30.48 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -953,7 +953,7 @@
 					)
 				)
 			)
-			(symbol "SK6805-EC15_0_1"
+			(symbol "SK6812MINI-EA_0_1"
 				(rectangle
 					(start -7.62 5.08)
 					(end 7.62 -5.08)
@@ -966,7 +966,7 @@
 					)
 				)
 			)
-			(symbol "SK6805-EC15_1_1"
+			(symbol "SK6812MINI-EA_1_1"
 				(pin input line
 					(at -10.16 0 0)
 					(length 2.54)
@@ -977,7 +977,7 @@
 							)
 						)
 					)
-					(number "1"
+					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -995,7 +995,7 @@
 							)
 						)
 					)
-					(number "2"
+					(number "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1013,7 +1013,7 @@
 							)
 						)
 					)
-					(number "3"
+					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1031,7 +1031,7 @@
 							)
 						)
 					)
-					(number "4"
+					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1449,7 +1449,7 @@
 		)
 		(uuid "2f60bd2e-5a19-4f76-8440-1f1c96186e96")
 	)
-	(text "LED ring: 24 x SK6805-EC15, chained DIN to DOUT"
+	(text "LED ring: 15 x SK6812MINI-EA, reverse mount on the back, chained DIN to DOUT (6 o'clock position left empty)"
 		(exclude_from_sim no)
 		(at 20.32 15.24 0)
 		(effects
@@ -1488,36 +1488,6 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 203.2) (xy 154.94 203.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0552f1f8-5cc3-4a88-8e33-8bcc210268f0")
-	)
-	(wire
-		(pts
-			(xy 137.16 50.8) (xy 154.94 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "07e349b2-547f-44d3-a95c-bef37224e28a")
-	)
-	(wire
-		(pts
-			(xy 137.16 152.4) (xy 154.94 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "104cb9af-1144-4e06-b353-bfecc2f2f072")
-	)
-	(wire
-		(pts
 			(xy 328.93 77.47) (xy 328.93 85.09)
 		)
 		(stroke
@@ -1525,36 +1495,6 @@
 			(type default)
 		)
 		(uuid "119aae70-c325-4c1b-a32c-bc1b83ca54d4")
-	)
-	(wire
-		(pts
-			(xy 99.06 203.2) (xy 116.84 203.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "16d7f93a-b67e-4cf1-ae49-9db0e4a39466")
-	)
-	(wire
-		(pts
-			(xy 35.56 101.6) (xy 40.64 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1945285e-e1d6-4bbe-a65e-9ddebf41c800")
-	)
-	(wire
-		(pts
-			(xy 269.24 185.42) (xy 35.56 185.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "23b06a4a-59e6-4f0c-a010-a819e019e12c")
 	)
 	(wire
 		(pts
@@ -1568,56 +1508,6 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 101.6) (xy 78.74 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "27a479b6-5d25-41f5-bbce-40064cbb94ae")
-	)
-	(wire
-		(pts
-			(xy 175.26 203.2) (xy 193.04 203.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "281d2163-c6ac-42d6-9ce0-d4d93297ce23")
-	)
-	(wire
-		(pts
-			(xy 269.24 83.82) (xy 35.56 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "398fe537-94c2-42f6-81f8-4e206425bdb2")
-	)
-	(wire
-		(pts
-			(xy 35.56 203.2) (xy 40.64 203.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3d480111-7124-4214-a196-ee33bc9ab70c")
-	)
-	(wire
-		(pts
-			(xy 175.26 101.6) (xy 193.04 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4a2d9759-2e38-4117-91ad-9e9bb29da950")
-	)
-	(wire
-		(pts
 			(xy 313.69 72.39) (xy 321.31 72.39)
 		)
 		(stroke
@@ -1625,26 +1515,6 @@
 			(type default)
 		)
 		(uuid "4b426b0c-b71c-4bcf-b0de-bd3a597e77f4")
-	)
-	(wire
-		(pts
-			(xy 213.36 203.2) (xy 231.14 203.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "51f7bbf6-61cd-44b8-b414-2314540560ec")
-	)
-	(wire
-		(pts
-			(xy 269.24 134.62) (xy 35.56 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "547fad11-4760-4d27-807e-c1bd02fdc715")
 	)
 	(wire
 		(pts
@@ -1658,16 +1528,6 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 152.4) (xy 78.74 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5babec1f-7af5-4798-8b8f-949e62fd9ff2")
-	)
-	(wire
-		(pts
 			(xy 307.34 72.39) (xy 313.69 72.39)
 		)
 		(stroke
@@ -1678,36 +1538,6 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 50.8) (xy 116.84 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "633eb8db-dc20-4e25-a8f7-ce3aca8889b1")
-	)
-	(wire
-		(pts
-			(xy 175.26 152.4) (xy 193.04 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "69e13b70-96db-431f-947d-852da9617999")
-	)
-	(wire
-		(pts
-			(xy 251.46 203.2) (xy 261.62 203.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6c531139-98e2-4ef2-9bff-4232b29b46c3")
-	)
-	(wire
-		(pts
 			(xy 328.93 72.39) (xy 330.2 72.39)
 		)
 		(stroke
@@ -1715,46 +1545,6 @@
 			(type default)
 		)
 		(uuid "845c7780-94ca-40dd-8d01-3774a4dfa442")
-	)
-	(wire
-		(pts
-			(xy 35.56 152.4) (xy 40.64 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8509e039-8953-493b-8116-bb2abdb746b3")
-	)
-	(wire
-		(pts
-			(xy 269.24 50.8) (xy 269.24 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "869940a3-4b41-41ce-b7e5-7376f9ed74e7")
-	)
-	(wire
-		(pts
-			(xy 251.46 152.4) (xy 269.24 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8f500478-45e3-4768-8c09-616bf5e29504")
-	)
-	(wire
-		(pts
-			(xy 251.46 50.8) (xy 269.24 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8f8a6aa0-f1fa-49ed-ac77-4e681503caa8")
 	)
 	(wire
 		(pts
@@ -1778,66 +1568,6 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 101.6) (xy 154.94 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9a4ac359-9166-4343-a53f-63a9d7d43220")
-	)
-	(wire
-		(pts
-			(xy 30.48 50.8) (xy 40.64 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a2e6ec6d-2e26-4f14-bb90-f1189e698757")
-	)
-	(wire
-		(pts
-			(xy 35.56 83.82) (xy 35.56 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a3b9dc4e-5b74-4fd2-a812-3fab94232000")
-	)
-	(wire
-		(pts
-			(xy 269.24 101.6) (xy 269.24 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a6d0ac38-5d6f-45f7-8f95-c4710ad55e38")
-	)
-	(wire
-		(pts
-			(xy 213.36 152.4) (xy 231.14 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ace5853f-aba0-4592-92df-6d59d600e58c")
-	)
-	(wire
-		(pts
-			(xy 60.96 50.8) (xy 78.74 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "aecafee8-146c-4473-b81b-c4dcaa394918")
-	)
-	(wire
-		(pts
 			(xy 318.77 85.09) (xy 321.31 85.09)
 		)
 		(stroke
@@ -1845,66 +1575,6 @@
 			(type default)
 		)
 		(uuid "b0822ec5-2cec-44e0-9d29-5f4d00ed5fd1")
-	)
-	(wire
-		(pts
-			(xy 269.24 152.4) (xy 269.24 185.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b2bdf4d4-6ff1-441a-b742-4285ab9ff27b")
-	)
-	(wire
-		(pts
-			(xy 213.36 50.8) (xy 231.14 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b8b84270-b271-4fac-962e-f3cd035c9f95")
-	)
-	(wire
-		(pts
-			(xy 175.26 50.8) (xy 193.04 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "be292982-809c-49ca-82d3-37bbb50f10ba")
-	)
-	(wire
-		(pts
-			(xy 35.56 185.42) (xy 35.56 203.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c58d97a3-e179-43a8-8e84-ee5d29c13532")
-	)
-	(wire
-		(pts
-			(xy 251.46 101.6) (xy 269.24 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d26d3a57-4e4f-400c-9e0b-927c2efb9e2d")
-	)
-	(wire
-		(pts
-			(xy 35.56 134.62) (xy 35.56 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d3af54fb-08fd-4c3c-be33-d0f03b80fa6a")
 	)
 	(wire
 		(pts
@@ -1928,16 +1598,6 @@
 	)
 	(wire
 		(pts
-			(xy 213.36 101.6) (xy 231.14 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ded9712b-8a1a-4aae-ba19-3135a7c240ac")
-	)
-	(wire
-		(pts
 			(xy 318.77 85.09) (xy 318.77 87.63)
 		)
 		(stroke
@@ -1955,36 +1615,6 @@
 			(type default)
 		)
 		(uuid "f062f6a0-b691-445a-8b96-bb61af34a404")
-	)
-	(wire
-		(pts
-			(xy 99.06 152.4) (xy 116.84 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f61a7d27-8777-4754-9a4f-adaff8df3c36")
-	)
-	(wire
-		(pts
-			(xy 60.96 203.2) (xy 78.74 203.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f7ec669d-21c0-4ae9-8cd1-295d49739358")
-	)
-	(wire
-		(pts
-			(xy 99.06 101.6) (xy 116.84 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fa96d6d1-0863-4576-b7dc-94db23c0a87f")
 	)
 	(hierarchical_label "ENC_B"
 		(shape output)
@@ -2032,7 +1662,7 @@
 	)
 	(hierarchical_label "DOUT"
 		(shape output)
-		(at 261.62 203.2 0)
+		(at 147.32 152.4 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2053,7 +1683,7 @@
 		(uuid "f504b6b5-3da6-4e7a-be5f-569ff1d2c554")
 	)
 	(symbol
-		(lib_id "opendeck:SK6805-EC15")
+		(lib_id "opendeck:SK6812MINI-EA")
 		(at 241.3 101.6 0)
 		(unit 1)
 		(body_style 1)
@@ -2064,7 +1694,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0067b56e-5125-445c-95a1-e13393af6758")
-		(property "Reference" "D1822"
+		(property "Reference" "D1812"
 			(at 257.81 95.1798 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2074,7 +1704,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6805-EC15"
+		(property "Value" "SK6812MINI-EA"
 			(at 257.81 97.7198 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2084,7 +1714,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812_EC15_1.5x1.5mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 241.3 127 0)
 			(hide yes)
 			(show_name no)
@@ -2095,7 +1725,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2108251530_OPSCO-Optoelectronics-SK6805-EC15_C2890035.pdf"
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304101800_OPSCO-Optoelectronics-SK6812MINI-EA_C5378731.pdf"
 			(at 241.3 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -2106,7 +1736,7 @@
 				)
 			)
 		)
-		(property "Description" "Addressable RGB LED, 1.5x1.5 mm, 5 mA per colour, GRB, 3.7-5.5 V"
+		(property "Description" "Addressable RGB LED, reverse mount (sits on the back, shines through a board cut-out), 3.2x2.8 mm, 12 mA per colour, GRB, 3.7-5.5 V"
 			(at 241.3 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -2117,7 +1747,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2890035"
+		(property "LCSC" "C5378731"
 			(at 241.3 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -2143,100 +1773,18 @@
 		(instances
 			(project "deck"
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "D1922")
+					(reference "D1912")
 					(unit 1)
 				)
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "D1822")
+					(reference "D1812")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 203.2 210.82 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "00784761-8c88-4455-9818-ef921d03d241")
-		(property "Reference" "#PWR01874"
-			(at 203.2 217.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 203.2 215.9 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 203.2 210.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 203.2 210.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 203.2 210.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ed16eb16-fca3-478b-b691-9450edd41d6f")
-		)
-		(instances
-			(project "deck"
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "#PWR01977")
-					(unit 1)
-				)
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "#PWR01874")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "opendeck:SK6805-EC15")
+		(lib_id "opendeck:SK6812MINI-EA")
 		(at 241.3 50.8 0)
 		(unit 1)
 		(body_style 1)
@@ -2247,7 +1795,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "00d055bc-6e14-47b7-9b15-4b68862177a1")
-		(property "Reference" "D1821"
+		(property "Reference" "D1806"
 			(at 257.81 44.3798 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2257,7 +1805,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6805-EC15"
+		(property "Value" "SK6812MINI-EA"
 			(at 257.81 46.9198 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2267,7 +1815,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812_EC15_1.5x1.5mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 241.3 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -2278,7 +1826,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2108251530_OPSCO-Optoelectronics-SK6805-EC15_C2890035.pdf"
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304101800_OPSCO-Optoelectronics-SK6812MINI-EA_C5378731.pdf"
 			(at 241.3 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -2289,7 +1837,7 @@
 				)
 			)
 		)
-		(property "Description" "Addressable RGB LED, 1.5x1.5 mm, 5 mA per colour, GRB, 3.7-5.5 V"
+		(property "Description" "Addressable RGB LED, reverse mount (sits on the back, shines through a board cut-out), 3.2x2.8 mm, 12 mA per colour, GRB, 3.7-5.5 V"
 			(at 241.3 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -2300,7 +1848,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2890035"
+		(property "LCSC" "C5378731"
 			(at 241.3 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -2326,280 +1874,18 @@
 		(instances
 			(project "deck"
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "D1921")
+					(reference "D1906")
 					(unit 1)
 				)
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "D1821")
+					(reference "D1806")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
-		(at 182.88 217.17 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "00fb25f5-0abc-4c53-ba19-d2ffa4d3c72a")
-		(property "Reference" "#PWR01865"
-			(at 182.88 220.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 182.88 212.09 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 182.88 217.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 182.88 217.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 182.88 217.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d6816455-efb7-47c6-b848-7efea77d8b53")
-		)
-		(instances
-			(project "deck"
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "#PWR01968")
-					(unit 1)
-				)
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "#PWR01865")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 203.2 144.78 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "013535cc-4f72-40e5-ac69-1c4abb47a590")
-		(property "Reference" "#PWR01871"
-			(at 199.39 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 207.01 144.7799 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 203.2 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 203.2 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 203.2 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "688468cb-f107-4042-9945-ed0835541618")
-		)
-		(instances
-			(project "deck"
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "#PWR01974")
-					(unit 1)
-				)
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "#PWR01871")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 144.78 220.98 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "02adbb91-cb7a-4d97-b042-d23006a360cb")
-		(property "Reference" "C1813"
-			(at 148.59 219.7099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "100n"
-			(at 148.59 222.2499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 143.8148 217.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 144.78 220.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 144.78 220.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C14663"
-			(at 144.78 220.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "3e1850c9-dbf9-4760-bf12-0f8d678ebc83")
-		)
-		(pin "1"
-			(uuid "ab8f1353-2e20-4543-985c-8360b4f70f72")
-		)
-		(instances
-			(project "deck"
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "C1913")
-					(unit 1)
-				)
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "C1813")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "opendeck:SK6805-EC15")
+		(lib_id "opendeck:SK6812MINI-EA")
 		(at 165.1 101.6 0)
 		(unit 1)
 		(body_style 1)
@@ -2610,7 +1896,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0612ec7a-9159-446e-acd6-6c86ed46b68e")
-		(property "Reference" "D1814"
+		(property "Reference" "D1810"
 			(at 181.61 95.1798 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2620,7 +1906,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6805-EC15"
+		(property "Value" "SK6812MINI-EA"
 			(at 181.61 97.7198 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2630,7 +1916,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812_EC15_1.5x1.5mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 165.1 127 0)
 			(hide yes)
 			(show_name no)
@@ -2641,7 +1927,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2108251530_OPSCO-Optoelectronics-SK6805-EC15_C2890035.pdf"
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304101800_OPSCO-Optoelectronics-SK6812MINI-EA_C5378731.pdf"
 			(at 165.1 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -2652,7 +1938,7 @@
 				)
 			)
 		)
-		(property "Description" "Addressable RGB LED, 1.5x1.5 mm, 5 mA per colour, GRB, 3.7-5.5 V"
+		(property "Description" "Addressable RGB LED, reverse mount (sits on the back, shines through a board cut-out), 3.2x2.8 mm, 12 mA per colour, GRB, 3.7-5.5 V"
 			(at 165.1 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -2663,7 +1949,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2890035"
+		(property "LCSC" "C5378731"
 			(at 165.1 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -2689,119 +1975,18 @@
 		(instances
 			(project "deck"
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "D1914")
+					(reference "D1910")
 					(unit 1)
 				)
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "D1814")
+					(reference "D1810")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "opendeck:SK6805-EC15")
-		(at 241.3 152.4 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "063a3d21-956f-4304-b00f-9404a4ad6d4e")
-		(property "Reference" "D1823"
-			(at 257.81 145.9798 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SK6805-EC15"
-			(at 257.81 148.5198 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_SK6812_EC15_1.5x1.5mm"
-			(at 241.3 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2108251530_OPSCO-Optoelectronics-SK6805-EC15_C2890035.pdf"
-			(at 241.3 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Addressable RGB LED, 1.5x1.5 mm, 5 mA per colour, GRB, 3.7-5.5 V"
-			(at 241.3 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C2890035"
-			(at 241.3 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "38053e8b-ecf8-4081-9ecd-bcb673b03f53")
-		)
-		(pin "3"
-			(uuid "2d0351dd-2e79-47d5-8078-1e2fd6aa0675")
-		)
-		(pin "2"
-			(uuid "61443831-e64e-4397-8f1f-8d35d65c472a")
-		)
-		(pin "4"
-			(uuid "8524c4f0-b886-40be-8275-84388fb645d3")
-		)
-		(instances
-			(project "deck"
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "D1923")
-					(unit 1)
-				)
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "D1823")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "opendeck:SK6805-EC15")
+		(lib_id "opendeck:SK6812MINI-EA")
 		(at 127 101.6 0)
 		(unit 1)
 		(body_style 1)
@@ -2812,7 +1997,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0640c530-763b-4621-ba58-b0f6dcc452f9")
-		(property "Reference" "D1810"
+		(property "Reference" "D1809"
 			(at 143.51 95.1798 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2822,7 +2007,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6805-EC15"
+		(property "Value" "SK6812MINI-EA"
 			(at 143.51 97.7198 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2832,7 +2017,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812_EC15_1.5x1.5mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 127 127 0)
 			(hide yes)
 			(show_name no)
@@ -2843,7 +2028,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2108251530_OPSCO-Optoelectronics-SK6805-EC15_C2890035.pdf"
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304101800_OPSCO-Optoelectronics-SK6812MINI-EA_C5378731.pdf"
 			(at 127 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -2854,7 +2039,7 @@
 				)
 			)
 		)
-		(property "Description" "Addressable RGB LED, 1.5x1.5 mm, 5 mA per colour, GRB, 3.7-5.5 V"
+		(property "Description" "Addressable RGB LED, reverse mount (sits on the back, shines through a board cut-out), 3.2x2.8 mm, 12 mA per colour, GRB, 3.7-5.5 V"
 			(at 127 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -2865,7 +2050,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2890035"
+		(property "LCSC" "C5378731"
 			(at 127 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -2891,11 +2076,11 @@
 		(instances
 			(project "deck"
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "D1910")
+					(reference "D1909")
 					(unit 1)
 				)
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "D1810")
+					(reference "D1809")
 					(unit 1)
 				)
 			)
@@ -2913,7 +2098,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0646a25d-fa38-4e64-8fe2-d0f5e378975c")
-		(property "Reference" "C1806"
+		(property "Reference" "C1804"
 			(at 110.49 67.3099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2988,18 +2173,18 @@
 		(instances
 			(project "deck"
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "C1906")
+					(reference "C1904")
 					(unit 1)
 				)
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "C1806")
+					(reference "C1804")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "opendeck:SK6805-EC15")
+		(lib_id "opendeck:SK6812MINI-EA")
 		(at 50.8 101.6 0)
 		(unit 1)
 		(body_style 1)
@@ -3010,7 +2195,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "06854e0b-d52c-475b-98cb-e8c95180ad99")
-		(property "Reference" "D1802"
+		(property "Reference" "D1807"
 			(at 67.31 95.1798 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3020,7 +2205,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6805-EC15"
+		(property "Value" "SK6812MINI-EA"
 			(at 67.31 97.7198 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3030,7 +2215,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812_EC15_1.5x1.5mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 50.8 127 0)
 			(hide yes)
 			(show_name no)
@@ -3041,7 +2226,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2108251530_OPSCO-Optoelectronics-SK6805-EC15_C2890035.pdf"
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304101800_OPSCO-Optoelectronics-SK6812MINI-EA_C5378731.pdf"
 			(at 50.8 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -3052,7 +2237,7 @@
 				)
 			)
 		)
-		(property "Description" "Addressable RGB LED, 1.5x1.5 mm, 5 mA per colour, GRB, 3.7-5.5 V"
+		(property "Description" "Addressable RGB LED, reverse mount (sits on the back, shines through a board cut-out), 3.2x2.8 mm, 12 mA per colour, GRB, 3.7-5.5 V"
 			(at 50.8 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -3063,7 +2248,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2890035"
+		(property "LCSC" "C5378731"
 			(at 50.8 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -3089,94 +2274,11 @@
 		(instances
 			(project "deck"
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "D1902")
+					(reference "D1907")
 					(unit 1)
 				)
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "D1802")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 88.9 195.58 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0702caac-40ce-4b7f-90a3-5ad20e426c24")
-		(property "Reference" "#PWR01825"
-			(at 85.09 195.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 92.71 195.5799 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 88.9 195.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 88.9 195.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 88.9 195.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1cc36201-fe56-483b-8c4d-8e75fc907722")
-		)
-		(instances
-			(project "deck"
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "#PWR01928")
-					(unit 1)
-				)
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "#PWR01825")
+					(reference "D1807")
 					(unit 1)
 				)
 			)
@@ -3259,88 +2361,6 @@
 				)
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
 					(reference "#PWR01901")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 259.08 173.99 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0ea8020b-76c4-46a5-9546-59d029f40a79")
-		(property "Reference" "#PWR01896"
-			(at 259.08 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 259.08 179.07 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 259.08 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 259.08 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 259.08 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "771f3329-75f1-4ffe-9bf1-477e5b7c74a8")
-		)
-		(instances
-			(project "deck"
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "#PWR01999")
-					(unit 1)
-				)
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "#PWR01896")
 					(unit 1)
 				)
 			)
@@ -3430,88 +2450,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
-		(at 182.88 166.37 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "16a30c36-27d1-4174-ad40-365f50d4e150")
-		(property "Reference" "#PWR01863"
-			(at 182.88 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 182.88 161.29 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 182.88 166.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 182.88 166.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 182.88 166.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e51459c5-0978-4bde-a92e-ab7f940c383f")
-		)
-		(instances
-			(project "deck"
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "#PWR01966")
-					(unit 1)
-				)
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "#PWR01863")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 68.58 68.58 180)
 		(unit 1)
@@ -3523,7 +2461,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "176267b2-ca2f-4f7c-b1b8-a49c0ad87111")
-		(property "Reference" "C1802"
+		(property "Reference" "C1803"
 			(at 72.39 67.3099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3598,94 +2536,11 @@
 		(instances
 			(project "deck"
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "C1902")
+					(reference "C1903")
 					(unit 1)
 				)
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "C1802")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 241.3 144.78 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "18675c26-632a-4b73-9bd3-4572350da163")
-		(property "Reference" "#PWR01887"
-			(at 237.49 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 245.11 144.7799 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 241.3 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 241.3 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 241.3 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "04f52241-3d0d-4d2f-844f-59b6fe268c89")
-		)
-		(instances
-			(project "deck"
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "#PWR01990")
-					(unit 1)
-				)
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "#PWR01887")
+					(reference "C1803")
 					(unit 1)
 				)
 			)
@@ -3768,107 +2623,6 @@
 				)
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
 					(reference "#PWR01829")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "opendeck:SK6805-EC15")
-		(at 127 203.2 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "1adc10eb-9db1-4537-89a1-541549e8a793")
-		(property "Reference" "D1812"
-			(at 143.51 196.7798 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SK6805-EC15"
-			(at 143.51 199.3198 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_SK6812_EC15_1.5x1.5mm"
-			(at 127 228.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2108251530_OPSCO-Optoelectronics-SK6805-EC15_C2890035.pdf"
-			(at 127 231.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Addressable RGB LED, 1.5x1.5 mm, 5 mA per colour, GRB, 3.7-5.5 V"
-			(at 127 233.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C2890035"
-			(at 127 203.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "817c2df8-6670-43f3-9b74-c7c1e5ace9d0")
-		)
-		(pin "3"
-			(uuid "0e1c11c6-71a5-4725-a3aa-09ff04a805cd")
-		)
-		(pin "2"
-			(uuid "ef82ea0b-2c1c-49fa-bb0d-cddf234174a5")
-		)
-		(pin "4"
-			(uuid "d51f42a1-05ca-4d18-9f9f-4747987195ae")
-		)
-		(instances
-			(project "deck"
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "D1912")
-					(unit 1)
-				)
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "D1812")
 					(unit 1)
 				)
 			)
@@ -4129,186 +2883,6 @@
 				)
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
 					(reference "#PWR01892")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 165.1 144.78 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "2174c61f-35c9-497f-8f11-204ea52ac5e6")
-		(property "Reference" "#PWR01855"
-			(at 161.29 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 168.91 144.7799 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 165.1 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 165.1 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 165.1 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "98196667-9738-4364-a791-868c4763f53a")
-		)
-		(instances
-			(project "deck"
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "#PWR01958")
-					(unit 1)
-				)
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "#PWR01855")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 68.58 220.98 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "25071b69-ace4-479b-ac4f-99361f88a64c")
-		(property "Reference" "C1805"
-			(at 72.39 219.7099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "100n"
-			(at 72.39 222.2499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 67.6148 217.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 68.58 220.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 68.58 220.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C14663"
-			(at 68.58 220.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "dc1d7296-7c8c-4276-a37f-2937aa0b40a6")
-		)
-		(pin "1"
-			(uuid "98d36eae-843e-47e7-b313-e72867fbe551")
-		)
-		(instances
-			(project "deck"
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "C1905")
-					(unit 1)
-				)
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "C1805")
 					(unit 1)
 				)
 			)
@@ -5222,88 +3796,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 182.88 173.99 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "383b54a2-c1cb-43cc-a04b-c1f90b334ed4")
-		(property "Reference" "#PWR01864"
-			(at 182.88 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 182.88 179.07 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 182.88 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 182.88 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 182.88 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "58a1421f-6fc8-4e41-81e7-3f7c33826cc9")
-		)
-		(instances
-			(project "deck"
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "#PWR01967")
-					(unit 1)
-				)
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "#PWR01864")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 203.2 109.22 0)
 		(unit 1)
 		(body_style 1)
@@ -5385,186 +3877,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
-		(at 68.58 217.17 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3b9856e2-53ac-442e-86bc-2993ad79b763")
-		(property "Reference" "#PWR01817"
-			(at 68.58 220.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 68.58 212.09 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 68.58 217.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 68.58 217.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 68.58 217.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8032c3e9-f649-4289-a655-c6be70bd97ea")
-		)
-		(instances
-			(project "deck"
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "#PWR01920")
-					(unit 1)
-				)
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "#PWR01817")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 106.68 220.98 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3f586cf6-6ea7-41cc-816b-4573fca27b2c")
-		(property "Reference" "C1809"
-			(at 110.49 219.7099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "100n"
-			(at 110.49 222.2499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 105.7148 217.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 106.68 220.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 106.68 220.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C14663"
-			(at 106.68 220.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "41719737-52bb-430c-bf18-cbe3d9fd5ce7")
-		)
-		(pin "1"
-			(uuid "b82b8767-40cd-4aae-aa22-112312d0aedb")
-		)
-		(instances
-			(project "deck"
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "C1909")
-					(unit 1)
-				)
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "C1809")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "opendeck:SK6805-EC15")
+		(lib_id "opendeck:SK6812MINI-EA")
 		(at 88.9 152.4 0)
 		(unit 1)
 		(body_style 1)
@@ -5575,7 +3888,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "405da525-28f4-4f02-9b76-76efdae5c6eb")
-		(property "Reference" "D1807"
+		(property "Reference" "D1814"
 			(at 105.41 145.9798 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5585,7 +3898,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6805-EC15"
+		(property "Value" "SK6812MINI-EA"
 			(at 105.41 148.5198 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5595,7 +3908,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812_EC15_1.5x1.5mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 88.9 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -5606,7 +3919,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2108251530_OPSCO-Optoelectronics-SK6805-EC15_C2890035.pdf"
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304101800_OPSCO-Optoelectronics-SK6812MINI-EA_C5378731.pdf"
 			(at 88.9 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -5617,7 +3930,7 @@
 				)
 			)
 		)
-		(property "Description" "Addressable RGB LED, 1.5x1.5 mm, 5 mA per colour, GRB, 3.7-5.5 V"
+		(property "Description" "Addressable RGB LED, reverse mount (sits on the back, shines through a board cut-out), 3.2x2.8 mm, 12 mA per colour, GRB, 3.7-5.5 V"
 			(at 88.9 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -5628,7 +3941,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2890035"
+		(property "LCSC" "C5378731"
 			(at 88.9 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -5654,11 +3967,11 @@
 		(instances
 			(project "deck"
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "D1907")
+					(reference "D1914")
 					(unit 1)
 				)
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "D1807")
+					(reference "D1814")
 					(unit 1)
 				)
 			)
@@ -5676,7 +3989,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "423c8709-b95c-4f03-8cb7-a7368ffa7112")
-		(property "Reference" "C1803"
+		(property "Reference" "C1809"
 			(at 72.39 118.1099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5751,11 +4064,11 @@
 		(instances
 			(project "deck"
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "C1903")
+					(reference "C1909")
 					(unit 1)
 				)
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "C1803")
+					(reference "C1809")
 					(unit 1)
 				)
 			)
@@ -6090,88 +4403,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 144.78 224.79 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "4c8fa3f8-544e-4883-8aae-359d633f42e6")
-		(property "Reference" "#PWR01850"
-			(at 144.78 231.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 144.78 229.87 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 144.78 224.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 144.78 224.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 144.78 224.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0f4d59d1-71f6-4596-a3fb-297b1384be9c")
-		)
-		(instances
-			(project "deck"
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "#PWR01953")
-					(unit 1)
-				)
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "#PWR01850")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 321.31 88.9 0)
 		(unit 1)
@@ -6183,7 +4414,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4cb3fbea-b6e8-4e3c-ac92-f653aeb0cee2")
-		(property "Reference" "C1827"
+		(property "Reference" "C1818"
 			(at 325.12 87.6299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6258,11 +4489,11 @@
 		(instances
 			(project "deck"
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "C1927")
+					(reference "C1918")
 					(unit 1)
 				)
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "C1827")
+					(reference "C1818")
 					(unit 1)
 				)
 			)
@@ -6362,7 +4593,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "52270144-407d-45a0-ad2c-89794629a785")
-		(property "Reference" "C1804"
+		(property "Reference" "C1815"
 			(at 72.39 168.9099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6437,11 +4668,11 @@
 		(instances
 			(project "deck"
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "C1904")
+					(reference "C1915")
 					(unit 1)
 				)
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "C1804")
+					(reference "C1815")
 					(unit 1)
 				)
 			)
@@ -6530,7 +4761,7 @@
 		)
 	)
 	(symbol
-		(lib_id "opendeck:SK6805-EC15")
+		(lib_id "opendeck:SK6812MINI-EA")
 		(at 127 50.8 0)
 		(unit 1)
 		(body_style 1)
@@ -6541,7 +4772,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "52ab22e6-64ba-465a-999f-c4dc464d8297")
-		(property "Reference" "D1809"
+		(property "Reference" "D1803"
 			(at 143.51 44.3798 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6551,7 +4782,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6805-EC15"
+		(property "Value" "SK6812MINI-EA"
 			(at 143.51 46.9198 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6561,7 +4792,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812_EC15_1.5x1.5mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 127 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -6572,7 +4803,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2108251530_OPSCO-Optoelectronics-SK6805-EC15_C2890035.pdf"
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304101800_OPSCO-Optoelectronics-SK6812MINI-EA_C5378731.pdf"
 			(at 127 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -6583,7 +4814,7 @@
 				)
 			)
 		)
-		(property "Description" "Addressable RGB LED, 1.5x1.5 mm, 5 mA per colour, GRB, 3.7-5.5 V"
+		(property "Description" "Addressable RGB LED, reverse mount (sits on the back, shines through a board cut-out), 3.2x2.8 mm, 12 mA per colour, GRB, 3.7-5.5 V"
 			(at 127 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -6594,7 +4825,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2890035"
+		(property "LCSC" "C5378731"
 			(at 127 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -6620,93 +4851,11 @@
 		(instances
 			(project "deck"
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "D1909")
+					(reference "D1903")
 					(unit 1)
 				)
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "D1809")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 259.08 166.37 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "545e2d9c-dd2c-4cd8-854e-f46b566edba0")
-		(property "Reference" "#PWR01895"
-			(at 259.08 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 259.08 161.29 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 259.08 166.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 259.08 166.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 259.08 166.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3c81fb8f-e7e2-42b4-a3f5-5275e6b0e3ff")
-		)
-		(instances
-			(project "deck"
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "#PWR01998")
-					(unit 1)
-				)
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "#PWR01895")
+					(reference "D1803")
 					(unit 1)
 				)
 			)
@@ -6879,186 +5028,6 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 203.2 195.58 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "56b8e568-0647-44af-ad8e-76c140c87eb8")
-		(property "Reference" "#PWR01873"
-			(at 199.39 195.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 207.01 195.5799 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 203.2 195.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 203.2 195.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 203.2 195.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1daf2320-1749-4b81-a66b-f96df8e703b1")
-		)
-		(instances
-			(project "deck"
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "#PWR01976")
-					(unit 1)
-				)
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "#PWR01873")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 220.98 220.98 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "572f5d0d-dd17-48a9-98c2-aa9bb3bfff0c")
-		(property "Reference" "C1821"
-			(at 224.79 219.7099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "100n"
-			(at 224.79 222.2499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 220.0148 217.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 220.98 220.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 220.98 220.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C14663"
-			(at 220.98 220.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "a468f9a1-26cb-4267-858b-b25f9dd82a54")
-		)
-		(pin "1"
-			(uuid "2e73b50f-6d5f-4aed-99a2-f5854944e858")
-		)
-		(instances
-			(project "deck"
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "C1921")
-					(unit 1)
-				)
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "C1821")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
 		(at 220.98 64.77 0)
 		(unit 1)
 		(body_style 1)
@@ -7134,88 +5103,6 @@
 				)
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
 					(reference "#PWR01875")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 259.08 224.79 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5c933053-6181-4ade-85d3-70d9ed36d634")
-		(property "Reference" "#PWR01898"
-			(at 259.08 231.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 259.08 229.87 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 259.08 224.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 259.08 224.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 259.08 224.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "55220210-1c30-4d90-98a2-d45eb5d68c4d")
-		)
-		(instances
-			(project "deck"
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "#PWR02001")
-					(unit 1)
-				)
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "#PWR01898")
 					(unit 1)
 				)
 			)
@@ -7316,7 +5203,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5ef18d6f-c8e7-4b36-93b2-bc806c17af7e")
-		(property "Reference" "C1812"
+		(property "Reference" "C1817"
 			(at 148.59 168.9099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7391,11 +5278,11 @@
 		(instances
 			(project "deck"
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "C1912")
+					(reference "C1917")
 					(unit 1)
 				)
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "C1812")
+					(reference "C1817")
 					(unit 1)
 				)
 			)
@@ -7479,272 +5366,6 @@
 				)
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
 					(reference "#PWR01851")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 220.98 217.17 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5f7e8fe2-245b-43bc-9329-fbc8903eb90a")
-		(property "Reference" "#PWR01881"
-			(at 220.98 220.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 220.98 212.09 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 220.98 217.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 220.98 217.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 220.98 217.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2cd7fb31-8a82-4083-8079-a5b4adbd47de")
-		)
-		(instances
-			(project "deck"
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "#PWR01984")
-					(unit 1)
-				)
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "#PWR01881")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 165.1 195.58 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "601825f6-4baa-4a44-b778-a53d36abee6c")
-		(property "Reference" "#PWR01857"
-			(at 161.29 195.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 168.91 195.5799 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 165.1 195.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 165.1 195.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 165.1 195.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "304ecbbb-a985-4c87-bb57-5f878be6703c")
-		)
-		(instances
-			(project "deck"
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "#PWR01960")
-					(unit 1)
-				)
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "#PWR01857")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "opendeck:SK6805-EC15")
-		(at 165.1 152.4 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "629d761b-4e90-4b87-b919-f49ff4d49e2d")
-		(property "Reference" "D1815"
-			(at 181.61 145.9798 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SK6805-EC15"
-			(at 181.61 148.5198 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_SK6812_EC15_1.5x1.5mm"
-			(at 165.1 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2108251530_OPSCO-Optoelectronics-SK6805-EC15_C2890035.pdf"
-			(at 165.1 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Addressable RGB LED, 1.5x1.5 mm, 5 mA per colour, GRB, 3.7-5.5 V"
-			(at 165.1 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C2890035"
-			(at 165.1 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0afa8450-1d89-455b-8862-965044eb9754")
-		)
-		(pin "3"
-			(uuid "9549bc90-0e10-476f-8b6a-80485cfe191e")
-		)
-		(pin "2"
-			(uuid "f4d532c4-8db2-4b07-b0d0-d7c1cac509d9")
-		)
-		(pin "4"
-			(uuid "acaa8647-afc5-49f9-a208-a7a89728b12e")
-		)
-		(instances
-			(project "deck"
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "D1915")
-					(unit 1)
-				)
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "D1815")
 					(unit 1)
 				)
 			)
@@ -7844,7 +5465,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "69facfc2-65fb-4c96-8f3b-1e9834b9fe90")
-		(property "Reference" "C1819"
+		(property "Reference" "C1813"
 			(at 224.79 118.1099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7919,11 +5540,11 @@
 		(instances
 			(project "deck"
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "C1919")
+					(reference "C1913")
 					(unit 1)
 				)
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "C1819")
+					(reference "C1813")
 					(unit 1)
 				)
 			)
@@ -8006,189 +5627,6 @@
 				)
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
 					(reference "#PWR01893")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 220.98 224.79 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "6b82c7fb-7afc-467d-b12a-477d390d9c1f")
-		(property "Reference" "#PWR01882"
-			(at 220.98 231.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 220.98 229.87 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 220.98 224.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 220.98 224.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 220.98 224.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5a30503d-2d5a-45a5-880a-33bbc1bd0469")
-		)
-		(instances
-			(project "deck"
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "#PWR01985")
-					(unit 1)
-				)
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "#PWR01882")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "opendeck:SK6805-EC15")
-		(at 241.3 203.2 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "6bd4fcf5-4bb8-49ff-9e1d-fab4a46dbc35")
-		(property "Reference" "D1824"
-			(at 257.81 196.7798 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SK6805-EC15"
-			(at 257.81 199.3198 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_SK6812_EC15_1.5x1.5mm"
-			(at 241.3 228.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2108251530_OPSCO-Optoelectronics-SK6805-EC15_C2890035.pdf"
-			(at 241.3 231.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Addressable RGB LED, 1.5x1.5 mm, 5 mA per colour, GRB, 3.7-5.5 V"
-			(at 241.3 233.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C2890035"
-			(at 241.3 203.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6c6ab16c-cc33-450c-87d0-ba9897e2d47b")
-		)
-		(pin "3"
-			(uuid "17025f71-bedd-4a92-84b6-7811755ac787")
-		)
-		(pin "2"
-			(uuid "f348c154-b2b6-4a02-8217-4e1e0b0ce278")
-		)
-		(pin "4"
-			(uuid "a87bbfaf-3fa1-41af-be52-ab2ef07b7c5f")
-		)
-		(instances
-			(project "deck"
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "D1924")
-					(unit 1)
-				)
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "D1824")
 					(unit 1)
 				)
 			)
@@ -8962,7 +6400,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7ed71f10-5252-4e17-9d3d-f95c99837ca1")
-		(property "Reference" "C1807"
+		(property "Reference" "C1810"
 			(at 110.49 118.1099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9037,100 +6475,18 @@
 		(instances
 			(project "deck"
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "C1907")
+					(reference "C1910")
 					(unit 1)
 				)
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "C1807")
+					(reference "C1810")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 203.2 160.02 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "826dbebf-7675-4598-94fd-420afc39d704")
-		(property "Reference" "#PWR01872"
-			(at 203.2 166.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 203.2 165.1 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 203.2 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 203.2 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 203.2 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "de03d9e2-176c-49b8-b8e9-203b62395b93")
-		)
-		(instances
-			(project "deck"
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "#PWR01975")
-					(unit 1)
-				)
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "#PWR01872")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "opendeck:SK6805-EC15")
+		(lib_id "opendeck:SK6812MINI-EA")
 		(at 50.8 152.4 0)
 		(unit 1)
 		(body_style 1)
@@ -9141,7 +6497,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "82900b9d-29ee-4818-a260-7bc0c026e1e7")
-		(property "Reference" "D1803"
+		(property "Reference" "D1813"
 			(at 67.31 145.9798 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9151,7 +6507,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6805-EC15"
+		(property "Value" "SK6812MINI-EA"
 			(at 67.31 148.5198 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9161,7 +6517,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812_EC15_1.5x1.5mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 50.8 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -9172,7 +6528,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2108251530_OPSCO-Optoelectronics-SK6805-EC15_C2890035.pdf"
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304101800_OPSCO-Optoelectronics-SK6812MINI-EA_C5378731.pdf"
 			(at 50.8 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -9183,7 +6539,7 @@
 				)
 			)
 		)
-		(property "Description" "Addressable RGB LED, 1.5x1.5 mm, 5 mA per colour, GRB, 3.7-5.5 V"
+		(property "Description" "Addressable RGB LED, reverse mount (sits on the back, shines through a board cut-out), 3.2x2.8 mm, 12 mA per colour, GRB, 3.7-5.5 V"
 			(at 50.8 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -9194,7 +6550,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2890035"
+		(property "LCSC" "C5378731"
 			(at 50.8 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -9220,201 +6576,18 @@
 		(instances
 			(project "deck"
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "D1903")
+					(reference "D1913")
 					(unit 1)
 				)
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "D1803")
+					(reference "D1813")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 241.3 160.02 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "84f6a6f6-cfa4-4feb-a9be-59169a85795a")
-		(property "Reference" "#PWR01888"
-			(at 241.3 166.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 241.3 165.1 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 241.3 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 241.3 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 241.3 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f2962491-93ba-490b-be9f-04f54fc4eaaa")
-		)
-		(instances
-			(project "deck"
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "#PWR01991")
-					(unit 1)
-				)
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "#PWR01888")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "opendeck:SK6805-EC15")
-		(at 88.9 203.2 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "857e59f0-d3e3-435a-83cf-68b5ab674a58")
-		(property "Reference" "D1808"
-			(at 105.41 196.7798 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SK6805-EC15"
-			(at 105.41 199.3198 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_SK6812_EC15_1.5x1.5mm"
-			(at 88.9 228.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2108251530_OPSCO-Optoelectronics-SK6805-EC15_C2890035.pdf"
-			(at 88.9 231.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Addressable RGB LED, 1.5x1.5 mm, 5 mA per colour, GRB, 3.7-5.5 V"
-			(at 88.9 233.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C2890035"
-			(at 88.9 203.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6536cc54-2049-4dad-9e8f-6acef838cbdd")
-		)
-		(pin "3"
-			(uuid "23dea01a-ff64-421d-a665-f644f36611b2")
-		)
-		(pin "2"
-			(uuid "31c0f2ad-2830-48a4-9df3-299235808442")
-		)
-		(pin "4"
-			(uuid "101e6601-956c-49e7-a301-bd9dc7e4485b")
-		)
-		(instances
-			(project "deck"
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "D1908")
-					(unit 1)
-				)
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "D1808")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "opendeck:SK6805-EC15")
+		(lib_id "opendeck:SK6812MINI-EA")
 		(at 88.9 101.6 0)
 		(unit 1)
 		(body_style 1)
@@ -9425,7 +6598,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8586113f-5807-48eb-a2c5-eb62c37c5402")
-		(property "Reference" "D1806"
+		(property "Reference" "D1808"
 			(at 105.41 95.1798 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9435,7 +6608,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6805-EC15"
+		(property "Value" "SK6812MINI-EA"
 			(at 105.41 97.7198 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9445,7 +6618,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812_EC15_1.5x1.5mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 88.9 127 0)
 			(hide yes)
 			(show_name no)
@@ -9456,7 +6629,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2108251530_OPSCO-Optoelectronics-SK6805-EC15_C2890035.pdf"
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304101800_OPSCO-Optoelectronics-SK6812MINI-EA_C5378731.pdf"
 			(at 88.9 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -9467,7 +6640,7 @@
 				)
 			)
 		)
-		(property "Description" "Addressable RGB LED, 1.5x1.5 mm, 5 mA per colour, GRB, 3.7-5.5 V"
+		(property "Description" "Addressable RGB LED, reverse mount (sits on the back, shines through a board cut-out), 3.2x2.8 mm, 12 mA per colour, GRB, 3.7-5.5 V"
 			(at 88.9 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -9478,7 +6651,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2890035"
+		(property "LCSC" "C5378731"
 			(at 88.9 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -9504,93 +6677,11 @@
 		(instances
 			(project "deck"
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "D1906")
+					(reference "D1908")
 					(unit 1)
 				)
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "D1806")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 182.88 224.79 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "85a271b7-ab01-4b18-bab6-63ba044c4c3f")
-		(property "Reference" "#PWR01866"
-			(at 182.88 231.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 182.88 229.87 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 182.88 224.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 182.88 224.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 182.88 224.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4c6ffe6e-49e5-40a5-8fde-fb344a620704")
-		)
-		(instances
-			(project "deck"
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "#PWR01969")
-					(unit 1)
-				)
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "#PWR01866")
+					(reference "D1808")
 					(unit 1)
 				)
 			)
@@ -9679,437 +6770,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
-		(at 127 195.58 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "89a1694b-9152-4802-8dd8-0894e55621d9")
-		(property "Reference" "#PWR01841"
-			(at 123.19 195.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 130.81 195.5799 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 127 195.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 127 195.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 127 195.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "97344da4-d774-4268-8178-6cd5c941ae1e")
-		)
-		(instances
-			(project "deck"
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "#PWR01944")
-					(unit 1)
-				)
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "#PWR01841")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 241.3 210.82 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8e007146-35fc-43ba-8bf1-33e3090578a5")
-		(property "Reference" "#PWR01890"
-			(at 241.3 217.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 241.3 215.9 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 241.3 210.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 241.3 210.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 241.3 210.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "db8390c5-ae5f-4101-a059-ca4a625ff20d")
-		)
-		(instances
-			(project "deck"
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "#PWR01993")
-					(unit 1)
-				)
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "#PWR01890")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "opendeck:SK6805-EC15")
-		(at 203.2 152.4 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8f7e3591-42de-4a95-907c-393ef0f89bbe")
-		(property "Reference" "D1819"
-			(at 219.71 145.9798 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SK6805-EC15"
-			(at 219.71 148.5198 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_SK6812_EC15_1.5x1.5mm"
-			(at 203.2 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2108251530_OPSCO-Optoelectronics-SK6805-EC15_C2890035.pdf"
-			(at 203.2 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Addressable RGB LED, 1.5x1.5 mm, 5 mA per colour, GRB, 3.7-5.5 V"
-			(at 203.2 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C2890035"
-			(at 203.2 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b89f6249-19aa-495f-b696-604f20585e0a")
-		)
-		(pin "3"
-			(uuid "3974d2d9-8615-4c2b-ad34-6f950fe0f102")
-		)
-		(pin "2"
-			(uuid "d163e818-bb92-444f-a42e-96f476d24bb7")
-		)
-		(pin "4"
-			(uuid "4cec4034-f664-4d6c-bba9-60f78bb58b3d")
-		)
-		(instances
-			(project "deck"
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "D1919")
-					(unit 1)
-				)
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "D1819")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 144.78 217.17 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "9066b098-cad0-4200-843f-581c14b021f7")
-		(property "Reference" "#PWR01849"
-			(at 144.78 220.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 144.78 212.09 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 144.78 217.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 144.78 217.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 144.78 217.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ad312e3f-4ac2-47b8-b4e5-771f727a20d6")
-		)
-		(instances
-			(project "deck"
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "#PWR01952")
-					(unit 1)
-				)
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "#PWR01849")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 88.9 210.82 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "911a6639-dabd-45ae-a77c-96ab1402e584")
-		(property "Reference" "#PWR01826"
-			(at 88.9 217.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 88.9 215.9 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 88.9 210.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 88.9 210.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 88.9 210.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8ae14ffd-c902-4044-9e1e-923404c3e421")
-		)
-		(instances
-			(project "deck"
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "#PWR01929")
-					(unit 1)
-				)
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "#PWR01826")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "opendeck:SK6805-EC15")
+		(lib_id "opendeck:SK6812MINI-EA")
 		(at 203.2 101.6 0)
 		(unit 1)
 		(body_style 1)
@@ -10120,7 +6781,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9178f31a-7ce7-4965-a13e-4af1e148eccf")
-		(property "Reference" "D1818"
+		(property "Reference" "D1811"
 			(at 219.71 95.1798 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10130,7 +6791,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6805-EC15"
+		(property "Value" "SK6812MINI-EA"
 			(at 219.71 97.7198 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10140,7 +6801,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812_EC15_1.5x1.5mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 203.2 127 0)
 			(hide yes)
 			(show_name no)
@@ -10151,7 +6812,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2108251530_OPSCO-Optoelectronics-SK6805-EC15_C2890035.pdf"
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304101800_OPSCO-Optoelectronics-SK6812MINI-EA_C5378731.pdf"
 			(at 203.2 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -10162,7 +6823,7 @@
 				)
 			)
 		)
-		(property "Description" "Addressable RGB LED, 1.5x1.5 mm, 5 mA per colour, GRB, 3.7-5.5 V"
+		(property "Description" "Addressable RGB LED, reverse mount (sits on the back, shines through a board cut-out), 3.2x2.8 mm, 12 mA per colour, GRB, 3.7-5.5 V"
 			(at 203.2 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -10173,7 +6834,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2890035"
+		(property "LCSC" "C5378731"
 			(at 203.2 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -10199,93 +6860,11 @@
 		(instances
 			(project "deck"
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "D1918")
+					(reference "D1911")
 					(unit 1)
 				)
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "D1818")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 106.68 217.17 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "96a815f1-b69f-49ab-98e2-a17329883267")
-		(property "Reference" "#PWR01833"
-			(at 106.68 220.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 106.68 212.09 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 106.68 217.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 106.68 217.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 106.68 217.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2cf637a6-7a3b-464a-bb22-0ae667999083")
-		)
-		(instances
-			(project "deck"
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "#PWR01936")
-					(unit 1)
-				)
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "#PWR01833")
+					(reference "D1811")
 					(unit 1)
 				)
 			)
@@ -10368,185 +6947,6 @@
 				)
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
 					(reference "#PWR01838")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 106.68 224.79 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "9990884b-1427-4baa-acc1-5b97d3bd6081")
-		(property "Reference" "#PWR01834"
-			(at 106.68 231.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 106.68 229.87 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 106.68 224.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 106.68 224.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 106.68 224.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "809d45ec-2ccd-4189-bb29-548c89127122")
-		)
-		(instances
-			(project "deck"
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "#PWR01937")
-					(unit 1)
-				)
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "#PWR01834")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 182.88 220.98 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "9b8c7729-ebf0-47bf-9e72-d2909f105b10")
-		(property "Reference" "C1817"
-			(at 186.69 219.7099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "100n"
-			(at 186.69 222.2499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 181.9148 217.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 182.88 220.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 182.88 220.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C14663"
-			(at 182.88 220.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "370a7abf-0d59-4106-88bb-4561c249b17a")
-		)
-		(pin "1"
-			(uuid "2b997260-495a-4e39-b414-30228d0b4f1d")
-		)
-		(instances
-			(project "deck"
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "C1917")
-					(unit 1)
-				)
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "C1817")
 					(unit 1)
 				)
 			)
@@ -10644,301 +7044,6 @@
 				)
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
 					(reference "C1826")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "opendeck:SK6805-EC15")
-		(at 203.2 203.2 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "9dc5760d-f5c2-4bb4-81bc-dc90c0e7e8d7")
-		(property "Reference" "D1820"
-			(at 219.71 196.7798 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SK6805-EC15"
-			(at 219.71 199.3198 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_SK6812_EC15_1.5x1.5mm"
-			(at 203.2 228.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2108251530_OPSCO-Optoelectronics-SK6805-EC15_C2890035.pdf"
-			(at 203.2 231.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Addressable RGB LED, 1.5x1.5 mm, 5 mA per colour, GRB, 3.7-5.5 V"
-			(at 203.2 233.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C2890035"
-			(at 203.2 203.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "eb30cb93-45a1-4a43-9bde-f6f7a614aa56")
-		)
-		(pin "3"
-			(uuid "6273f392-2b35-45fa-9dae-6f232cf57b43")
-		)
-		(pin "2"
-			(uuid "7aa8a112-c503-4fb0-91f8-7db432519352")
-		)
-		(pin "4"
-			(uuid "17df72b4-2295-4fbe-a5f0-bbadc5580a4a")
-		)
-		(instances
-			(project "deck"
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "D1920")
-					(unit 1)
-				)
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "D1820")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 259.08 220.98 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "9e2a425e-f665-45ea-b7dd-aac23ce017d4")
-		(property "Reference" "C1825"
-			(at 262.89 219.7099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "100n"
-			(at 262.89 222.2499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 258.1148 217.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 259.08 220.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 259.08 220.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C14663"
-			(at 259.08 220.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "f15a0be5-c467-4f96-b86b-9b364ae326af")
-		)
-		(pin "1"
-			(uuid "20da7bee-05b5-4b87-883f-a7bece23293a")
-		)
-		(instances
-			(project "deck"
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "C1925")
-					(unit 1)
-				)
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "C1825")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 220.98 170.18 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "9e438a46-0408-4855-b621-dec3236606e5")
-		(property "Reference" "C1820"
-			(at 224.79 168.9099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "100n"
-			(at 224.79 171.4499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 220.0148 166.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 220.98 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 220.98 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C14663"
-			(at 220.98 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "8bd7f3b6-179b-4128-a42d-bbebceb099b0")
-		)
-		(pin "1"
-			(uuid "0f8a8cbd-bf24-4ee2-b348-2ed6aff33f86")
-		)
-		(instances
-			(project "deck"
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "C1920")
-					(unit 1)
-				)
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "C1820")
 					(unit 1)
 				)
 			)
@@ -11110,7 +7215,7 @@
 		)
 	)
 	(symbol
-		(lib_id "opendeck:SK6805-EC15")
+		(lib_id "opendeck:SK6812MINI-EA")
 		(at 50.8 50.8 0)
 		(unit 1)
 		(body_style 1)
@@ -11131,7 +7236,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6805-EC15"
+		(property "Value" "SK6812MINI-EA"
 			(at 67.31 46.9198 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11141,7 +7246,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812_EC15_1.5x1.5mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 50.8 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -11152,7 +7257,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2108251530_OPSCO-Optoelectronics-SK6805-EC15_C2890035.pdf"
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304101800_OPSCO-Optoelectronics-SK6812MINI-EA_C5378731.pdf"
 			(at 50.8 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -11163,7 +7268,7 @@
 				)
 			)
 		)
-		(property "Description" "Addressable RGB LED, 1.5x1.5 mm, 5 mA per colour, GRB, 3.7-5.5 V"
+		(property "Description" "Addressable RGB LED, reverse mount (sits on the back, shines through a board cut-out), 3.2x2.8 mm, 12 mA per colour, GRB, 3.7-5.5 V"
 			(at 50.8 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -11174,7 +7279,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2890035"
+		(property "LCSC" "C5378731"
 			(at 50.8 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -11405,88 +7510,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 127 210.82 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a7a2a5ea-4b9f-4f1b-ab9b-e499234cd93e")
-		(property "Reference" "#PWR01842"
-			(at 127 217.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 127 215.9 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 127 210.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 127 210.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 127 210.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7b487dba-5baa-4e9c-bee9-8270285cec25")
-		)
-		(instances
-			(project "deck"
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "#PWR01945")
-					(unit 1)
-				)
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "#PWR01842")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 182.88 119.38 180)
 		(unit 1)
@@ -11498,7 +7521,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "aa7f5a05-84e0-488f-9d67-e94d949cc801")
-		(property "Reference" "C1815"
+		(property "Reference" "C1812"
 			(at 186.69 118.1099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11573,194 +7596,11 @@
 		(instances
 			(project "deck"
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "C1915")
+					(reference "C1912")
 					(unit 1)
 				)
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "C1815")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "opendeck:SK6805-EC15")
-		(at 165.1 203.2 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ac0b8620-ba9b-4f35-879e-0489f4b5ca61")
-		(property "Reference" "D1816"
-			(at 181.61 196.7798 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SK6805-EC15"
-			(at 181.61 199.3198 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_SK6812_EC15_1.5x1.5mm"
-			(at 165.1 228.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2108251530_OPSCO-Optoelectronics-SK6805-EC15_C2890035.pdf"
-			(at 165.1 231.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Addressable RGB LED, 1.5x1.5 mm, 5 mA per colour, GRB, 3.7-5.5 V"
-			(at 165.1 233.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C2890035"
-			(at 165.1 203.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "bbf7cca3-3e79-4371-9bf3-92a48b8658f5")
-		)
-		(pin "3"
-			(uuid "012bc505-baa8-4e6d-8501-5894915ece75")
-		)
-		(pin "2"
-			(uuid "337ab7c6-3783-45a6-9759-155f8341e12e")
-		)
-		(pin "4"
-			(uuid "de951ce4-2a6f-4894-8392-8ca9d68521de")
-		)
-		(instances
-			(project "deck"
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "D1916")
-					(unit 1)
-				)
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "D1816")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 259.08 217.17 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b13d11dd-dabd-49e8-a861-c4ef68ffcf19")
-		(property "Reference" "#PWR01897"
-			(at 259.08 220.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 259.08 212.09 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 259.08 217.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 259.08 217.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 259.08 217.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "58c9162b-d2b0-4738-bfc8-cd0812de19bc")
-		)
-		(instances
-			(project "deck"
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "#PWR02000")
-					(unit 1)
-				)
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "#PWR01897")
+					(reference "C1812")
 					(unit 1)
 				)
 			)
@@ -11843,267 +7683,6 @@
 				)
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
 					(reference "#PWR01836")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 165.1 210.82 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b2880295-5cfd-43a9-81ea-4d2f793841ae")
-		(property "Reference" "#PWR01858"
-			(at 165.1 217.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 165.1 215.9 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 165.1 210.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 165.1 210.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 165.1 210.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "86099bb0-5d15-49c1-a81c-f946f6270133")
-		)
-		(instances
-			(project "deck"
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "#PWR01961")
-					(unit 1)
-				)
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "#PWR01858")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 259.08 170.18 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b6038b4b-e17a-462b-9561-88f7bcc3f380")
-		(property "Reference" "C1824"
-			(at 262.89 168.9099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "100n"
-			(at 262.89 171.4499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 258.1148 166.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 259.08 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 259.08 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C14663"
-			(at 259.08 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "c0ca0bb2-c554-4dcf-b314-87fdb595f020")
-		)
-		(pin "1"
-			(uuid "a4bdc262-41e5-44e3-b9ce-74ae2bfd6538")
-		)
-		(instances
-			(project "deck"
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "C1924")
-					(unit 1)
-				)
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "C1824")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 165.1 160.02 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b7aeffbb-5273-41eb-b3cb-6e6f0eb703d9")
-		(property "Reference" "#PWR01856"
-			(at 165.1 166.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 165.1 165.1 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 165.1 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 165.1 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 165.1 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "fe96603b-4a82-4634-a6ae-9a2b8d06aba6")
-		)
-		(instances
-			(project "deck"
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "#PWR01959")
-					(unit 1)
-				)
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "#PWR01856")
 					(unit 1)
 				)
 			)
@@ -12367,7 +7946,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bdad7528-3105-426c-b918-288d11bcd7f7")
-		(property "Reference" "C1822"
+		(property "Reference" "C1808"
 			(at 262.89 67.3099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12442,11 +8021,11 @@
 		(instances
 			(project "deck"
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "C1922")
+					(reference "C1908")
 					(unit 1)
 				)
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "C1822")
+					(reference "C1808")
 					(unit 1)
 				)
 			)
@@ -12464,7 +8043,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bfea60f9-ebcf-4f7a-843c-a4ddd87fdb2d")
-		(property "Reference" "C1818"
+		(property "Reference" "C1807"
 			(at 224.79 67.3099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12539,93 +8118,11 @@
 		(instances
 			(project "deck"
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "C1918")
+					(reference "C1907")
 					(unit 1)
 				)
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "C1818")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 220.98 166.37 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c0843677-c6e7-4a91-8d7d-3e6a71e2e87c")
-		(property "Reference" "#PWR01879"
-			(at 220.98 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 220.98 161.29 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 220.98 166.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 220.98 166.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 220.98 166.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "88f59146-d9c6-4d40-9074-334250aecd22")
-		)
-		(instances
-			(project "deck"
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "#PWR01982")
-					(unit 1)
-				)
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "#PWR01879")
+					(reference "C1807")
 					(unit 1)
 				)
 			)
@@ -13289,107 +8786,6 @@
 		)
 	)
 	(symbol
-		(lib_id "opendeck:SK6805-EC15")
-		(at 50.8 203.2 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ce90b27f-be72-4e18-b26c-fba465ec2d0c")
-		(property "Reference" "D1804"
-			(at 67.31 196.7798 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SK6805-EC15"
-			(at 67.31 199.3198 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_SK6812_EC15_1.5x1.5mm"
-			(at 50.8 228.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2108251530_OPSCO-Optoelectronics-SK6805-EC15_C2890035.pdf"
-			(at 50.8 231.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Addressable RGB LED, 1.5x1.5 mm, 5 mA per colour, GRB, 3.7-5.5 V"
-			(at 50.8 233.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C2890035"
-			(at 50.8 203.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "306726ff-7083-40c0-842e-0dbec291b816")
-		)
-		(pin "3"
-			(uuid "7ba4613d-336a-4a82-8775-0ac44a2039f9")
-		)
-		(pin "2"
-			(uuid "80737333-d819-4afe-865a-65c0d5a71a38")
-		)
-		(pin "4"
-			(uuid "bd9bce36-5e9d-4055-afa1-03f8e5a90bcf")
-		)
-		(instances
-			(project "deck"
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "D1904")
-					(unit 1)
-				)
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "D1804")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 241.3 58.42 0)
 		(unit 1)
@@ -13636,269 +9032,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
-		(at 50.8 195.58 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d819ef3e-4226-41eb-9321-76527a066e77")
-		(property "Reference" "#PWR01809"
-			(at 46.99 195.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 54.61 195.5799 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 50.8 195.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 50.8 195.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 50.8 195.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b578a358-1468-476c-b30e-2d013c9e23b2")
-		)
-		(instances
-			(project "deck"
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "#PWR01912")
-					(unit 1)
-				)
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "#PWR01809")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 182.88 170.18 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d831a9a8-6abc-434e-83f2-cb5a139681d7")
-		(property "Reference" "C1816"
-			(at 186.69 168.9099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "100n"
-			(at 186.69 171.4499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 181.9148 166.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 182.88 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 182.88 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C14663"
-			(at 182.88 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "328e368e-3e4c-4ce3-98bf-c3b14ddeda8f")
-		)
-		(pin "1"
-			(uuid "67514571-4791-4e13-b225-44088fb294bc")
-		)
-		(instances
-			(project "deck"
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "C1916")
-					(unit 1)
-				)
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "C1816")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 68.58 224.79 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d8b76b30-7b69-4691-891e-819c368cd553")
-		(property "Reference" "#PWR01818"
-			(at 68.58 231.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 68.58 229.87 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 68.58 224.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 68.58 224.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 68.58 224.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c1f36533-5a0a-40ce-b7d8-11470c4b1b20")
-		)
-		(instances
-			(project "deck"
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "#PWR01921")
-					(unit 1)
-				)
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "#PWR01818")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "opendeck:SK6805-EC15")
+		(lib_id "opendeck:SK6812MINI-EA")
 		(at 127 152.4 0)
 		(unit 1)
 		(body_style 1)
@@ -13909,7 +9043,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "da5a90ae-dd39-463f-9df5-e49d8fa0db74")
-		(property "Reference" "D1811"
+		(property "Reference" "D1815"
 			(at 143.51 145.9798 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13919,7 +9053,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6805-EC15"
+		(property "Value" "SK6812MINI-EA"
 			(at 143.51 148.5198 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13929,7 +9063,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812_EC15_1.5x1.5mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 127 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -13940,7 +9074,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2108251530_OPSCO-Optoelectronics-SK6805-EC15_C2890035.pdf"
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304101800_OPSCO-Optoelectronics-SK6812MINI-EA_C5378731.pdf"
 			(at 127 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -13951,7 +9085,7 @@
 				)
 			)
 		)
-		(property "Description" "Addressable RGB LED, 1.5x1.5 mm, 5 mA per colour, GRB, 3.7-5.5 V"
+		(property "Description" "Addressable RGB LED, reverse mount (sits on the back, shines through a board cut-out), 3.2x2.8 mm, 12 mA per colour, GRB, 3.7-5.5 V"
 			(at 127 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -13962,7 +9096,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2890035"
+		(property "LCSC" "C5378731"
 			(at 127 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -13988,11 +9122,11 @@
 		(instances
 			(project "deck"
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "D1911")
+					(reference "D1915")
 					(unit 1)
 				)
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "D1811")
+					(reference "D1815")
 					(unit 1)
 				)
 			)
@@ -14081,7 +9215,7 @@
 		)
 	)
 	(symbol
-		(lib_id "opendeck:SK6805-EC15")
+		(lib_id "opendeck:SK6812MINI-EA")
 		(at 165.1 50.8 0)
 		(unit 1)
 		(body_style 1)
@@ -14092,7 +9226,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e50bf32e-3f5b-4fe7-9525-ba35ba14b5cf")
-		(property "Reference" "D1813"
+		(property "Reference" "D1804"
 			(at 181.61 44.3798 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14102,7 +9236,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6805-EC15"
+		(property "Value" "SK6812MINI-EA"
 			(at 181.61 46.9198 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14112,7 +9246,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812_EC15_1.5x1.5mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 165.1 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -14123,7 +9257,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2108251530_OPSCO-Optoelectronics-SK6805-EC15_C2890035.pdf"
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304101800_OPSCO-Optoelectronics-SK6812MINI-EA_C5378731.pdf"
 			(at 165.1 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -14134,7 +9268,7 @@
 				)
 			)
 		)
-		(property "Description" "Addressable RGB LED, 1.5x1.5 mm, 5 mA per colour, GRB, 3.7-5.5 V"
+		(property "Description" "Addressable RGB LED, reverse mount (sits on the back, shines through a board cut-out), 3.2x2.8 mm, 12 mA per colour, GRB, 3.7-5.5 V"
 			(at 165.1 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -14145,7 +9279,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2890035"
+		(property "LCSC" "C5378731"
 			(at 165.1 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -14171,93 +9305,11 @@
 		(instances
 			(project "deck"
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "D1913")
+					(reference "D1904")
 					(unit 1)
 				)
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "D1813")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 220.98 173.99 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e60c8daf-9af1-4a65-8554-65eb9b5103c0")
-		(property "Reference" "#PWR01880"
-			(at 220.98 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 220.98 179.07 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 220.98 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 220.98 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 220.98 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8fe94034-1ad7-4149-bc8b-0be0701b3002")
-		)
-		(instances
-			(project "deck"
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "#PWR01983")
-					(unit 1)
-				)
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "#PWR01880")
+					(reference "D1804")
 					(unit 1)
 				)
 			)
@@ -14522,7 +9574,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ea2a963e-2f02-45f4-9969-e2247c668dc3")
-		(property "Reference" "C1823"
+		(property "Reference" "C1814"
 			(at 262.89 118.1099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14597,11 +9649,11 @@
 		(instances
 			(project "deck"
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "C1923")
+					(reference "C1914")
 					(unit 1)
 				)
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "C1823")
+					(reference "C1814")
 					(unit 1)
 				)
 			)
@@ -14887,7 +9939,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ef285c42-3a47-4334-9c76-286246f56307")
-		(property "Reference" "C1810"
+		(property "Reference" "C1805"
 			(at 148.59 67.3099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14962,11 +10014,11 @@
 		(instances
 			(project "deck"
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "C1910")
+					(reference "C1905")
 					(unit 1)
 				)
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "C1810")
+					(reference "C1805")
 					(unit 1)
 				)
 			)
@@ -15071,88 +10123,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 50.8 210.82 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f112acb4-60c0-4b31-accd-c4979be4555e")
-		(property "Reference" "#PWR01810"
-			(at 50.8 217.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 50.8 215.9 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 50.8 210.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 50.8 210.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 50.8 210.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d8df9d11-eed0-4053-aa2b-eab1a246d323")
-		)
-		(instances
-			(project "deck"
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "#PWR01913")
-					(unit 1)
-				)
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "#PWR01810")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 144.78 173.99 0)
 		(unit 1)
 		(body_style 1)
@@ -15234,7 +10204,7 @@
 		)
 	)
 	(symbol
-		(lib_id "opendeck:SK6805-EC15")
+		(lib_id "opendeck:SK6812MINI-EA")
 		(at 88.9 50.8 0)
 		(unit 1)
 		(body_style 1)
@@ -15245,7 +10215,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f33cc1d6-9c4a-4aea-9338-a24eacfb6613")
-		(property "Reference" "D1805"
+		(property "Reference" "D1802"
 			(at 105.41 44.3798 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15255,7 +10225,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6805-EC15"
+		(property "Value" "SK6812MINI-EA"
 			(at 105.41 46.9198 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15265,7 +10235,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812_EC15_1.5x1.5mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 88.9 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -15276,7 +10246,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2108251530_OPSCO-Optoelectronics-SK6805-EC15_C2890035.pdf"
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304101800_OPSCO-Optoelectronics-SK6812MINI-EA_C5378731.pdf"
 			(at 88.9 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -15287,7 +10257,7 @@
 				)
 			)
 		)
-		(property "Description" "Addressable RGB LED, 1.5x1.5 mm, 5 mA per colour, GRB, 3.7-5.5 V"
+		(property "Description" "Addressable RGB LED, reverse mount (sits on the back, shines through a board cut-out), 3.2x2.8 mm, 12 mA per colour, GRB, 3.7-5.5 V"
 			(at 88.9 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -15298,7 +10268,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2890035"
+		(property "LCSC" "C5378731"
 			(at 88.9 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -15324,18 +10294,18 @@
 		(instances
 			(project "deck"
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "D1905")
+					(reference "D1902")
 					(unit 1)
 				)
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "D1805")
+					(reference "D1802")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "opendeck:SK6805-EC15")
+		(lib_id "opendeck:SK6812MINI-EA")
 		(at 203.2 50.8 0)
 		(unit 1)
 		(body_style 1)
@@ -15346,7 +10316,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f486d4f6-3c6d-4256-9aec-dada5312f649")
-		(property "Reference" "D1817"
+		(property "Reference" "D1805"
 			(at 219.71 44.3798 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15356,7 +10326,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6805-EC15"
+		(property "Value" "SK6812MINI-EA"
 			(at 219.71 46.9198 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15366,7 +10336,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812_EC15_1.5x1.5mm"
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 			(at 203.2 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -15377,7 +10347,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2108251530_OPSCO-Optoelectronics-SK6805-EC15_C2890035.pdf"
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304101800_OPSCO-Optoelectronics-SK6812MINI-EA_C5378731.pdf"
 			(at 203.2 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -15388,7 +10358,7 @@
 				)
 			)
 		)
-		(property "Description" "Addressable RGB LED, 1.5x1.5 mm, 5 mA per colour, GRB, 3.7-5.5 V"
+		(property "Description" "Addressable RGB LED, reverse mount (sits on the back, shines through a board cut-out), 3.2x2.8 mm, 12 mA per colour, GRB, 3.7-5.5 V"
 			(at 203.2 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -15399,7 +10369,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2890035"
+		(property "LCSC" "C5378731"
 			(at 203.2 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -15425,11 +10395,11 @@
 		(instances
 			(project "deck"
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "D1917")
+					(reference "D1905")
 					(unit 1)
 				)
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "D1817")
+					(reference "D1805")
 					(unit 1)
 				)
 			)
@@ -15608,89 +10578,6 @@
 				)
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
 					(reference "R1801")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 241.3 195.58 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f9b15627-fd95-463b-b9ba-f2920797cc50")
-		(property "Reference" "#PWR01889"
-			(at 237.49 195.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 245.11 195.5799 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 241.3 195.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 241.3 195.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 241.3 195.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "cf6a5fcf-c267-4fde-8cbd-17b7df5ebcf4")
-		)
-		(instances
-			(project "deck"
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "#PWR01992")
-					(unit 1)
-				)
-				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "#PWR01889")
 					(unit 1)
 				)
 			)
@@ -15989,7 +10876,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ff15a2dc-4548-482f-aca5-0b84359ac3e5")
-		(property "Reference" "C1808"
+		(property "Reference" "C1816"
 			(at 110.49 168.9099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16064,11 +10951,11 @@
 		(instances
 			(project "deck"
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "C1908")
+					(reference "C1916")
 					(unit 1)
 				)
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "C1808")
+					(reference "C1816")
 					(unit 1)
 				)
 			)
@@ -16086,7 +10973,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fff64788-c5f5-424c-be6d-257d13205a01")
-		(property "Reference" "C1814"
+		(property "Reference" "C1806"
 			(at 186.69 67.3099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16161,14 +11048,254 @@
 		(instances
 			(project "deck"
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
-					(reference "C1914")
+					(reference "C1906")
 					(unit 1)
 				)
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
-					(reference "C1814")
+					(reference "C1806")
 					(unit 1)
 				)
 			)
 		)
+	)
+	(wire
+		(pts
+			(xy 30.48 50.8) (xy 40.64 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f8cd2d1-266a-493a-9cc8-58f04ce18afd")
+	)
+	(wire
+		(pts
+			(xy 60.96 50.8) (xy 78.74 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e09829c8-d947-4078-8d69-15628a68e8ff")
+	)
+	(wire
+		(pts
+			(xy 99.06 50.8) (xy 116.84 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e382a3d6-06ea-43a4-8227-78cab3f44d1a")
+	)
+	(wire
+		(pts
+			(xy 137.16 50.8) (xy 154.94 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1489b08f-f9a3-4534-a268-1a9cb1158edc")
+	)
+	(wire
+		(pts
+			(xy 175.26 50.8) (xy 193.04 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08c57252-5e61-4dc1-b1c9-255e10e7d5af")
+	)
+	(wire
+		(pts
+			(xy 213.36 50.8) (xy 231.14 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cf4ee41a-e9f8-4515-8217-b375b283b156")
+	)
+	(wire
+		(pts
+			(xy 251.46 50.8) (xy 269.24 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb82574a-82e9-45f2-b907-ac2b5bc15990")
+	)
+	(wire
+		(pts
+			(xy 269.24 50.8) (xy 269.24 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6645f81f-6004-4c25-8a10-8f51ef72f314")
+	)
+	(wire
+		(pts
+			(xy 269.24 83.82) (xy 35.56 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "96bdc564-b68b-4a34-83a0-e999555eb77b")
+	)
+	(wire
+		(pts
+			(xy 35.56 83.82) (xy 35.56 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b967c005-4926-4a25-b0a9-d59b26d21f46")
+	)
+	(wire
+		(pts
+			(xy 35.56 101.6) (xy 40.64 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "901370b6-17c7-4912-939c-45248dbe9ca2")
+	)
+	(wire
+		(pts
+			(xy 60.96 101.6) (xy 78.74 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8feac8ad-d1cf-40c6-a695-ccbb72eb41ab")
+	)
+	(wire
+		(pts
+			(xy 99.06 101.6) (xy 116.84 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75e5a4f8-5bae-483d-adcd-5cbc46c1a6c8")
+	)
+	(wire
+		(pts
+			(xy 137.16 101.6) (xy 154.94 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54bbaeb6-0ca1-4a77-bbc0-21b07e900610")
+	)
+	(wire
+		(pts
+			(xy 175.26 101.6) (xy 193.04 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f26f3026-485b-489b-9f89-0f5cee80aab4")
+	)
+	(wire
+		(pts
+			(xy 213.36 101.6) (xy 231.14 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad178468-f8a6-457e-ae14-29907d39bb47")
+	)
+	(wire
+		(pts
+			(xy 251.46 101.6) (xy 269.24 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1bbad026-a6b1-4cf2-8396-c81b3383c424")
+	)
+	(wire
+		(pts
+			(xy 269.24 101.6) (xy 269.24 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "391cb56e-810a-4608-9975-7d372174773a")
+	)
+	(wire
+		(pts
+			(xy 269.24 134.62) (xy 35.56 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a5b5709-939e-4f46-b7d9-682b1089c5aa")
+	)
+	(wire
+		(pts
+			(xy 35.56 134.62) (xy 35.56 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "356f206f-ae1b-440f-83a0-e3f7a1fae191")
+	)
+	(wire
+		(pts
+			(xy 35.56 152.4) (xy 40.64 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9efda3a2-528e-4c37-86c6-80e9f5d72287")
+	)
+	(wire
+		(pts
+			(xy 60.96 152.4) (xy 78.74 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b9876f8f-f189-4ebc-b4ec-8e9549096acc")
+	)
+	(wire
+		(pts
+			(xy 99.06 152.4) (xy 116.84 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "af3f020f-f37f-467f-abf7-98775484940e")
+	)
+	(wire
+		(pts
+			(xy 137.16 152.4) (xy 147.32 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b22ec3a9-ca6b-4c85-96d3-45107f4f6c14")
 	)
 )
