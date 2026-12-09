@@ -363,6 +363,246 @@
 			)
 		)
 	)
+	(footprint "opendeck:ScreenKey_FlexSlot_M1.2Nut"
+		(layer "F.Cu")
+		(uuid "060a537b-24a9-4164-88bf-32a17774acf9")
+		(at 175 56)
+		(property "Reference" "REF**2"
+			(at 0 12 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "60212511-718a-4400-ab0a-b00254a5262e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "ScreenKey_FlexSlot_M1.2Nut"
+			(at 0 13.5 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e5623f69-4533-4221-aa3f-45ed74695c85")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://catalog.pemnet.com/item/uts-and-spacers-standoffs-surface-mount-type-smtso/nt-nuts-and-spacers-standoffs-br-type-smtso-metric/smtso-m1-2-2et"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bcdb669e-e924-4771-b94b-df68205f8780")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "ScreenKey LCD flex: board slot 9.0 x 1.2 mm under the keycap and PEM SMTSO-M1.2-2ET surface-mount nut on the back (hole 2.5 mm, pad 4.4 mm). Origin = key switch centre; place at the switch position, rotation 0, front side."
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "92e180a5-c9a9-4e04-995f-a7956d82a89f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom allow_missing_courtyard)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 -5.77)
+			(end 1.83 -5.77)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "B.Fab")
+			(uuid "82888fad-9f32-4d6e-a055-d1d1fc169444")
+		)
+		(fp_circle
+			(center 0 -5.77)
+			(end 1.83 -5.77)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "38d02961-ac78-4094-9a2e-f314db00e711")
+		)
+		(fp_text user "M1.2 nut (back)"
+			(at 0 -8.3 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "f6e065cd-2d08-43d3-bdac-d7301ca2a8c0")
+			(effects
+				(font
+					(size 0.6 0.6)
+					(thickness 0.09)
+				)
+			)
+		)
+		(fp_text user "flex slot"
+			(at 0 11.1 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "3c1704ed-a5d4-4235-9c70-3fb116871ebe")
+			(effects
+				(font
+					(size 0.6 0.6)
+					(thickness 0.09)
+				)
+			)
+		)
+		(pad "" np_thru_hole circle
+			(at 0 -5.77)
+			(size 4.4 4.4)
+			(drill 2.5)
+			(layers "B.Cu" "B.Mask")
+			(uuid "574328dd-c772-408b-bf7f-557a58c5f605")
+		)
+		(pad "" np_thru_hole oval
+			(at 0 9.63)
+			(size 9 1.2)
+			(drill oval 9 1.2)
+			(layers "*.Cu" "*.Mask")
+			(uuid "6b16db4b-183f-416d-8392-cca9787a3460")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "opendeck:ScreenKey_FlexSlot_M1.2Nut"
+		(layer "F.Cu")
+		(uuid "07a88ef1-fa3d-4b08-a840-9e6157785d11")
+		(at 125 84)
+		(property "Reference" "REF**8"
+			(at 0 12 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "55386636-bc73-4d36-9327-3b36ca47952c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "ScreenKey_FlexSlot_M1.2Nut"
+			(at 0 13.5 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "99282de3-03ec-493a-ba42-dd8918073f98")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://catalog.pemnet.com/item/uts-and-spacers-standoffs-surface-mount-type-smtso/nt-nuts-and-spacers-standoffs-br-type-smtso-metric/smtso-m1-2-2et"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ca7ab68d-26a3-4b17-9c75-82b79b74d457")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "ScreenKey LCD flex: board slot 9.0 x 1.2 mm under the keycap and PEM SMTSO-M1.2-2ET surface-mount nut on the back (hole 2.5 mm, pad 4.4 mm). Origin = key switch centre; place at the switch position, rotation 0, front side."
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fa1eb722-2ca2-4348-973e-eec4f34edeb5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom allow_missing_courtyard)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 -5.77)
+			(end 1.83 -5.77)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "B.Fab")
+			(uuid "5ddee4de-94ed-47ea-b4a9-d3ea825c80c5")
+		)
+		(fp_circle
+			(center 0 -5.77)
+			(end 1.83 -5.77)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "87239a15-44d2-4a42-aa9a-5692d25a14f2")
+		)
+		(fp_text user "M1.2 nut (back)"
+			(at 0 -8.3 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "0ccc32fa-736d-449e-8b57-751e4da0242c")
+			(effects
+				(font
+					(size 0.6 0.6)
+					(thickness 0.09)
+				)
+			)
+		)
+		(fp_text user "flex slot"
+			(at 0 11.1 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "897f7776-34b1-41d5-9720-90fb2109c65e")
+			(effects
+				(font
+					(size 0.6 0.6)
+					(thickness 0.09)
+				)
+			)
+		)
+		(pad "" np_thru_hole circle
+			(at 0 -5.77)
+			(size 4.4 4.4)
+			(drill 2.5)
+			(layers "B.Cu" "B.Mask")
+			(uuid "ff51a956-fcdb-4f23-9963-d1a85a2a66b5")
+		)
+		(pad "" np_thru_hole oval
+			(at 0 9.63)
+			(size 9 1.2)
+			(drill oval 9 1.2)
+			(layers "*.Cu" "*.Mask")
+			(uuid "42e28b45-2430-47bd-8a6b-30a952014755")
+		)
+		(embedded_fonts no)
+	)
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "07f9f9b6-a8c6-4d69-a8c0-b6d49731ab2c")
@@ -3234,6 +3474,126 @@
 				(xyz 0 0 0)
 			)
 		)
+	)
+	(footprint "opendeck:ScreenKey_FlexSlot_M1.2Nut"
+		(layer "F.Cu")
+		(uuid "0f860465-2149-4f54-8062-4dee231cf5cb")
+		(at 175 84)
+		(property "Reference" "REF**10"
+			(at 0 12 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "06560973-964a-4d77-bc96-5d9b110e4ad4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "ScreenKey_FlexSlot_M1.2Nut"
+			(at 0 13.5 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "679d9d51-f957-4b4d-93f0-c1602c094f57")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://catalog.pemnet.com/item/uts-and-spacers-standoffs-surface-mount-type-smtso/nt-nuts-and-spacers-standoffs-br-type-smtso-metric/smtso-m1-2-2et"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "12b019d0-4b4a-4be3-9895-cf78a06836f2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "ScreenKey LCD flex: board slot 9.0 x 1.2 mm under the keycap and PEM SMTSO-M1.2-2ET surface-mount nut on the back (hole 2.5 mm, pad 4.4 mm). Origin = key switch centre; place at the switch position, rotation 0, front side."
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cc201d32-24e1-4450-a3ae-7aad313aedc7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom allow_missing_courtyard)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 -5.77)
+			(end 1.83 -5.77)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "B.Fab")
+			(uuid "90ff198b-1bc6-4565-97e2-74f898eadd62")
+		)
+		(fp_circle
+			(center 0 -5.77)
+			(end 1.83 -5.77)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "7eebbe27-710d-4e28-90ed-738280ef08ec")
+		)
+		(fp_text user "M1.2 nut (back)"
+			(at 0 -8.3 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "42e72c18-ced7-4be6-8344-aa222b2f6592")
+			(effects
+				(font
+					(size 0.6 0.6)
+					(thickness 0.09)
+				)
+			)
+		)
+		(fp_text user "flex slot"
+			(at 0 11.1 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "cf15887f-143e-4dbe-b9d8-22a8eb8892ef")
+			(effects
+				(font
+					(size 0.6 0.6)
+					(thickness 0.09)
+				)
+			)
+		)
+		(pad "" np_thru_hole circle
+			(at 0 -5.77)
+			(size 4.4 4.4)
+			(drill 2.5)
+			(layers "B.Cu" "B.Mask")
+			(uuid "3894ec19-08d6-48ba-b41f-827d88f992e7")
+		)
+		(pad "" np_thru_hole oval
+			(at 0 9.63)
+			(size 9 1.2)
+			(drill oval 9 1.2)
+			(layers "*.Cu" "*.Mask")
+			(uuid "90de699c-08a1-468a-853d-654ef7a93cfc")
+		)
+		(embedded_fonts no)
 	)
 	(footprint "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 		(layer "F.Cu")
@@ -17972,6 +18332,126 @@
 			)
 		)
 	)
+	(footprint "opendeck:ScreenKey_FlexSlot_M1.2Nut"
+		(layer "F.Cu")
+		(uuid "3a5d4a33-cec8-4fc2-ab43-1cdc33da1d57")
+		(at 150 84)
+		(property "Reference" "REF**9"
+			(at 0 12 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "60ccafdc-7850-4db3-bfb4-1bcd7d6fe873")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "ScreenKey_FlexSlot_M1.2Nut"
+			(at 0 13.5 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d2e237d5-3bfe-4835-aa56-289e1c7cbe9c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://catalog.pemnet.com/item/uts-and-spacers-standoffs-surface-mount-type-smtso/nt-nuts-and-spacers-standoffs-br-type-smtso-metric/smtso-m1-2-2et"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8e39b8b3-383a-44b9-b879-7e00a12c3c78")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "ScreenKey LCD flex: board slot 9.0 x 1.2 mm under the keycap and PEM SMTSO-M1.2-2ET surface-mount nut on the back (hole 2.5 mm, pad 4.4 mm). Origin = key switch centre; place at the switch position, rotation 0, front side."
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "18593ccb-6eb6-4458-93fc-846f62ef66aa")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom allow_missing_courtyard)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 -5.77)
+			(end 1.83 -5.77)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "B.Fab")
+			(uuid "d76960e6-0301-46aa-9bcc-6ecb158ae8cf")
+		)
+		(fp_circle
+			(center 0 -5.77)
+			(end 1.83 -5.77)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "04354dff-ccdb-45c5-84d8-84af5bcb2af5")
+		)
+		(fp_text user "M1.2 nut (back)"
+			(at 0 -8.3 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "17c052fb-2ca8-407c-aa4c-b76dc1b55aaf")
+			(effects
+				(font
+					(size 0.6 0.6)
+					(thickness 0.09)
+				)
+			)
+		)
+		(fp_text user "flex slot"
+			(at 0 11.1 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "014ce0e7-7219-4e45-9de5-62cb6b6c2ff5")
+			(effects
+				(font
+					(size 0.6 0.6)
+					(thickness 0.09)
+				)
+			)
+		)
+		(pad "" np_thru_hole circle
+			(at 0 -5.77)
+			(size 4.4 4.4)
+			(drill 2.5)
+			(layers "B.Cu" "B.Mask")
+			(uuid "ca665003-73fa-4e1d-ab0c-49342ca336fe")
+		)
+		(pad "" np_thru_hole oval
+			(at 0 9.63)
+			(size 9 1.2)
+			(drill oval 9 1.2)
+			(layers "*.Cu" "*.Mask")
+			(uuid "d1ac31f4-06ad-42b7-a578-82b6780c4ee0")
+		)
+		(embedded_fonts no)
+	)
 	(footprint "Inductor_SMD:L_Sunlord_SWPA3015S"
 		(layer "F.Cu")
 		(uuid "3abff4a9-d902-485a-a575-c2d711a62d8c")
@@ -22042,6 +22522,126 @@
 				(xyz 0 0 0)
 			)
 		)
+	)
+	(footprint "opendeck:ScreenKey_FlexSlot_M1.2Nut"
+		(layer "F.Cu")
+		(uuid "4949d1b4-3f60-4f02-a868-567f1149b9fe")
+		(at 200 84)
+		(property "Reference" "REF**11"
+			(at 0 12 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8718fce4-78fb-433d-adb2-96b00948cc89")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "ScreenKey_FlexSlot_M1.2Nut"
+			(at 0 13.5 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "00edd5a9-fc3f-464b-9c5f-72359e9f1382")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://catalog.pemnet.com/item/uts-and-spacers-standoffs-surface-mount-type-smtso/nt-nuts-and-spacers-standoffs-br-type-smtso-metric/smtso-m1-2-2et"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0d157d6d-9507-4881-93c3-4be814471a1e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "ScreenKey LCD flex: board slot 9.0 x 1.2 mm under the keycap and PEM SMTSO-M1.2-2ET surface-mount nut on the back (hole 2.5 mm, pad 4.4 mm). Origin = key switch centre; place at the switch position, rotation 0, front side."
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ec1850f2-493c-474c-9f2b-ac8c43f8a8fd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom allow_missing_courtyard)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 -5.77)
+			(end 1.83 -5.77)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "B.Fab")
+			(uuid "a543223e-5413-4d7c-8ff6-7eff30ded6f1")
+		)
+		(fp_circle
+			(center 0 -5.77)
+			(end 1.83 -5.77)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "92119c0a-b559-4436-a38e-dbe3e6bc3b1d")
+		)
+		(fp_text user "M1.2 nut (back)"
+			(at 0 -8.3 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "ae8e9d4d-cd9f-45c7-88ba-673121e05d85")
+			(effects
+				(font
+					(size 0.6 0.6)
+					(thickness 0.09)
+				)
+			)
+		)
+		(fp_text user "flex slot"
+			(at 0 11.1 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "705df22c-0b85-4554-a71f-9ae7ce7dc323")
+			(effects
+				(font
+					(size 0.6 0.6)
+					(thickness 0.09)
+				)
+			)
+		)
+		(pad "" np_thru_hole circle
+			(at 0 -5.77)
+			(size 4.4 4.4)
+			(drill 2.5)
+			(layers "B.Cu" "B.Mask")
+			(uuid "88569ff1-f4f3-44e9-b262-81185a6861ba")
+		)
+		(pad "" np_thru_hole oval
+			(at 0 9.63)
+			(size 9 1.2)
+			(drill oval 9 1.2)
+			(layers "*.Cu" "*.Mask")
+			(uuid "f6631a4b-881a-495f-80d8-7684d9aeba47")
+		)
+		(embedded_fonts no)
 	)
 	(footprint "PCM_Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_Choc_V1V2"
 		(layer "F.Cu")
@@ -32456,6 +33056,126 @@
 			)
 		)
 	)
+	(footprint "opendeck:ScreenKey_FlexSlot_M1.2Nut"
+		(layer "F.Cu")
+		(uuid "6df1ceec-48a3-4e7e-9668-f769887857f0")
+		(at 125 56)
+		(property "Reference" "REF**"
+			(at 0 12 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "25057674-9d82-4817-be51-a7a39c514090")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "ScreenKey_FlexSlot_M1.2Nut"
+			(at 0 13.5 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "efd272b5-62f1-4db7-931f-70e756f6dd13")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://catalog.pemnet.com/item/uts-and-spacers-standoffs-surface-mount-type-smtso/nt-nuts-and-spacers-standoffs-br-type-smtso-metric/smtso-m1-2-2et"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6c23c6bb-78c0-4610-a1f9-af9f167db5a9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "ScreenKey LCD flex: board slot 9.0 x 1.2 mm under the keycap and PEM SMTSO-M1.2-2ET surface-mount nut on the back (hole 2.5 mm, pad 4.4 mm). Origin = key switch centre; place at the switch position, rotation 0, front side."
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9e7c4483-b405-4577-9ec6-5a0f88983c1a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom allow_missing_courtyard)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 -5.77)
+			(end 1.83 -5.77)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "B.Fab")
+			(uuid "6ae1b9f2-0199-4fb9-965d-da27554a30e3")
+		)
+		(fp_circle
+			(center 0 -5.77)
+			(end 1.83 -5.77)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "d350d2d1-149d-4f7e-acd7-3abeb2077126")
+		)
+		(fp_text user "M1.2 nut (back)"
+			(at 0 -8.3 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "a50c7142-7c88-47c2-8338-52626fbb535f")
+			(effects
+				(font
+					(size 0.6 0.6)
+					(thickness 0.09)
+				)
+			)
+		)
+		(fp_text user "flex slot"
+			(at 0 11.1 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "b1b62e87-7fd3-4a5e-8c55-3ef452513520")
+			(effects
+				(font
+					(size 0.6 0.6)
+					(thickness 0.09)
+				)
+			)
+		)
+		(pad "" np_thru_hole circle
+			(at 0 -5.77)
+			(size 4.4 4.4)
+			(drill 2.5)
+			(layers "B.Cu" "B.Mask")
+			(uuid "4d2bc5f4-bb41-4df4-9d19-b047e9d75701")
+		)
+		(pad "" np_thru_hole oval
+			(at 0 9.63)
+			(size 9 1.2)
+			(drill oval 9 1.2)
+			(layers "*.Cu" "*.Mask")
+			(uuid "fd9234d2-0586-40e0-a17b-341ef913c2b9")
+		)
+		(embedded_fonts no)
+	)
 	(footprint "Inductor_SMD:L_Sunlord_SWPA3015S"
 		(layer "F.Cu")
 		(uuid "6e157ca4-b5c1-423c-9847-7f1a69c155c5")
@@ -34387,6 +35107,126 @@
 				(xyz 0 0 0)
 			)
 		)
+	)
+	(footprint "opendeck:ScreenKey_FlexSlot_M1.2Nut"
+		(layer "F.Cu")
+		(uuid "732d01a2-01cc-4bdb-ad6f-74d3c74af4e7")
+		(at 150 56)
+		(property "Reference" "REF**1"
+			(at 0 12 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f3f7ceaa-05d8-407f-b3c7-81f1d0a5423b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "ScreenKey_FlexSlot_M1.2Nut"
+			(at 0 13.5 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c2642caf-b46d-4615-ac62-b72bd0fe2f93")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://catalog.pemnet.com/item/uts-and-spacers-standoffs-surface-mount-type-smtso/nt-nuts-and-spacers-standoffs-br-type-smtso-metric/smtso-m1-2-2et"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6730be25-baa8-4739-ac65-7a3aa980196c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "ScreenKey LCD flex: board slot 9.0 x 1.2 mm under the keycap and PEM SMTSO-M1.2-2ET surface-mount nut on the back (hole 2.5 mm, pad 4.4 mm). Origin = key switch centre; place at the switch position, rotation 0, front side."
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f8e1527c-69de-4c28-8dae-9979287fd31e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom allow_missing_courtyard)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 -5.77)
+			(end 1.83 -5.77)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "B.Fab")
+			(uuid "eafdf6df-91f7-449f-be17-d7bdea6d4aca")
+		)
+		(fp_circle
+			(center 0 -5.77)
+			(end 1.83 -5.77)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "370290a0-22bb-4157-a532-e9ca0294c0c1")
+		)
+		(fp_text user "M1.2 nut (back)"
+			(at 0 -8.3 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "66d4bcd6-b883-49d2-8eb8-ed8d840ecaea")
+			(effects
+				(font
+					(size 0.6 0.6)
+					(thickness 0.09)
+				)
+			)
+		)
+		(fp_text user "flex slot"
+			(at 0 11.1 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "1cc80229-d465-4d93-8b85-449c425b3af1")
+			(effects
+				(font
+					(size 0.6 0.6)
+					(thickness 0.09)
+				)
+			)
+		)
+		(pad "" np_thru_hole circle
+			(at 0 -5.77)
+			(size 4.4 4.4)
+			(drill 2.5)
+			(layers "B.Cu" "B.Mask")
+			(uuid "e5fc07cd-4d1b-4e95-9c58-48ff68546b6e")
+		)
+		(pad "" np_thru_hole oval
+			(at 0 9.63)
+			(size 9 1.2)
+			(drill oval 9 1.2)
+			(layers "*.Cu" "*.Mask")
+			(uuid "5fc586ad-40ba-4d44-b5ce-74f1d22f914b")
+		)
+		(embedded_fonts no)
 	)
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
@@ -37591,6 +38431,126 @@
 			)
 		)
 	)
+	(footprint "opendeck:ScreenKey_FlexSlot_M1.2Nut"
+		(layer "F.Cu")
+		(uuid "7df05069-8918-4bc9-a994-9664f16853c1")
+		(at 225 84)
+		(property "Reference" "REF**12"
+			(at 0 12 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4494f3c5-708e-4010-b6e8-28d0e32dacf6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "ScreenKey_FlexSlot_M1.2Nut"
+			(at 0 13.5 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "53407e8f-79e2-46bc-a7ff-8743daa5427c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://catalog.pemnet.com/item/uts-and-spacers-standoffs-surface-mount-type-smtso/nt-nuts-and-spacers-standoffs-br-type-smtso-metric/smtso-m1-2-2et"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e692d42f-306a-46bd-9e31-25552cd52612")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "ScreenKey LCD flex: board slot 9.0 x 1.2 mm under the keycap and PEM SMTSO-M1.2-2ET surface-mount nut on the back (hole 2.5 mm, pad 4.4 mm). Origin = key switch centre; place at the switch position, rotation 0, front side."
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6aef79e4-a3d2-471c-bb58-7afa3b1fcd8d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom allow_missing_courtyard)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 -5.77)
+			(end 1.83 -5.77)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "B.Fab")
+			(uuid "c052256e-5df7-483e-a6ec-fbb7a9513bc7")
+		)
+		(fp_circle
+			(center 0 -5.77)
+			(end 1.83 -5.77)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "bbed6882-52e1-4718-af1c-467c53f68475")
+		)
+		(fp_text user "M1.2 nut (back)"
+			(at 0 -8.3 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "dc286c34-7d66-472f-9217-087f5ef62901")
+			(effects
+				(font
+					(size 0.6 0.6)
+					(thickness 0.09)
+				)
+			)
+		)
+		(fp_text user "flex slot"
+			(at 0 11.1 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "d5d6a7fb-f8af-4803-86da-af0829b3b877")
+			(effects
+				(font
+					(size 0.6 0.6)
+					(thickness 0.09)
+				)
+			)
+		)
+		(pad "" np_thru_hole circle
+			(at 0 -5.77)
+			(size 4.4 4.4)
+			(drill 2.5)
+			(layers "B.Cu" "B.Mask")
+			(uuid "f6a1d4d4-d216-4251-8b1b-0a5552ca82fc")
+		)
+		(pad "" np_thru_hole oval
+			(at 0 9.63)
+			(size 9 1.2)
+			(drill oval 9 1.2)
+			(layers "*.Cu" "*.Mask")
+			(uuid "4c9aaf40-a3f4-45a5-ba83-1c6702f89308")
+		)
+		(embedded_fonts no)
+	)
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "7e29881c-616d-40d8-92bf-4cd08f0a3d83")
@@ -38580,6 +39540,126 @@
 				(xyz 0 0 0)
 			)
 		)
+	)
+	(footprint "opendeck:ScreenKey_FlexSlot_M1.2Nut"
+		(layer "F.Cu")
+		(uuid "84a2413b-eba1-40c4-b907-53ffe563db65")
+		(at 275 84)
+		(property "Reference" "REF**14"
+			(at 0 12 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5c93a582-8d33-4e92-b52f-7f8f93a1b750")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "ScreenKey_FlexSlot_M1.2Nut"
+			(at 0 13.5 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "25376baa-5559-4ff0-a630-51c87bd5127e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://catalog.pemnet.com/item/uts-and-spacers-standoffs-surface-mount-type-smtso/nt-nuts-and-spacers-standoffs-br-type-smtso-metric/smtso-m1-2-2et"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "48eb3d0d-ac04-44fa-8bb1-f93fdda36fe6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "ScreenKey LCD flex: board slot 9.0 x 1.2 mm under the keycap and PEM SMTSO-M1.2-2ET surface-mount nut on the back (hole 2.5 mm, pad 4.4 mm). Origin = key switch centre; place at the switch position, rotation 0, front side."
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "eb23c8e0-ddc8-4429-a455-5dd9823df0c6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom allow_missing_courtyard)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 -5.77)
+			(end 1.83 -5.77)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "B.Fab")
+			(uuid "0b1f7f3b-d978-45cf-9f6f-350238b869e4")
+		)
+		(fp_circle
+			(center 0 -5.77)
+			(end 1.83 -5.77)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "a1d381d8-fb3b-4f2f-86b5-e25b6a8dd6c5")
+		)
+		(fp_text user "M1.2 nut (back)"
+			(at 0 -8.3 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "f853a7f5-0fab-4560-aedc-44ab0b855219")
+			(effects
+				(font
+					(size 0.6 0.6)
+					(thickness 0.09)
+				)
+			)
+		)
+		(fp_text user "flex slot"
+			(at 0 11.1 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "92bfc9d9-ace0-4d1d-bacb-23770769948c")
+			(effects
+				(font
+					(size 0.6 0.6)
+					(thickness 0.09)
+				)
+			)
+		)
+		(pad "" np_thru_hole circle
+			(at 0 -5.77)
+			(size 4.4 4.4)
+			(drill 2.5)
+			(layers "B.Cu" "B.Mask")
+			(uuid "013a9687-e256-45e6-8ff8-c85599ef8c0e")
+		)
+		(pad "" np_thru_hole oval
+			(at 0 9.63)
+			(size 9 1.2)
+			(drill oval 9 1.2)
+			(layers "*.Cu" "*.Mask")
+			(uuid "13b15f60-5bd3-414c-8d9b-cfbdc77743da")
+		)
+		(embedded_fonts no)
 	)
 	(footprint "Package_TO_SOT_SMD:SOT-23-5"
 		(layer "F.Cu")
@@ -49190,6 +50270,126 @@
 			)
 		)
 	)
+	(footprint "opendeck:ScreenKey_FlexSlot_M1.2Nut"
+		(layer "F.Cu")
+		(uuid "a7483396-46c6-4644-9d83-fd8d532933dd")
+		(at 200 56)
+		(property "Reference" "REF**3"
+			(at 0 12 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1387a0ab-0816-41ae-a66e-5ee04f1d195b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "ScreenKey_FlexSlot_M1.2Nut"
+			(at 0 13.5 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b9e042ef-3305-49a4-a00f-0125bd23f5bd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://catalog.pemnet.com/item/uts-and-spacers-standoffs-surface-mount-type-smtso/nt-nuts-and-spacers-standoffs-br-type-smtso-metric/smtso-m1-2-2et"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b70d437b-7d42-40f3-9103-dfccd0b2b76d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "ScreenKey LCD flex: board slot 9.0 x 1.2 mm under the keycap and PEM SMTSO-M1.2-2ET surface-mount nut on the back (hole 2.5 mm, pad 4.4 mm). Origin = key switch centre; place at the switch position, rotation 0, front side."
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "988e3cb1-b52e-4937-9c87-3c642edac966")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom allow_missing_courtyard)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 -5.77)
+			(end 1.83 -5.77)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "B.Fab")
+			(uuid "89a2c2d2-05c1-4215-b2d6-b04ba854f26b")
+		)
+		(fp_circle
+			(center 0 -5.77)
+			(end 1.83 -5.77)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "36a725cb-f90a-4904-ab41-3c021a27f26a")
+		)
+		(fp_text user "M1.2 nut (back)"
+			(at 0 -8.3 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "13833cf3-5f1f-4786-8e30-46fc6349d58a")
+			(effects
+				(font
+					(size 0.6 0.6)
+					(thickness 0.09)
+				)
+			)
+		)
+		(fp_text user "flex slot"
+			(at 0 11.1 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "09d03393-daa4-48f1-9fa7-7491894c746b")
+			(effects
+				(font
+					(size 0.6 0.6)
+					(thickness 0.09)
+				)
+			)
+		)
+		(pad "" np_thru_hole circle
+			(at 0 -5.77)
+			(size 4.4 4.4)
+			(drill 2.5)
+			(layers "B.Cu" "B.Mask")
+			(uuid "093ce0a5-beff-4001-88d8-fbddaeae1dcb")
+		)
+		(pad "" np_thru_hole oval
+			(at 0 9.63)
+			(size 9 1.2)
+			(drill oval 9 1.2)
+			(layers "*.Cu" "*.Mask")
+			(uuid "5493a3d3-e75b-4156-87e5-f6835d520a2e")
+		)
+		(embedded_fonts no)
+	)
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "a860db23-a109-44e3-9df4-1a17ad258efa")
@@ -51334,6 +52534,126 @@
 				(xyz 0 0 0)
 			)
 		)
+	)
+	(footprint "opendeck:ScreenKey_FlexSlot_M1.2Nut"
+		(layer "F.Cu")
+		(uuid "ad7da998-2d56-4e6a-9e47-9009e081ca5b")
+		(at 300 84)
+		(property "Reference" "REF**15"
+			(at 0 12 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "272652f5-560a-48c9-96be-995c28932a75")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "ScreenKey_FlexSlot_M1.2Nut"
+			(at 0 13.5 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b984d2af-ee87-441b-ab5f-d2dd8ab50e6d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://catalog.pemnet.com/item/uts-and-spacers-standoffs-surface-mount-type-smtso/nt-nuts-and-spacers-standoffs-br-type-smtso-metric/smtso-m1-2-2et"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "27ae5111-a456-472f-ab33-33dcfef294d7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "ScreenKey LCD flex: board slot 9.0 x 1.2 mm under the keycap and PEM SMTSO-M1.2-2ET surface-mount nut on the back (hole 2.5 mm, pad 4.4 mm). Origin = key switch centre; place at the switch position, rotation 0, front side."
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3b6d540f-20fb-49d0-97eb-6aa05cadd2dd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom allow_missing_courtyard)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 -5.77)
+			(end 1.83 -5.77)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "B.Fab")
+			(uuid "d32a6fe1-371a-4318-89fb-335081aada7c")
+		)
+		(fp_circle
+			(center 0 -5.77)
+			(end 1.83 -5.77)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "e500b08e-4960-437a-9fbb-473d41957879")
+		)
+		(fp_text user "M1.2 nut (back)"
+			(at 0 -8.3 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "106a31c5-2b20-4fdc-a276-627da26643f5")
+			(effects
+				(font
+					(size 0.6 0.6)
+					(thickness 0.09)
+				)
+			)
+		)
+		(fp_text user "flex slot"
+			(at 0 11.1 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "a9f52609-66ca-4d3a-a089-6deaa63c0d3e")
+			(effects
+				(font
+					(size 0.6 0.6)
+					(thickness 0.09)
+				)
+			)
+		)
+		(pad "" np_thru_hole circle
+			(at 0 -5.77)
+			(size 4.4 4.4)
+			(drill 2.5)
+			(layers "B.Cu" "B.Mask")
+			(uuid "6b12cf3a-1103-43c2-a0e7-1e02a2f8342a")
+		)
+		(pad "" np_thru_hole oval
+			(at 0 9.63)
+			(size 9 1.2)
+			(drill oval 9 1.2)
+			(layers "*.Cu" "*.Mask")
+			(uuid "0016182b-ce4e-4ba5-8120-309afff2c901")
+		)
+		(embedded_fonts no)
 	)
 	(footprint "Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
@@ -57165,6 +58485,126 @@
 			)
 		)
 	)
+	(footprint "opendeck:ScreenKey_FlexSlot_M1.2Nut"
+		(layer "F.Cu")
+		(uuid "c3719f70-8733-403d-8e04-e936a08c4c22")
+		(at 250 56)
+		(property "Reference" "REF**5"
+			(at 0 12 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a826e501-5894-4ea8-b7c2-7ad59996df88")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "ScreenKey_FlexSlot_M1.2Nut"
+			(at 0 13.5 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "595cd6ed-acdd-4257-8c27-afb0237cfed2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://catalog.pemnet.com/item/uts-and-spacers-standoffs-surface-mount-type-smtso/nt-nuts-and-spacers-standoffs-br-type-smtso-metric/smtso-m1-2-2et"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9c1b04b7-1708-4295-b9c1-8a2e1716d390")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "ScreenKey LCD flex: board slot 9.0 x 1.2 mm under the keycap and PEM SMTSO-M1.2-2ET surface-mount nut on the back (hole 2.5 mm, pad 4.4 mm). Origin = key switch centre; place at the switch position, rotation 0, front side."
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9e3350b8-9e21-4d33-a596-6883f18410c7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom allow_missing_courtyard)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 -5.77)
+			(end 1.83 -5.77)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "B.Fab")
+			(uuid "1fa032af-b629-46aa-ae37-f130e5891ec6")
+		)
+		(fp_circle
+			(center 0 -5.77)
+			(end 1.83 -5.77)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "e811b747-00fc-4301-8fc6-f0cdfb7bebf4")
+		)
+		(fp_text user "M1.2 nut (back)"
+			(at 0 -8.3 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "bab119f1-4a8b-4396-8c63-3bc7125049a6")
+			(effects
+				(font
+					(size 0.6 0.6)
+					(thickness 0.09)
+				)
+			)
+		)
+		(fp_text user "flex slot"
+			(at 0 11.1 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "f8e9f1db-3557-4098-8bf9-4cae6208df4f")
+			(effects
+				(font
+					(size 0.6 0.6)
+					(thickness 0.09)
+				)
+			)
+		)
+		(pad "" np_thru_hole circle
+			(at 0 -5.77)
+			(size 4.4 4.4)
+			(drill 2.5)
+			(layers "B.Cu" "B.Mask")
+			(uuid "2a3081d1-7db8-4697-8263-16d721e7ead1")
+		)
+		(pad "" np_thru_hole oval
+			(at 0 9.63)
+			(size 9 1.2)
+			(drill oval 9 1.2)
+			(layers "*.Cu" "*.Mask")
+			(uuid "3bca7c08-b624-4c66-812f-13e55f0dfd7c")
+		)
+		(embedded_fonts no)
+	)
 	(footprint "PCM_Switch_Keyboard_Hotswap_Kailh:SW_Hotswap_Kailh_Choc_V1V2"
 		(layer "F.Cu")
 		(uuid "c4f6e389-e8ad-4489-9dfd-969f3f87a35b")
@@ -58936,6 +60376,126 @@
 			)
 		)
 	)
+	(footprint "opendeck:ScreenKey_FlexSlot_M1.2Nut"
+		(layer "F.Cu")
+		(uuid "c571d3b0-2f34-4d5d-9a78-def4b58f3596")
+		(at 250 84)
+		(property "Reference" "REF**13"
+			(at 0 12 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ce09c294-d675-4866-a963-c9c5fd6d0cba")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "ScreenKey_FlexSlot_M1.2Nut"
+			(at 0 13.5 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0bbc6cb4-d657-4aae-b73f-815dec649bd1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://catalog.pemnet.com/item/uts-and-spacers-standoffs-surface-mount-type-smtso/nt-nuts-and-spacers-standoffs-br-type-smtso-metric/smtso-m1-2-2et"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a116cde6-237e-402c-9be9-09dbef282736")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "ScreenKey LCD flex: board slot 9.0 x 1.2 mm under the keycap and PEM SMTSO-M1.2-2ET surface-mount nut on the back (hole 2.5 mm, pad 4.4 mm). Origin = key switch centre; place at the switch position, rotation 0, front side."
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0c25f045-4707-4b0b-a058-ba6220627d71")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom allow_missing_courtyard)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 -5.77)
+			(end 1.83 -5.77)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "B.Fab")
+			(uuid "eb6c4da1-b9a7-4e98-b317-b09fe41d8fca")
+		)
+		(fp_circle
+			(center 0 -5.77)
+			(end 1.83 -5.77)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "1752fc7a-2480-44a9-a59a-427652bea3ab")
+		)
+		(fp_text user "M1.2 nut (back)"
+			(at 0 -8.3 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "eb588ac6-b693-4012-b1c4-ea787ba0de96")
+			(effects
+				(font
+					(size 0.6 0.6)
+					(thickness 0.09)
+				)
+			)
+		)
+		(fp_text user "flex slot"
+			(at 0 11.1 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "d801bfe7-ff23-4fff-b3dc-f2b7efcab180")
+			(effects
+				(font
+					(size 0.6 0.6)
+					(thickness 0.09)
+				)
+			)
+		)
+		(pad "" np_thru_hole circle
+			(at 0 -5.77)
+			(size 4.4 4.4)
+			(drill 2.5)
+			(layers "B.Cu" "B.Mask")
+			(uuid "b9d0caae-274e-41a0-b2b0-b2a3d8c018ef")
+		)
+		(pad "" np_thru_hole oval
+			(at 0 9.63)
+			(size 9 1.2)
+			(drill oval 9 1.2)
+			(layers "*.Cu" "*.Mask")
+			(uuid "58ab64f2-b8d7-45ea-a7a6-eaf8c240b6bf")
+		)
+		(embedded_fonts no)
+	)
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "c769ee8f-5512-42f0-a3c3-e9f86bf25b46")
@@ -59595,6 +61155,126 @@
 				(xyz 0 0 0)
 			)
 		)
+	)
+	(footprint "opendeck:ScreenKey_FlexSlot_M1.2Nut"
+		(layer "F.Cu")
+		(uuid "cd6f731c-c7a1-4cd3-9b2f-ada3ddc6c3ff")
+		(at 300 56)
+		(property "Reference" "REF**7"
+			(at 0 12 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "557a703b-2475-4758-8084-5a50fe49453a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "ScreenKey_FlexSlot_M1.2Nut"
+			(at 0 13.5 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0655d190-8f8d-41af-8abc-a9088fc49334")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://catalog.pemnet.com/item/uts-and-spacers-standoffs-surface-mount-type-smtso/nt-nuts-and-spacers-standoffs-br-type-smtso-metric/smtso-m1-2-2et"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "051878e3-fe96-4a6a-92a5-c537813ed9cd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "ScreenKey LCD flex: board slot 9.0 x 1.2 mm under the keycap and PEM SMTSO-M1.2-2ET surface-mount nut on the back (hole 2.5 mm, pad 4.4 mm). Origin = key switch centre; place at the switch position, rotation 0, front side."
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5656b857-f1f9-41f9-8bd5-d3fb6a674741")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom allow_missing_courtyard)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 -5.77)
+			(end 1.83 -5.77)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "B.Fab")
+			(uuid "d82c2954-3b80-42b8-aa15-9e072659358d")
+		)
+		(fp_circle
+			(center 0 -5.77)
+			(end 1.83 -5.77)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "da708ab0-9e76-482f-b4a9-27be179c3e6f")
+		)
+		(fp_text user "M1.2 nut (back)"
+			(at 0 -8.3 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "458c79ec-1219-4abb-9097-c49c6c9010f0")
+			(effects
+				(font
+					(size 0.6 0.6)
+					(thickness 0.09)
+				)
+			)
+		)
+		(fp_text user "flex slot"
+			(at 0 11.1 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "fc1a17cc-53d8-4dba-bb9b-ae65bf64f463")
+			(effects
+				(font
+					(size 0.6 0.6)
+					(thickness 0.09)
+				)
+			)
+		)
+		(pad "" np_thru_hole circle
+			(at 0 -5.77)
+			(size 4.4 4.4)
+			(drill 2.5)
+			(layers "B.Cu" "B.Mask")
+			(uuid "357edcef-86ec-440e-9321-9dbffb216296")
+		)
+		(pad "" np_thru_hole oval
+			(at 0 9.63)
+			(size 9 1.2)
+			(drill oval 9 1.2)
+			(layers "*.Cu" "*.Mask")
+			(uuid "d692065c-b92d-4bf4-8204-b696b44716d3")
+		)
+		(embedded_fonts no)
 	)
 	(footprint "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
 		(layer "F.Cu")
@@ -76216,6 +77896,126 @@
 			)
 		)
 	)
+	(footprint "opendeck:ScreenKey_FlexSlot_M1.2Nut"
+		(layer "F.Cu")
+		(uuid "f93560b5-0d10-48bd-91e3-7a1ca48d2a61")
+		(at 225 56)
+		(property "Reference" "REF**4"
+			(at 0 12 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f979cb3b-aaec-42d7-9a6d-190e92f0072f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "ScreenKey_FlexSlot_M1.2Nut"
+			(at 0 13.5 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "20bee5a1-5723-4c68-91cf-8e75867b4b01")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://catalog.pemnet.com/item/uts-and-spacers-standoffs-surface-mount-type-smtso/nt-nuts-and-spacers-standoffs-br-type-smtso-metric/smtso-m1-2-2et"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ae3ea25a-4e71-4a85-ba8a-643f80298eca")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "ScreenKey LCD flex: board slot 9.0 x 1.2 mm under the keycap and PEM SMTSO-M1.2-2ET surface-mount nut on the back (hole 2.5 mm, pad 4.4 mm). Origin = key switch centre; place at the switch position, rotation 0, front side."
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cccbfae8-ee47-455d-94ec-e18df9bf4321")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom allow_missing_courtyard)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 -5.77)
+			(end 1.83 -5.77)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "B.Fab")
+			(uuid "8996b661-4d83-46ac-bf52-e2e6cfea6aa3")
+		)
+		(fp_circle
+			(center 0 -5.77)
+			(end 1.83 -5.77)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "0beb4a6c-96e3-461a-b6bf-e8568aa576dc")
+		)
+		(fp_text user "M1.2 nut (back)"
+			(at 0 -8.3 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "a40ccd4b-c95f-4a21-b8de-b77fe75abb19")
+			(effects
+				(font
+					(size 0.6 0.6)
+					(thickness 0.09)
+				)
+			)
+		)
+		(fp_text user "flex slot"
+			(at 0 11.1 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "bd3e9c0a-8bf9-485c-a289-a5ec2375fcdc")
+			(effects
+				(font
+					(size 0.6 0.6)
+					(thickness 0.09)
+				)
+			)
+		)
+		(pad "" np_thru_hole circle
+			(at 0 -5.77)
+			(size 4.4 4.4)
+			(drill 2.5)
+			(layers "B.Cu" "B.Mask")
+			(uuid "1d3360f5-c66b-45c8-b4eb-7def86ca1c45")
+		)
+		(pad "" np_thru_hole oval
+			(at 0 9.63)
+			(size 9 1.2)
+			(drill oval 9 1.2)
+			(layers "*.Cu" "*.Mask")
+			(uuid "ad27ea6e-6e40-4ceb-811e-80e14d494fac")
+		)
+		(embedded_fonts no)
+	)
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "fa95f8fd-66c1-44f4-871c-26e6ff3e808f")
@@ -77765,6 +79565,126 @@
 				(xyz -0 -0 -0)
 			)
 		)
+	)
+	(footprint "opendeck:ScreenKey_FlexSlot_M1.2Nut"
+		(layer "F.Cu")
+		(uuid "ff51c577-b9a4-4b7e-ac14-5111409a23e9")
+		(at 275 56)
+		(property "Reference" "REF**6"
+			(at 0 12 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d8788df5-6b5e-4f87-98a9-50f3551feb88")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "ScreenKey_FlexSlot_M1.2Nut"
+			(at 0 13.5 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "53d69658-17d6-44c0-8132-4b47f5cbdb68")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://catalog.pemnet.com/item/uts-and-spacers-standoffs-surface-mount-type-smtso/nt-nuts-and-spacers-standoffs-br-type-smtso-metric/smtso-m1-2-2et"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f1657717-9e5f-4e05-9436-71e508bdd030")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "ScreenKey LCD flex: board slot 9.0 x 1.2 mm under the keycap and PEM SMTSO-M1.2-2ET surface-mount nut on the back (hole 2.5 mm, pad 4.4 mm). Origin = key switch centre; place at the switch position, rotation 0, front side."
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1c80b7f2-93a2-47d1-ae2a-f1a827aec3d9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom allow_missing_courtyard)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 -5.77)
+			(end 1.83 -5.77)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "B.Fab")
+			(uuid "dc79bc7d-5bc2-479a-956b-1e60f7660b59")
+		)
+		(fp_circle
+			(center 0 -5.77)
+			(end 1.83 -5.77)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "c9f57c62-e0de-4fdb-8626-f2e981eaed24")
+		)
+		(fp_text user "M1.2 nut (back)"
+			(at 0 -8.3 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "43b64658-7b4a-47a3-80d6-20ccb97a429f")
+			(effects
+				(font
+					(size 0.6 0.6)
+					(thickness 0.09)
+				)
+			)
+		)
+		(fp_text user "flex slot"
+			(at 0 11.1 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "08f1df28-8152-48ea-940b-cdb85f4caa52")
+			(effects
+				(font
+					(size 0.6 0.6)
+					(thickness 0.09)
+				)
+			)
+		)
+		(pad "" np_thru_hole circle
+			(at 0 -5.77)
+			(size 4.4 4.4)
+			(drill 2.5)
+			(layers "B.Cu" "B.Mask")
+			(uuid "168bbcde-811c-495a-aa77-50747fa67dc3")
+		)
+		(pad "" np_thru_hole oval
+			(at 0 9.63)
+			(size 9 1.2)
+			(drill oval 9 1.2)
+			(layers "*.Cu" "*.Mask")
+			(uuid "8ed10540-65b8-484b-a64e-f7b95c699c84")
+		)
+		(embedded_fonts no)
 	)
 	(footprint "opendeck:HCTL_HC-FPC-05-20-12RLTAG_1x12-1MP_P0.50mm_Horizontal"
 		(layer "B.Cu")

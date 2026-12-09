@@ -1,0 +1,121 @@
+(footprint "ScreenKey_FlexSlot_M1.2Nut"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 12 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e5b6799f-17c5-4110-9eb0-402083f81816")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "ScreenKey_FlexSlot_M1.2Nut"
+		(at 0 13.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d7700a0e-9173-4da8-ab1d-7d9aad1af456")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://catalog.pemnet.com/item/uts-and-spacers-standoffs-surface-mount-type-smtso/nt-nuts-and-spacers-standoffs-br-type-smtso-metric/smtso-m1-2-2et"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ff3b2308-a444-46c4-83e1-e7775815e9d9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "ScreenKey LCD flex: board slot 9.0 x 1.2 mm under the keycap and PEM SMTSO-M1.2-2ET surface-mount nut on the back (hole 2.5 mm, pad 4.4 mm). Origin = key switch centre; place at the switch position, rotation 0, front side."
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ea95a61b-3cd2-4b28-9e2d-915f9073c90a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr board_only exclude_from_pos_files exclude_from_bom allow_missing_courtyard)
+	(duplicate_pad_numbers_are_jumpers no)
+	(pad "" np_thru_hole oval
+		(at 0 9.63)
+		(size 9 1.2)
+		(drill oval 9 1.2)
+		(layers "*.Cu" "*.Mask")
+		(uuid "7ea1bc42-d45d-4b1d-9c12-3148b231fa20")
+	)
+	(pad "" np_thru_hole circle
+		(at 0 -5.77)
+		(size 4.4 4.4)
+		(drill 2.5)
+		(layers "B.Cu" "B.Mask")
+		(uuid "c0bba3df-0d4c-49ee-958d-11324ff4fff4")
+	)
+	(fp_circle
+		(center 0 -5.77)
+		(end 1.83 -5.77)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "891c4791-3b30-4ff6-ad0c-0690e2255cbd")
+	)
+	(fp_circle
+		(center 0 -5.77)
+		(end 1.83 -5.77)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "B.Fab")
+		(uuid "9fe07fb6-cf16-4725-bdde-71c7bb4769db")
+	)
+	(fp_text user "flex slot"
+		(at 0 11.1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "e62e284a-c04e-47d5-99fd-25396914fffb")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.09)
+			)
+		)
+	)
+	(fp_text user "M1.2 nut (back)"
+		(at 0 -8.3 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "f4a61923-432a-468e-b615-f12904156161")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.09)
+			)
+		)
+	)
+	(embedded_fonts no)
+)
