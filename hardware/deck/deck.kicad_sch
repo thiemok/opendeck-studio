@@ -7597,7 +7597,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A"
 			(at 318.77 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -7620,6 +7620,17 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
+			(at 318.77 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C318884"
 			(at 318.77 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -7849,7 +7860,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A"
 			(at 318.77 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -7872,6 +7883,17 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
+			(at 318.77 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C318884"
 			(at 318.77 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -8202,6 +8224,17 @@
 			)
 		)
 		(property "Description" "Single Buffer Gate Tri-State, Low-Voltage CMOS"
+			(at 320.04 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C7484"
 			(at 320.04 223.52 0)
 			(hide yes)
 			(show_name no)
@@ -8615,7 +8648,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Module:RaspberryPi_Pico_Common_THT"
 			(at 215.9 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -12796,6 +12829,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C47023"
+			(at 60.96 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "21"
 			(uuid "141d5d9e-654e-486f-a093-534f113a5603")
 		)
@@ -13499,7 +13543,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:QFN-24-1EP_4x4mm_P0.5mm_EP2.5x2.5mm"
+		(property "Footprint" "Package_DFN_QFN:WQFN-24-1EP_4x4mm_P0.5mm_EP2.45x2.45mm"
 			(at 127 181.61 0)
 			(hide yes)
 			(show_name no)
@@ -13523,6 +13567,17 @@
 		)
 		(property "Description" "I2C keypad scanner, 8x10 matrix, 18 GPIO, WQFN-24 4x4mm"
 			(at 127 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C138713"
+			(at 127 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
