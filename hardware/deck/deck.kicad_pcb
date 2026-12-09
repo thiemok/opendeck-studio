@@ -367,7 +367,7 @@
 		(layer "F.Cu")
 		(uuid "060a537b-24a9-4164-88bf-32a17774acf9")
 		(at 175 56)
-		(property "Reference" "REF**2"
+		(property "Reference" "FM401"
 			(at 0 12 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -487,7 +487,7 @@
 		(layer "F.Cu")
 		(uuid "07a88ef1-fa3d-4b08-a840-9e6157785d11")
 		(at 125 84)
-		(property "Reference" "REF**8"
+		(property "Reference" "FM1001"
 			(at 0 12 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3479,7 +3479,7 @@
 		(layer "F.Cu")
 		(uuid "0f860465-2149-4f54-8062-4dee231cf5cb")
 		(at 175 84)
-		(property "Reference" "REF**10"
+		(property "Reference" "FM1201"
 			(at 0 12 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -18336,7 +18336,7 @@
 		(layer "F.Cu")
 		(uuid "3a5d4a33-cec8-4fc2-ab43-1cdc33da1d57")
 		(at 150 84)
-		(property "Reference" "REF**9"
+		(property "Reference" "FM1101"
 			(at 0 12 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -22527,7 +22527,7 @@
 		(layer "F.Cu")
 		(uuid "4949d1b4-3f60-4f02-a868-567f1149b9fe")
 		(at 200 84)
-		(property "Reference" "REF**11"
+		(property "Reference" "FM1301"
 			(at 0 12 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -33060,7 +33060,7 @@
 		(layer "F.Cu")
 		(uuid "6df1ceec-48a3-4e7e-9668-f769887857f0")
 		(at 125 56)
-		(property "Reference" "REF**"
+		(property "Reference" "FM201"
 			(at 0 12 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -35112,7 +35112,7 @@
 		(layer "F.Cu")
 		(uuid "732d01a2-01cc-4bdb-ad6f-74d3c74af4e7")
 		(at 150 56)
-		(property "Reference" "REF**1"
+		(property "Reference" "FM301"
 			(at 0 12 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -38435,7 +38435,7 @@
 		(layer "F.Cu")
 		(uuid "7df05069-8918-4bc9-a994-9664f16853c1")
 		(at 225 84)
-		(property "Reference" "REF**12"
+		(property "Reference" "FM1401"
 			(at 0 12 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -39545,7 +39545,7 @@
 		(layer "F.Cu")
 		(uuid "84a2413b-eba1-40c4-b907-53ffe563db65")
 		(at 275 84)
-		(property "Reference" "REF**14"
+		(property "Reference" "FM1601"
 			(at 0 12 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -50274,7 +50274,7 @@
 		(layer "F.Cu")
 		(uuid "a7483396-46c6-4644-9d83-fd8d532933dd")
 		(at 200 56)
-		(property "Reference" "REF**3"
+		(property "Reference" "FM501"
 			(at 0 12 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -52539,7 +52539,7 @@
 		(layer "F.Cu")
 		(uuid "ad7da998-2d56-4e6a-9e47-9009e081ca5b")
 		(at 300 84)
-		(property "Reference" "REF**15"
+		(property "Reference" "FM1701"
 			(at 0 12 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -58489,7 +58489,7 @@
 		(layer "F.Cu")
 		(uuid "c3719f70-8733-403d-8e04-e936a08c4c22")
 		(at 250 56)
-		(property "Reference" "REF**5"
+		(property "Reference" "FM701"
 			(at 0 12 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -60380,7 +60380,7 @@
 		(layer "F.Cu")
 		(uuid "c571d3b0-2f34-4d5d-9a78-def4b58f3596")
 		(at 250 84)
-		(property "Reference" "REF**13"
+		(property "Reference" "FM1501"
 			(at 0 12 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -61160,7 +61160,7 @@
 		(layer "F.Cu")
 		(uuid "cd6f731c-c7a1-4cd3-9b2f-ada3ddc6c3ff")
 		(at 300 56)
-		(property "Reference" "REF**7"
+		(property "Reference" "FM901"
 			(at 0 12 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -77900,7 +77900,7 @@
 		(layer "F.Cu")
 		(uuid "f93560b5-0d10-48bd-91e3-7a1ca48d2a61")
 		(at 225 56)
-		(property "Reference" "REF**4"
+		(property "Reference" "FM601"
 			(at 0 12 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -79570,7 +79570,7 @@
 		(layer "F.Cu")
 		(uuid "ff51c577-b9a4-4b7e-ac14-5111409a23e9")
 		(at 275 56)
-		(property "Reference" "REF**6"
+		(property "Reference" "FM801"
 			(at 0 12 0)
 			(unlocked yes)
 			(layer "F.Fab")
