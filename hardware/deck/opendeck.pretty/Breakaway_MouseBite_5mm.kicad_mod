@@ -1,0 +1,93 @@
+(footprint "Breakaway_MouseBite_5mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -1.2 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3da9c333-90e2-4058-983e-601c12a095bc")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.09)
+			)
+		)
+	)
+	(property "Value" "Breakaway_MouseBite_5mm"
+		(at 0 1.2 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c854c75d-5627-4a35-a0a7-8ab7ab8e4afd")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.09)
+			)
+		)
+	)
+	(property "Description" "Mouse bites for a 5 mm breakaway tab: 5 non-plated 0.5 mm holes at 0.8 mm pitch. Origin on the break line, at the tab centre."
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bdc4a193-a89d-444f-bfd2-da5e248d824f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr board_only exclude_from_pos_files exclude_from_bom allow_missing_courtyard)
+	(duplicate_pad_numbers_are_jumpers no)
+	(pad "" np_thru_hole circle
+		(at -1.6 0)
+		(size 0.5 0.5)
+		(drill 0.5)
+		(layers "*.Cu" "*.Mask")
+		(uuid "84b054f9-53f9-4a23-bd69-0de06dc74f5f")
+	)
+	(pad "" np_thru_hole circle
+		(at -0.8 0)
+		(size 0.5 0.5)
+		(drill 0.5)
+		(layers "*.Cu" "*.Mask")
+		(uuid "a7b41633-b371-4c24-876b-a3f2a2ac05a0")
+	)
+	(pad "" np_thru_hole circle
+		(at 0 0)
+		(size 0.5 0.5)
+		(drill 0.5)
+		(layers "*.Cu" "*.Mask")
+		(uuid "df3e8674-86a1-4db2-adee-01f0ee7156a5")
+	)
+	(pad "" np_thru_hole circle
+		(at 0.8 0)
+		(size 0.5 0.5)
+		(drill 0.5)
+		(layers "*.Cu" "*.Mask")
+		(uuid "7b55dccd-50f2-418e-8438-a98aa63bf04e")
+	)
+	(pad "" np_thru_hole circle
+		(at 1.6 0)
+		(size 0.5 0.5)
+		(drill 0.5)
+		(layers "*.Cu" "*.Mask")
+		(uuid "0970be4a-0ddb-4321-a113-9c9294f1c918")
+	)
+	(fp_line
+		(start -2.5 0)
+		(end 2.5 0)
+		(stroke
+			(width 0.1)
+			(type dash)
+		)
+		(layer "F.Fab")
+		(uuid "a9725a84-836c-4de4-9b30-93a556ba4ac5")
+	)
+	(embedded_fonts no)
+)
