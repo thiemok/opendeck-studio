@@ -6039,7 +6039,7 @@
 		)
 		(uuid "2b679f54-8158-48aa-a057-6f07bb15d075")
 	)
-	(label "SPARE_GPIO18"
+	(label "SPARE_GPIO17"
 		(at 213.36 187.96 180)
 		(effects
 			(font
@@ -6469,7 +6469,7 @@
 		)
 		(uuid "5b2256f0-5297-450e-8d8d-6aa21da17cc8")
 	)
-	(label "SPARE_GPIO3"
+	(label "SPARE_GPIO5"
 		(at 213.36 185.42 180)
 		(effects
 			(font
@@ -7109,7 +7109,7 @@
 		)
 		(uuid "a945554a-1613-4743-9d22-7ff48554575d")
 	)
-	(label "SCLK_A"
+	(label "SPARE_GPIO17"
 		(at 193.04 125.73 180)
 		(effects
 			(font
@@ -7319,7 +7319,7 @@
 		)
 		(uuid "ccfae017-9c91-4e9b-8272-ec58c0e125b6")
 	)
-	(label "SPARE_GPIO18"
+	(label "SCLK_A"
 		(at 193.04 123.19 180)
 		(effects
 			(font
@@ -7629,7 +7629,7 @@
 		)
 		(uuid "ef330d81-8721-4a65-ae0a-571ebe36ed9e")
 	)
-	(label "SCLK_B"
+	(label "SPARE_GPIO5"
 		(at 193.04 140.97 180)
 		(effects
 			(font
@@ -7719,7 +7719,7 @@
 		)
 		(uuid "fbc18623-2c91-4326-aab3-5d653391db38")
 	)
-	(label "SPARE_GPIO3"
+	(label "SCLK_B"
 		(at 193.04 148.59 180)
 		(effects
 			(font
