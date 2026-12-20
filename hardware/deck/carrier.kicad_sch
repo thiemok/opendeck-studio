@@ -2992,7 +2992,7 @@
 		)
 		(uuid "23a31da8-9b07-4719-874d-a231ec83fc2d")
 	)
-	(label "GPIO17"
+	(label "GND_P4"
 		(at 198.12 83.82 180)
 		(effects
 			(font
@@ -3092,7 +3092,7 @@
 		)
 		(uuid "77a2a9d8-4e88-4369-8042-6bfbe0ad24a6")
 	)
-	(label "GPIO2"
+	(label "GND_P4"
 		(at 198.12 96.52 180)
 		(effects
 			(font
@@ -3132,7 +3132,7 @@
 		)
 		(uuid "ba9a33b3-98a7-44c4-a163-9eb474caf931")
 	)
-	(label "GND_P4"
+	(label "GPIO17"
 		(at 198.12 101.6 180)
 		(effects
 			(font
@@ -3172,7 +3172,7 @@
 		)
 		(uuid "ce0c63e6-7224-42a2-9a8b-9b1370c8a3c5")
 	)
-	(label "GND_P4"
+	(label "GPIO2"
 		(at 198.12 106.68 180)
 		(effects
 			(font
@@ -3815,7 +3815,7 @@
 		)
 		(uuid "b03e3b17-5e72-4f4b-8182-8950b9a69190")
 	)
-	(text "Series resistors at the P4 end of the SPI lines (place next to U2001, between its pin and J2001). SCLK: 22R to damp\nringing on the long ribbon + bus; MOSI: 0R placeholders, fit 22R if the data line rings. SCLK_A = GPIO18 and SCLK_B = GPIO3\nso each clock has a GND wire beside it in the ribbon (pins 3 and 13)."
+	(text "Series resistors at the P4 end of the SPI lines (place next to U2001, between its pin and J2001). SCLK: 22R to damp\nringing on the long ribbon + bus; MOSI: 0R placeholders, fit 22R if the data line rings. SCLK_A = GPIO18 and SCLK_B = GPIO3\nso each clock has a GND wire on both sides in the ribbon (pins 3/5 and 13/15)."
 		(exclude_from_sim no)
 		(at 96.52 137.16 0)
 		(effects

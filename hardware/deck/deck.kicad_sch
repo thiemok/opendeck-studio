@@ -3719,7 +3719,7 @@
 							)
 						)
 					)
-					(number "5"
+					(number "19"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3899,7 +3899,7 @@
 							)
 						)
 					)
-					(number "15"
+					(number "23"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3971,7 +3971,7 @@
 							)
 						)
 					)
-					(number "19"
+					(number "5"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4043,7 +4043,7 @@
 							)
 						)
 					)
-					(number "23"
+					(number "15"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -6355,7 +6355,7 @@
 		)
 		(uuid "2b679f54-8158-48aa-a057-6f07bb15d075")
 	)
-	(label "SPARE_GPIO17"
+	(label "SPARE_GPIO2"
 		(at 213.36 187.96 180)
 		(effects
 			(font
@@ -6785,7 +6785,7 @@
 		)
 		(uuid "5b2256f0-5297-450e-8d8d-6aa21da17cc8")
 	)
-	(label "SPARE_GPIO5"
+	(label "SPARE_GPIO17"
 		(at 213.36 185.42 180)
 		(effects
 			(font
@@ -7005,7 +7005,7 @@
 		)
 		(uuid "76ab78ed-e347-4a41-a948-128d8cadc0c3")
 	)
-	(label "SPARE_GPIO2"
+	(label "SPARE_GPIO5"
 		(at 213.36 182.88 180)
 		(effects
 			(font
