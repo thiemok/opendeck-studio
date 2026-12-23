@@ -920,7 +920,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(property "Footprint" "opendeck:LED_SK6812MINI-E_ReverseMount_Pad1.25"
 				(at 0 -25.4 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1714,7 +1714,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "opendeck:LED_SK6812MINI-E_ReverseMount_Pad1.25"
 			(at 241.3 127 0)
 			(hide yes)
 			(show_name no)
@@ -1815,7 +1815,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "opendeck:LED_SK6812MINI-E_ReverseMount_Pad1.25"
 			(at 241.3 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -1916,7 +1916,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "opendeck:LED_SK6812MINI-E_ReverseMount_Pad1.25"
 			(at 165.1 127 0)
 			(hide yes)
 			(show_name no)
@@ -2017,7 +2017,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "opendeck:LED_SK6812MINI-E_ReverseMount_Pad1.25"
 			(at 127 127 0)
 			(hide yes)
 			(show_name no)
@@ -2215,7 +2215,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "opendeck:LED_SK6812MINI-E_ReverseMount_Pad1.25"
 			(at 50.8 127 0)
 			(hide yes)
 			(show_name no)
@@ -3908,7 +3908,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "opendeck:LED_SK6812MINI-E_ReverseMount_Pad1.25"
 			(at 88.9 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -4792,7 +4792,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "opendeck:LED_SK6812MINI-E_ReverseMount_Pad1.25"
 			(at 127 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -6517,7 +6517,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "opendeck:LED_SK6812MINI-E_ReverseMount_Pad1.25"
 			(at 50.8 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -6618,7 +6618,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "opendeck:LED_SK6812MINI-E_ReverseMount_Pad1.25"
 			(at 88.9 127 0)
 			(hide yes)
 			(show_name no)
@@ -6801,7 +6801,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "opendeck:LED_SK6812MINI-E_ReverseMount_Pad1.25"
 			(at 203.2 127 0)
 			(hide yes)
 			(show_name no)
@@ -7246,7 +7246,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "opendeck:LED_SK6812MINI-E_ReverseMount_Pad1.25"
 			(at 50.8 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -9063,7 +9063,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "opendeck:LED_SK6812MINI-E_ReverseMount_Pad1.25"
 			(at 127 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -9246,7 +9246,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "opendeck:LED_SK6812MINI-E_ReverseMount_Pad1.25"
 			(at 165.1 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -9855,7 +9855,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm"
+		(property "Footprint" "opendeck:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm_Slot3.0x1.5"
 			(at 337.82 70.866 0)
 			(hide yes)
 			(show_name no)
@@ -10235,7 +10235,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "opendeck:LED_SK6812MINI-E_ReverseMount_Pad1.25"
 			(at 88.9 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -10336,7 +10336,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "opendeck:LED_SK6812MINI-E_ReverseMount_Pad1.25"
 			(at 203.2 76.2 0)
 			(hide yes)
 			(show_name no)

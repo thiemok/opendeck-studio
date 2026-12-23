@@ -11828,7 +11828,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm"
+		(property "Footprint" "opendeck:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm_Slot3.0x1.5"
 			(at 374.65 111.506 0)
 			(hide yes)
 			(show_name no)
