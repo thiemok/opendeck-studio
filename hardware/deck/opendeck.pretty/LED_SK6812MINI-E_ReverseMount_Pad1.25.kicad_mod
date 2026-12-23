@@ -58,8 +58,8 @@
 	(attr smd)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
-		(start -3.65 -1.875)
-		(end 3.65 -1.875)
+		(start -3.65 -1.7)
+		(end 3.65 -1.7)
 		(stroke
 			(width 0.15)
 			(type solid)
@@ -68,8 +68,8 @@
 		(uuid "03a2ae1a-a0d0-432d-88ec-e754b6ba1bf5")
 	)
 	(fp_line
-		(start -3.65 1.15)
-		(end -3.65 -1.875)
+		(start -3.65 1.05)
+		(end -3.65 -1.7)
 		(stroke
 			(width 0.15)
 			(type solid)
@@ -78,8 +78,8 @@
 		(uuid "aa3aaa3c-c7a6-48bb-82ef-336e76379b0d")
 	)
 	(fp_line
-		(start -3.65 1.15)
-		(end -2.925 1.875)
+		(start -3.65 1.05)
+		(end -3 1.7)
 		(stroke
 			(width 0.15)
 			(type solid)
@@ -88,8 +88,8 @@
 		(uuid "73dfe004-3d70-4f93-ab50-c42be7798898")
 	)
 	(fp_line
-		(start 3.65 -1.875)
-		(end 3.65 1.875)
+		(start 3.65 -1.7)
+		(end 3.65 1.7)
 		(stroke
 			(width 0.15)
 			(type solid)
@@ -98,8 +98,8 @@
 		(uuid "0e433606-cf45-408d-8590-356b4db6dfbe")
 	)
 	(fp_line
-		(start 3.65 1.875)
-		(end -2.925 1.875)
+		(start 3.65 1.7)
+		(end -3 1.7)
 		(stroke
 			(width 0.15)
 			(type solid)
@@ -109,7 +109,7 @@
 	)
 	(fp_poly
 		(pts
-			(xy -2.725 1.45) (xy -2.575 1.65) (xy -2.875 1.65)
+			(xy -2.725 1.3) (xy -2.575 1.5) (xy -2.875 1.5)
 		)
 		(stroke
 			(width 0.15)
