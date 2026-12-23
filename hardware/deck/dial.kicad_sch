@@ -488,7 +488,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:RotaryEncoder_Switch"
+		(symbol "Device:RotaryEncoder_Switch_MP"
 			(pin_names
 				(offset 0.254)
 				(hide yes)
@@ -499,7 +499,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "SW"
-				(at 0 6.604 0)
+				(at 0 8.89 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -508,8 +508,8 @@
 					)
 				)
 			)
-			(property "Value" "RotaryEncoder_Switch"
-				(at 0 -6.604 0)
+			(property "Value" "RotaryEncoder_Switch_MP"
+				(at 0 6.35 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -530,7 +530,7 @@
 				)
 			)
 			(property "Datasheet" ""
-				(at 0 6.604 0)
+				(at 0 -12.7 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -540,8 +540,8 @@
 					)
 				)
 			)
-			(property "Description" "Rotary encoder, dual channel, incremental quadrate outputs, with switch"
-				(at 0 0 0)
+			(property "Description" "Rotary encoder, dual channel, incremental quadrate outputs, with switch and MP Pin"
+				(at 0 -15.24 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -573,7 +573,7 @@
 					)
 				)
 			)
-			(symbol "RotaryEncoder_Switch_0_1"
+			(symbol "RotaryEncoder_Switch_MP_0_1"
 				(rectangle
 					(start -5.08 5.08)
 					(end 5.08 -5.08)
@@ -798,7 +798,7 @@
 					)
 				)
 			)
-			(symbol "RotaryEncoder_Switch_1_1"
+			(symbol "RotaryEncoder_Switch_MP_1_1"
 				(pin passive line
 					(at -7.62 2.54 0)
 					(length 2.54)
@@ -846,6 +846,24 @@
 						)
 					)
 					(number "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "MP"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "MP"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2733,7 +2751,7 @@
 				)
 			)
 		)
-		(property "Value" "100R"
+		(property "Value" "1k"
 			(at 325.12 81.28 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2776,7 +2794,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C22775"
+		(property "LCSC" "C21190"
 			(at 325.12 85.09 90)
 			(hide yes)
 			(show_name no)
@@ -5820,7 +5838,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "2.2k"
 			(at 332.74 64.7699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5864,7 +5882,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25804"
+		(property "LCSC" "C4190"
 			(at 330.2 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -7338,7 +7356,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "2.2k"
 			(at 335.28 85.0899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7382,7 +7400,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25804"
+		(property "LCSC" "C4190"
 			(at 332.74 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -9824,7 +9842,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:RotaryEncoder_Switch")
+		(lib_id "Device:RotaryEncoder_Switch_MP")
 		(at 341.63 74.93 0)
 		(unit 1)
 		(body_style 1)
@@ -9913,6 +9931,9 @@
 		)
 		(pin "A"
 			(uuid "241930df-6ed0-4aee-a773-4a6a23eb3159")
+		)
+		(pin "MP"
+			(uuid "3e5504da-fd1d-491c-a39b-d17bb10adc45")
 		)
 		(instances
 			(project "deck"
@@ -10510,7 +10531,7 @@
 				)
 			)
 		)
-		(property "Value" "100R"
+		(property "Value" "1k"
 			(at 325.12 68.58 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10553,7 +10574,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C22775"
+		(property "LCSC" "C21190"
 			(at 325.12 72.39 90)
 			(hide yes)
 			(show_name no)
@@ -11297,5 +11318,87 @@
 			(type default)
 		)
 		(uuid "b22ec3a9-ca6b-4c85-96d3-45107f4f6c14")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 341.63 82.55 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "393e9b82-5443-4ba1-9798-ceabd60a2c03")
+		(property "Reference" "#PWR0164"
+			(at 341.63 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 341.63 87.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 341.63 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 341.63 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 341.63 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f324bbc0-0e04-4078-9c1f-a981a5892ae5")
+		)
+		(instances
+			(project "deck"
+				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/9b99adb4-e7e3-47df-8df9-de9d8330e7cf"
+					(reference "#PWR0260")
+					(unit 1)
+				)
+				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5/c70ae697-1dd6-4e96-94bb-d53d78f2cdcc"
+					(reference "#PWR0164")
+					(unit 1)
+				)
+			)
+		)
 	)
 )
