@@ -18,6 +18,8 @@ The KiCad project for the deck's board ([THI-83](https://linear.app/thiemos-proj
 | Board and selection | Live while the PCB editor is open, otherwise as last saved |
 | Electrical and design rule checks | As last saved |
 
+Ordering steps, JLC settings and the parts to solder by hand are in [ORDERING.md](ORDERING.md).
+
 `mise run pcb-check [dir]` runs both checks and fails on any violation. Reports go to `hardware/.work/reports/`.
 
 ## Rules of thumb
