@@ -20,6 +20,8 @@ The KiCad project for the deck's board ([THI-83](https://linear.app/thiemos-proj
 
 Ordering steps, JLC settings and the parts to solder by hand are in [ORDERING.md](ORDERING.md).
 
+`mise run jlc-files` writes the position file and part list for JLC.
+
 `mise run pcb-check [dir]` runs both checks and fails on any violation. Reports go to `hardware/.work/reports/`.
 
 ## Rules of thumb
@@ -49,10 +51,24 @@ Collected while designing this board. Values marked "from memory" are worth chec
 ### Circuits
 
 - Every chip gets 100 nF at its supply pin, with a short path to its ground pin.
-- I²C pull-ups: between a lower limit (the weakest chip must pull the line below 0.4 V, about 2.9 V ÷ 3 mA ≈ 1k at 3.3 V) and an upper limit (the 300 ns rise time at 400 kHz, about 300 ns ÷ (0.85 × bus capacitance); the I²C figures are from memory of NXP's UM10204). Start at 2.2k for 400 kHz at 3.3 V. Pull-ups on other boards add in parallel.
+- I²C pull-ups: between a lower limit (the weakest chip must pull the line below 0.4 V, about 2.9 V ÷ 3 mA ≈ 1k at 3.3 V) and an upper limit (the 300 ns rise time at 400 kHz, about 300 ns ÷ (0.85 × bus capacitance); the I²C figures are from memory of NXP's UM10204). Start at 2.2k for 400 kHz at 3.3 V. Pull-ups on other boards add in parallel: this board has 4.7k because the ESP32-P4-ETH already has 2.2k.
 - Key matrix: one diode per switch, cathode towards the column the scanner drives low.
-- Mechanical encoders: 10k pull-up at the contact, 100 Ω in series and 100 nF at the MCU pin, against contact bounce.
+- Mechanical encoders: pull-up at the contact, series resistor and 100 nF at the MCU pin, against contact bounce. This board uses 2.2k and 1k, because the contacts need at least 1 mA to stay clean and take at most 10 mA.
 - Before using an MCU pin, check its power domain. On the ESP32-P4-ETH, GPIO46–48 run from a firmware-set regulator.
+
+## Key map for the firmware
+
+Key 1 is top left, key 8 top right, key 9 bottom left. The electrical rows and columns are not the visible ones.
+
+| Keys | Screen select | Odd keys | Even keys | Columns, two keys each | Screen bus |
+|---|---|---|---|---|---|
+| 1–8 | CS_1–CS_8 (expander GPA0–7) | ROW_0 | ROW_1 | COL_0: 1, 2 · COL_1: 3, 4 · COL_2: 5, 6 · COL_3: 7, 8 | A |
+| 9–16 | CS_9–CS_16 (expander GPB0–7) | ROW_2 | ROW_3 | COL_0: 9, 10 · COL_1: 11, 12 · COL_2: 13, 14 · COL_3: 15, 16 | B |
+
+Other buttons: SW101 is ROW_0/COL_4, SW102 ROW_1/COL_4, the menu dial's push ROW_2/COL_4, dial 1's push ROW_0/COL_5 and dial 2's push ROW_1/COL_5.
+
+- Start the screens at 15 MHz. The LCD's shortest allowed clock cycle is 66 ns.
+- Write the expander's output registers high before switching its pins to outputs, or all screens are selected at once.
 
 ## The MCP servers
 

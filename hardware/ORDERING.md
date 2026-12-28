@@ -23,20 +23,11 @@ In the PCB editor, under *File → Fabrication Outputs*:
 
 - [ ] **Gerbers (.gbr)…**: the four copper layers, and solder mask, paste and silkscreen for both sides, plus Edge.Cuts.
 - [ ] **Drill Files (.drl)…**: into the same folder. Zip both together.
-- [ ] **Component Placement (.pos, .gbr)…** (JLC calls this the CPL): CSV, millimetres, **back side only**, with *Exclude all footprints with through hole pads* and *Exclude all footprints with the Do Not Populate flag set* ticked. This leaves out everything in section 6. On 2026-12-23 it gave 237 parts.
+Position file and part list for assembly:
 
-In the schematic editor:
+- [ ] Run `mise run jlc-files`. It writes `cpl.csv` (JLC's name for the position file) and `bom.csv` to `hardware/.work/jlc/`, already with JLC's column names. It should say 237 parts and 21 part numbers.
 
-- [ ] ***Tools → Generate Bill of Materials…***: columns Reference, Value, Footprint and LCSC, without DNP parts. Then delete the rows for SW101–SW103, SW201–SW1701, SW1801, SW1901 and U2001, which are not fitted by JLC. 21 part numbers should remain.
-
-The same position file from the command line:
-
-```bash
-tools/kicad/kicad-cli pcb export pos --format csv --units mm --side back --exclude-fp-th --exclude-dnp \
-  -o hardware/.work/cpl.csv hardware/deck/deck.kicad_pcb
-```
-
-JLC expects its own column names (Designator, Mid X, Mid Y, Rotation, Layer; and Comment, Designator, Footprint, LCSC part number). If the upload doesn't match them, rename the headings.
+Don't upload KiCad's own position file. KiCad gives the angles of parts on the back as seen from the front, JLC wants them as seen from the back, and some of JLC's footprints are turned as well. The tool corrects both. It leaves out everything in section 6 and the parts marked "Do not populate", and stops if a part's rotation has never been checked.
 
 - [ ] Look at the finished Gerbers once in KiCad's Gerber viewer or JLC's preview: outline with 2 mm corners, 30 LED cut-outs, 16 flex slots, 8 mounting holes.
 
@@ -57,17 +48,11 @@ JLC expects its own column names (Designator, Mid X, Mid Y, Rotation, Layer; and
 ## 5. Assembly settings
 
 - [ ] **Economic** assembly, **bottom side**. Economic fits one side only and takes 2 to 50 boards. Standard would need rails and alignment marks, which this board doesn't have.
-- [ ] Every part number is found and in stock. The scarcest on 2026-12-23: C47023 (U101) 1379, C48687643 (J103, J2001) 1644.
+- [ ] Every part number is found and in stock. The scarcest on 2026-12-28: C48687643 (J103, J2001) 1640, C47023 (U101) 4155.
 - [ ] No part switches the order to Standard.
-- [ ] **Rotation of these 22 parts is right in JLC's preview.** JLC's footprints are turned compared with KiCad's, so expect to correct them. Compare pin 1 with the mark on the board:
-
-| Parts | Difference |
-|---|---|
-| U101, RN101, RN102, J103, J2001 | 90° |
-| U104, U201, U301, U401, … U1701 (17 parts) | 180° |
-
-- [ ] Also check pin 1 or the bar on U102, a few LEDs (D18xx, D19xx) and a few diodes. Their rotation should already match, but how JLC turns parts on the bottom side wasn't tested.
-- [ ] C106 and R120 stay empty (printed "DNP").
+- [ ] **Pin 1 is right in JLC's preview for one part of each kind**: U101, U102, U104, a backlight chip (U201), a screen connector (J201), J101, J103, J2001, RN101, a dial LED (D1801) and a diode (D201, bar side). Compare with the marks on the board. The position file already holds the corrected angles, but it hasn't been tried with JLC yet, and they have changed how they turn parts on the back before. If a whole kind is wrong, correct it in `tools/kicad/jlc.ts` and upload again.
+- [ ] Quick check for J201: seen from the back, pin 1 is at the left end and the contacts point towards the bottom edge.
+- [ ] C106, R120, C107 and R121 stay empty (printed "DNP").
 
 ## 6. Buy and solder yourself
 
@@ -75,7 +60,7 @@ Quantities are for one deck.
 
 | Part | Quantity | Where | Notes |
 |---|---|---|---|
-| Kailh Choc hotswap socket CPG135001S30 (C5333465) | 16 | SW201–SW1701, back | JLC had none in stock, and it needs Standard assembly |
+| Kailh Choc hotswap socket CPG135001S30 (C5333465) | 16 | SW201–SW1701, back | JLC had none in stock, and it needs Standard assembly. SW1401: solder the pad beside C102 from the far side, they are only 0.6 mm apart, and check for a bridge |
 | Encoder EC11E183440C (C370986) | 3 | SW1801, SW1901, SW103, front | Solder the two wide side tabs too |
 | Push button TS-1187A (C318884) | 2 | SW101, SW102, front | |
 | Female pin header 1×20, 2.54 mm | 2 | U2001 on the carrier | The ESP32-P4-ETH plugs in here. Don't solder it flat: parts under its network jack would hit the board. Height still to be chosen |
