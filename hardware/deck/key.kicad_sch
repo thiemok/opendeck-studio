@@ -58,7 +58,7 @@
 					)
 				)
 			)
-			(property "Description" "Screen FPC connector, HCTL HC-FPC-05-20-12RLTAG on the back. Pins are named for the LCD (top to bottom = LCD pin 1 to 12) and numbered by connector circuit: LCD pin n lands on circuit 13-n, because the flex enters contacts-up on the back side"
+			(property "Description" "Screen FPC connector, HCTL HC-FPC-05-20-12RLTAG on the back. Pins are named for the LCD (top to bottom = LCD pin 1 to 12) and numbered by connector circuit: LCD pin n lands on circuit n (measured on a real module, 2026-12-28)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -265,7 +265,7 @@
 							)
 						)
 					)
-					(number "12"
+					(number "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -283,7 +283,7 @@
 							)
 						)
 					)
-					(number "11"
+					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -301,7 +301,7 @@
 							)
 						)
 					)
-					(number "10"
+					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -319,7 +319,7 @@
 							)
 						)
 					)
-					(number "9"
+					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -337,7 +337,7 @@
 							)
 						)
 					)
-					(number "8"
+					(number "5"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -355,7 +355,7 @@
 							)
 						)
 					)
-					(number "7"
+					(number "6"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -373,7 +373,7 @@
 							)
 						)
 					)
-					(number "6"
+					(number "7"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -391,7 +391,7 @@
 							)
 						)
 					)
-					(number "5"
+					(number "8"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -409,7 +409,7 @@
 							)
 						)
 					)
-					(number "4"
+					(number "9"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -427,7 +427,7 @@
 							)
 						)
 					)
-					(number "3"
+					(number "10"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -445,7 +445,7 @@
 							)
 						)
 					)
-					(number "2"
+					(number "11"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -463,7 +463,7 @@
 							)
 						)
 					)
-					(number "1"
+					(number "12"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2341,7 +2341,7 @@
 				)
 			)
 		)
-		(property "Description" "Screen FPC connector, HCTL HC-FPC-05-20-12RLTAG on the back. Pins are named for the LCD (top to bottom = LCD pin 1 to 12) and numbered by connector circuit: LCD pin n lands on circuit 13-n, because the flex enters contacts-up on the back side"
+		(property "Description" "Screen FPC connector, HCTL HC-FPC-05-20-12RLTAG on the back. Pins are named for the LCD (top to bottom = LCD pin 1 to 12) and numbered by connector circuit: LCD pin n lands on circuit n (measured on a real module, 2026-12-28)"
 			(at 152.4 92.71 0)
 			(hide yes)
 			(show_name no)

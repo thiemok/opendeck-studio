@@ -4,7 +4,7 @@ Checklist for ordering the board from JLCPCB with the small parts already fitted
 
 ## 1. Before ordering
 
-- [ ] **The 16 screen connectors are fixed.** As of 2026-12-23 they are wired in mirrored order, so no screen would work. The fix waits for a measurement on a real ScreenKey (planned for 2026-12-28).
+- [x] **The 16 screen connectors are fixed.** Measured on a real ScreenKey on 2026-12-28: connector contact n meets LCD pin n. The keys were also turned so the pictures are upright. Fit one screen first all the same (see below).
 - [ ] The rough case ([THI-91](https://linear.app/thiemos-projects/issue/THI-91)) needs no more board changes, such as extra mounting holes.
 - [ ] In KiCad's PCB editor, zones are refilled and the DRC, with the schematic comparison on, shows only the 22 accepted findings: 16 × hole inside courtyard, 4 × courtyards overlap, 2 × footprint differs from library (U2001, RN101).
 - [ ] `mise run pcb-check` reports nothing beyond those 22. It exits with an error because of them.
