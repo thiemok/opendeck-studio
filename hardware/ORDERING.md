@@ -29,7 +29,7 @@ Position file and part list for assembly:
 
 Don't upload KiCad's own position file. KiCad gives the angles of parts on the back as seen from the front, JLC wants them as seen from the back, and some of JLC's footprints are turned as well. The tool corrects both. It leaves out everything in section 6 and the parts marked "Do not populate", and stops if a part's rotation has never been checked.
 
-- [ ] Look at the finished Gerbers once in KiCad's Gerber viewer or JLC's preview: outline with 2 mm corners, 30 LED cut-outs, 16 flex slots, 8 mounting holes.
+- [ ] Look at the finished Gerbers once in KiCad's Gerber viewer or JLC's preview: outline with 2 mm corners, 30 LED cut-outs, 16 flex slots, 12 mounting holes.
 
 ## 4. Board settings
 
@@ -69,7 +69,7 @@ Quantities are for one deck.
 | 40-way ribbon cable, 2.54 mm, 2×20 socket at both ends | 1 | J103 to J2001 | Wired 1:1, pin 1 to pin 1. Length depends on the case |
 | ScreenKey with Kailh Choc V2 switch | 16 | | |
 | OLED board and STEMMA QT cable | 1 each | J101 | |
-| M2.5 screws | 8 | Mounting holes | Length depends on the case |
+| M2.5 screws | 12 | Mounting holes | Length depends on the case. The four between the lower keys need flat heads, at most 2.1 mm high, or a pressed keycap hits them |
 
 No M1.2 nuts at the screen flex for the first build. If the flex slips, the plan is a 3D-printed part glued in its place.
 
