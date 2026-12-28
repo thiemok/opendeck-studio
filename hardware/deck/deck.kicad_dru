@@ -25,3 +25,9 @@
 (rule "Copper away from the breakaway tabs"
 	(condition "A.memberOfFootprint('MB*') && B.Type != 'Pad'")
 	(constraint hole_clearance (min 0.8mm)))
+
+# Our own rule: an open via hole in a solder pad pulls solder away from the part.
+# U102 is left out, its ground pad has thermal vias on purpose.
+(rule "Via hole clear of solder pads"
+	(condition "A.Type == 'Via' && B.Type == 'Pad' && B.Pad_Type == 'SMD' && !B.memberOfFootprint('U102')")
+	(constraint physical_hole_clearance (min 0.1mm)))

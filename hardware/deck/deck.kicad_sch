@@ -17414,7 +17414,7 @@
 			)
 		)
 	)
-	(text "Breakaway carrier for the ESP32-P4-ETH: snapped off the panel, mounted in the case,\njoined to J103 by a 40-way 2.54 mm IDC ribbon (pin n to pin n)."
+	(text "Breakaway carrier for the ESP32-P4-ETH:\nsnapped off the panel, mounted in the case,\njoined to J103 by a 40-way 2.54 mm IDC\nribbon (pin n to pin n)."
 		(exclude_from_sim no)
 		(at 254 198.12 0)
 		(effects
@@ -18302,9 +18302,9 @@
 		)
 		(uuid "77eb5d7a-58af-41db-b530-f4f7b39f7632")
 	)
-	(text "Optional far-end termination on SCLK_B (not fitted): 100R + 33p\n44 mm before J1001, so its effect there is limited. Fit only if the scope shows ringing\nor double clocking on the near screens."
+	(text "Optional far-end termination on SCLK_B (not fitted): 100R + 33p\nAt the far end, 5.5 mm before J1001. Fit only if the scope shows ringing\nor double clocking."
 		(exclude_from_sim no)
-		(at 279.4 146.05 0)
+		(at 287.02 146.05 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -18843,7 +18843,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8d6fd13f-6bd4-460a-b5b6-a17f174ec42d")
-		(property "Reference" "#PWR0164"
+		(property "Reference" "#PWR0167"
 			(at 345.44 238.76 0)
 			(hide yes)
 			(show_name no)
@@ -18903,7 +18903,7 @@
 		(instances
 			(project "deck"
 				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5"
-					(reference "#PWR0164")
+					(reference "#PWR0167")
 					(unit 1)
 				)
 			)
@@ -19064,6 +19064,291 @@
 				)
 			)
 		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 218.44 215.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(fields_autoplaced yes)
+		(uuid "7344bd24-2630-4fc3-905c-8be858551d9c")
+		(property "Reference" "R121"
+			(at 220.98 214.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100"
+			(at 220.98 217.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 216.662 215.9 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 218.44 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 218.44 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22775"
+			(at 218.44 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "77709507-8a6f-416e-8f81-e308873de0ba")
+		)
+		(pin "2"
+			(uuid "c60484c1-683d-40f7-85e2-d058fe40a8e0")
+		)
+		(instances
+			(project "deck"
+				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5"
+					(reference "R121")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 218.44 223.52 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(fields_autoplaced yes)
+		(uuid "22d64424-ffe8-4685-9cc1-6cabaacda13a")
+		(property "Reference" "C107"
+			(at 222.25 222.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "33p"
+			(at 222.25 224.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 219.405 227.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 218.44 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 218.44 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1663"
+			(at 218.44 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "30083d57-0822-4c5f-b210-a646e5d23cde")
+		)
+		(pin "2"
+			(uuid "831379f2-9f25-457d-9f02-d634d016ea92")
+		)
+		(instances
+			(project "deck"
+				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5"
+					(reference "C107")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 218.44 227.33 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2c7f010b-82b7-4862-9527-6cbb74881eed")
+		(property "Reference" "#PWR0166"
+			(at 218.44 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 218.44 232.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 218.44 227.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 218.44 227.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 218.44 227.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "749e7ee4-4ee2-4dff-aea5-bf0770dde798")
+		)
+		(instances
+			(project "deck"
+				(path "/2a881cef-1e30-4fbc-ae51-a3cc6c31e4d5"
+					(reference "#PWR0166")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "SCLK_A"
+		(at 218.44 212.09 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "dc6b67aa-a06f-4b32-bcf5-0979779250de")
+	)
+	(text "Optional far-end termination on SCLK_A (not fitted): 100R + 33p\nAt the far end, next to J201. Fit only if the scope shows ringing\nor double clocking. It helps at about 15 MHz, not for going faster."
+		(exclude_from_sim no)
+		(at 231.14 217.17 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9ea6d8e8-6b6c-4969-bea8-e5c1d668abcf")
 	)
 	(sheet_instances
 		(path "/"
