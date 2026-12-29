@@ -39,21 +39,24 @@ Don't upload KiCad's own position file. KiCad gives the angles of parts on the b
 | Setting | Choice | Why |
 |---|---|---|
 | Layers, thickness | 4 layers, 1.6 mm | As designed |
-| Stackup | JLC04161H-7628 | The board was designed for it. Economic assembly only takes standard stackups, so check that it is offered |
+| Stackup | JLC04161H-7628 | The board was designed for it |
 | Copper | 1 oz outside, 0.5 oz inside | Track widths were chosen for this |
-| Colour | Green | With ENIG, the only colour Economic assembly offers |
+| Colour | Green | Cheapest |
 | Surface finish | ENIG (gold) | Flatter than HASL (tin), which helps the 0.5 mm pitch screen connectors. Costs more; HASL is allowed too |
 | Delivery | Panel supplied by us, 2 different designs | The tabs are already in the design |
-| Outline tolerance | Precision, ±0.1 mm | The LEDs have only 0.1 mm of room on each side in their cut-outs. JLC wants at least three holes of 1.5 mm or more in different corners for this; ask if our mounting holes count |
+| Outline tolerance | Precision, ±0.1 mm | The LEDs have only 0.1 mm of room on each side in their cut-outs. JLC wants at least three unplated round holes of 1.5 mm or more, spread out, and our mounting holes meet that. Not available with Economic assembly |
+| Confirm production file | Yes, with "Do not confirm automatically" ticked | Otherwise JLC starts after 48 hours without an answer. JLC forgets the tick after a new upload |
+| X-out boards | Not accept | Every panel arrives with both boards good |
 | Via filling | None | Not needed. U102 has four open vias under it, which is accepted |
 | Order number on the board | Remove it, or choose a place | Otherwise JLC prints it where it likes |
 
 ## 5. Assembly settings
 
-- [ ] **Economic** assembly, **bottom side**. Economic fits one side only and takes 2 to 50 boards. Standard would need rails and alignment marks, which this board doesn't have.
+- [ ] **Standard** assembly, **bottom side**, 2 boards. Economic can't be combined with the ±0.1 mm outline, which the LED cut-outs need. JLC adds the edge rails and alignment marks.
+- [ ] Confirm parts placement: Yes, with "Do not confirm automatically" ticked.
 - [ ] Every part number is found and in stock. The scarcest on 2026-12-28: C48687643 (J103, J2001) 1640, C47023 (U101) 4155.
-- [ ] No part switches the order to Standard.
-- [ ] **Pin 1 is right in JLC's preview for one part of each kind**: U101, U102, U104, a backlight chip (U201), a screen connector (J201), J101, J103, J2001, RN101, a dial LED (D1801) and a diode (D201, bar side). Compare with the marks on the board. The position file already holds the corrected angles, but it hasn't been tried with JLC yet, and they have changed how they turn parts on the back before. If a whole kind is wrong, correct it in `tools/kicad/jlc.ts` and upload again.
+- [ ] **Pin 1 is right in JLC's preview for one part of each kind**: U101, U102, U104, a backlight chip (U201), a screen connector (J201), J101, J103, J2001, RN101, a dial LED (D1801) and a diode (D201, bar side). Compare with the marks on the board. On 2026-12-29 every kind was right with the angles in the position file, but JLC has changed how it turns parts on the back before. If a whole kind is wrong, correct it in `tools/kicad/jlc.ts` and upload again.
+- [ ] Dial LEDs: the cut corner of the outline, the triangle and the LED's cut leg all mark **GND, pin 3**, not pin 1. JLC's triangle is at the same corner.
 - [ ] Quick check for J201: seen from the back, pin 1 is at the left end and the contacts point towards the bottom edge.
 - [ ] C106, R120, C107 and R121 stay empty (printed "DNP").
 

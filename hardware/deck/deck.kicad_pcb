@@ -29296,7 +29296,7 @@
 		(layer "B.Cu")
 		(uuid "0b119acf-146a-46e0-9dd4-34f7d5f61b26")
 		(at 95.089689 98.687597 112)
-		(descr "RGB LED with integrated controller (https://www.lcsc.com/datasheet/C5149201.pdf)")
+		(descr "SK6812MINI-EA reverse-mount RGB LED (LCSC C5378731). Pads: 1 VDD, 2 DOUT, 3 GND, 4 DIN, not the MINI-E numbering. The cut corner and triangle mark the cut leg = pad 3 GND, not pad 1. Seen from the component side this is the datasheet BOTTOM VIEW (page 4)")
 		(tags "RGB LED NeoPixel Mini addressable")
 		(property "Reference" "D1915"
 			(at 0.000002 2.600004 292)
@@ -29379,8 +29379,8 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start 3.650001 -1.7)
-			(end -2.999999 -1.7)
+			(start -3.650001 1.7)
+			(end 2.999999 1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -29389,8 +29389,8 @@
 			(uuid "8ccbaba5-52ad-42e7-a1d2-f068a0c95f95")
 		)
 		(fp_line
-			(start 3.65 1.699999)
-			(end 3.650001 -1.7)
+			(start -3.65 -1.699999)
+			(end -3.650001 1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -29399,8 +29399,8 @@
 			(uuid "c6a91583-a13a-43ce-924f-44c87df6bdd9")
 		)
 		(fp_line
-			(start -3.65 -1.05)
-			(end -2.999999 -1.7)
+			(start 3.65 1.05)
+			(end 2.999999 1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -29409,8 +29409,8 @@
 			(uuid "53193d17-0316-4166-9e6c-723f6d8639da")
 		)
 		(fp_line
-			(start -3.65 -1.05)
-			(end -3.65 1.699999)
+			(start 3.65 1.05)
+			(end 3.65 -1.699999)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -29419,8 +29419,8 @@
 			(uuid "320fc8ad-e8a2-4f57-9e27-64905dd7d86e")
 		)
 		(fp_line
-			(start -3.65 1.699999)
-			(end 3.65 1.699999)
+			(start 3.65 -1.699999)
+			(end -3.65 -1.699999)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -29430,7 +29430,7 @@
 		)
 		(fp_poly
 			(pts
-				(xy -2.724999 -1.300001) (xy -2.575 -1.5) (xy -2.874999 -1.5)
+				(xy 2.724999 1.300001) (xy 2.575 1.5) (xy 2.874999 1.5)
 			)
 			(stroke
 				(width 0.15)
@@ -29665,8 +29665,8 @@
 			(uuid "b156b37f-d396-4e86-90fc-8d81f2e703a2")
 		)
 		(fp_line
-			(start -0.8 -1.4)
-			(end -1.6 -0.6)
+			(start 0.8 1.4)
+			(end 1.6 0.6)
 			(stroke
 				(width 0.1)
 				(type default)
@@ -29792,7 +29792,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -0 -0 -0)
+				(xyz 0 0 180)
 			)
 		)
 	)
@@ -30111,7 +30111,7 @@
 		(layer "B.Cu")
 		(uuid "12865a82-1465-4a8d-b626-aa5fd068daf2")
 		(at 103.3 53.6 179.5)
-		(descr "RGB LED with integrated controller (https://www.lcsc.com/datasheet/C5149201.pdf)")
+		(descr "SK6812MINI-EA reverse-mount RGB LED (LCSC C5378731). Pads: 1 VDD, 2 DOUT, 3 GND, 4 DIN, not the MINI-E numbering. The cut corner and triangle mark the cut leg = pad 3 GND, not pad 1. Seen from the component side this is the datasheet BOTTOM VIEW (page 4)")
 		(tags "RGB LED NeoPixel Mini addressable")
 		(property "Reference" "D1812"
 			(at 0 2.6 359.5)
@@ -30194,8 +30194,8 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start 3.65 -1.7)
-			(end -2.999999 -1.699999)
+			(start -3.65 1.7)
+			(end 2.999999 1.699999)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -30204,8 +30204,8 @@
 			(uuid "4febf46f-79f8-4582-810b-6cbf96ad3447")
 		)
 		(fp_line
-			(start 3.650001 1.700001)
-			(end 3.65 -1.7)
+			(start -3.650001 -1.700001)
+			(end -3.65 1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -30214,8 +30214,8 @@
 			(uuid "5be1cc92-2750-4893-b29e-ea130c51c12f")
 		)
 		(fp_line
-			(start -3.65 -1.049999)
-			(end -2.999999 -1.699999)
+			(start 3.65 1.049999)
+			(end 2.999999 1.699999)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -30224,8 +30224,8 @@
 			(uuid "8185d8fa-8a8b-4884-a27a-98278f2179dc")
 		)
 		(fp_line
-			(start -3.65 -1.049999)
-			(end -3.649999 1.700001)
+			(start 3.65 1.049999)
+			(end 3.649999 -1.700001)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -30234,8 +30234,8 @@
 			(uuid "6f9add09-0c4c-4345-89fb-90ef4e837e0e")
 		)
 		(fp_line
-			(start -3.649999 1.700001)
-			(end 3.650001 1.700001)
+			(start 3.649999 -1.700001)
+			(end -3.650001 -1.700001)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -30245,7 +30245,7 @@
 		)
 		(fp_poly
 			(pts
-				(xy -2.724999 -1.3) (xy -2.574999 -1.499999) (xy -2.874999 -1.499999)
+				(xy 2.724999 1.3) (xy 2.574999 1.499999) (xy 2.874999 1.499999)
 			)
 			(stroke
 				(width 0.15)
@@ -30480,8 +30480,8 @@
 			(uuid "2869658d-0db2-4326-8e1a-678ca343bb64")
 		)
 		(fp_line
-			(start -0.8 -1.4)
-			(end -1.6 -0.6)
+			(start 0.8 1.4)
+			(end 1.6 0.6)
 			(stroke
 				(width 0.1)
 				(type default)
@@ -30607,7 +30607,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -0 -0 -0)
+				(xyz 0 0 180)
 			)
 		)
 	)
@@ -30615,7 +30615,7 @@
 		(layer "B.Cu")
 		(uuid "133893b9-c6a9-47f9-b6c6-0ed6f7e5c249")
 		(at 80.595479 63.00452 44.5)
-		(descr "RGB LED with integrated controller (https://www.lcsc.com/datasheet/C5149201.pdf)")
+		(descr "SK6812MINI-EA reverse-mount RGB LED (LCSC C5378731). Pads: 1 VDD, 2 DOUT, 3 GND, 4 DIN, not the MINI-E numbering. The cut corner and triangle mark the cut leg = pad 3 GND, not pad 1. Seen from the component side this is the datasheet BOTTOM VIEW (page 4)")
 		(tags "RGB LED NeoPixel Mini addressable")
 		(property "Reference" "D1802"
 			(at -0.000001 2.600006 224.5)
@@ -30698,8 +30698,8 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -3.650001 -1.050001)
-			(end -3.000001 -1.700001)
+			(start 3.650001 1.050001)
+			(end 3.000001 1.700001)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -30708,8 +30708,8 @@
 			(uuid "2b9a3a77-cfcf-49a4-b71f-b2c5a054e5a7")
 		)
 		(fp_line
-			(start -3.650001 -1.050001)
-			(end -3.65 1.699999)
+			(start 3.650001 1.050001)
+			(end 3.65 -1.699999)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -30718,8 +30718,8 @@
 			(uuid "a9623325-c114-4219-bf80-1223c8751927")
 		)
 		(fp_line
-			(start -3.65 1.699999)
-			(end 3.649999 1.699999)
+			(start 3.65 -1.699999)
+			(end -3.649999 -1.699999)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -30728,8 +30728,8 @@
 			(uuid "5591faa8-ee64-46e6-a1f5-42079c22f3b5")
 		)
 		(fp_line
-			(start 3.65 -1.700001)
-			(end -3.000001 -1.700001)
+			(start -3.65 1.700001)
+			(end 3.000001 1.700001)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -30738,8 +30738,8 @@
 			(uuid "b88022a3-b9b8-4cfe-b9ac-1b4ab441384d")
 		)
 		(fp_line
-			(start 3.649999 1.699999)
-			(end 3.65 -1.700001)
+			(start -3.649999 -1.699999)
+			(end -3.65 1.700001)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -30749,7 +30749,7 @@
 		)
 		(fp_poly
 			(pts
-				(xy -2.725 -1.3) (xy -2.575 -1.500001) (xy -2.875 -1.5)
+				(xy 2.725 1.3) (xy 2.575 1.500001) (xy 2.875 1.5)
 			)
 			(stroke
 				(width 0.15)
@@ -30984,8 +30984,8 @@
 			(uuid "73ac1756-c3fe-4089-8448-9eab16d0dba6")
 		)
 		(fp_line
-			(start -0.8 -1.4)
-			(end -1.6 -0.599999)
+			(start 0.8 1.4)
+			(end 1.6 0.599999)
 			(stroke
 				(width 0.1)
 				(type default)
@@ -31111,7 +31111,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -0 -0 -0)
+				(xyz 0 0 180)
 			)
 		)
 	)
@@ -31319,7 +31319,7 @@
 		(layer "B.Cu")
 		(uuid "155856a6-b3dd-4664-9e4a-c7e57c40b833")
 		(at 90 73.1 -90.5)
-		(descr "RGB LED with integrated controller (https://www.lcsc.com/datasheet/C5149201.pdf)")
+		(descr "SK6812MINI-EA reverse-mount RGB LED (LCSC C5378731). Pads: 1 VDD, 2 DOUT, 3 GND, 4 DIN, not the MINI-E numbering. The cut corner and triangle mark the cut leg = pad 3 GND, not pad 1. Seen from the component side this is the datasheet BOTTOM VIEW (page 4)")
 		(tags "RGB LED NeoPixel Mini addressable")
 		(property "Reference" "D1908"
 			(at 0 2.6 89.5)
@@ -31402,8 +31402,8 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start 3.65 1.700001)
-			(end 3.649999 -1.7)
+			(start -3.65 -1.700001)
+			(end -3.649999 1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -31412,8 +31412,8 @@
 			(uuid "32dd35e6-e1b2-4a1d-9f83-adb533090bb2")
 		)
 		(fp_line
-			(start -3.65 1.700001)
-			(end 3.65 1.700001)
+			(start 3.65 -1.700001)
+			(end -3.65 -1.700001)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -31422,8 +31422,8 @@
 			(uuid "b7e2d563-59c3-4d78-a160-8968ee4c509f")
 		)
 		(fp_line
-			(start -3.650001 -1.049999)
-			(end -3.65 1.700001)
+			(start 3.650001 1.049999)
+			(end 3.65 -1.700001)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -31432,8 +31432,8 @@
 			(uuid "8b2a54b7-e9a9-4f53-a75b-4e13b12fd78f")
 		)
 		(fp_line
-			(start -3.650001 -1.049999)
-			(end -3 -1.699999)
+			(start 3.650001 1.049999)
+			(end 3 1.699999)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -31442,8 +31442,8 @@
 			(uuid "59a7254c-be7f-4941-92ab-6dd1cd6004a6")
 		)
 		(fp_line
-			(start 3.649999 -1.7)
-			(end -3 -1.699999)
+			(start -3.649999 1.7)
+			(end 3 1.699999)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -31453,7 +31453,7 @@
 		)
 		(fp_poly
 			(pts
-				(xy -2.725 -1.3) (xy -2.575 -1.499999) (xy -2.875 -1.499999)
+				(xy 2.725 1.3) (xy 2.575 1.499999) (xy 2.875 1.499999)
 			)
 			(stroke
 				(width 0.15)
@@ -31688,8 +31688,8 @@
 			(uuid "e534e109-f691-4afe-a6c6-4b522995d316")
 		)
 		(fp_line
-			(start -0.8 -1.4)
-			(end -1.6 -0.6)
+			(start 0.8 1.4)
+			(end 1.6 0.6)
 			(stroke
 				(width 0.1)
 				(type default)
@@ -31815,7 +31815,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -0 -0 -0)
+				(xyz 0 0 180)
 			)
 		)
 	)
@@ -32182,7 +32182,7 @@
 		(layer "B.Cu")
 		(uuid "173820b4-b8d7-4e39-a1df-86e3fe289c3f")
 		(at 99.40452 76.995479 -135.5)
-		(descr "RGB LED with integrated controller (https://www.lcsc.com/datasheet/C5149201.pdf)")
+		(descr "SK6812MINI-EA reverse-mount RGB LED (LCSC C5378731). Pads: 1 VDD, 2 DOUT, 3 GND, 4 DIN, not the MINI-E numbering. The cut corner and triangle mark the cut leg = pad 3 GND, not pad 1. Seen from the component side this is the datasheet BOTTOM VIEW (page 4)")
 		(tags "RGB LED NeoPixel Mini addressable")
 		(property "Reference" "D1910"
 			(at -0.000001 2.600006 44.5)
@@ -32265,8 +32265,8 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start 3.649999 1.700001)
-			(end 3.65 -1.699999)
+			(start -3.649999 -1.700001)
+			(end -3.65 1.699999)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -32275,8 +32275,8 @@
 			(uuid "4a96503b-3905-4bd3-afe8-7218cc5f97f6")
 		)
 		(fp_line
-			(start 3.65 -1.699999)
-			(end -3.000001 -1.699999)
+			(start -3.65 1.699999)
+			(end 3.000001 1.699999)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -32285,8 +32285,8 @@
 			(uuid "e154acb8-dce7-4c50-9557-e323a6ae5e65")
 		)
 		(fp_line
-			(start -3.65 1.700001)
-			(end 3.649999 1.700001)
+			(start 3.65 -1.700001)
+			(end -3.649999 -1.700001)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -32295,8 +32295,8 @@
 			(uuid "dc7538bf-17d0-46b2-84be-f8ca739385f3")
 		)
 		(fp_line
-			(start -3.650001 -1.049999)
-			(end -3.65 1.700001)
+			(start 3.650001 1.049999)
+			(end 3.65 -1.700001)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -32305,8 +32305,8 @@
 			(uuid "18e23163-11ea-4c8a-ae59-f7824ccc8896")
 		)
 		(fp_line
-			(start -3.650001 -1.049999)
-			(end -3.000001 -1.699999)
+			(start 3.650001 1.049999)
+			(end 3.000001 1.699999)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -32316,7 +32316,7 @@
 		)
 		(fp_poly
 			(pts
-				(xy -2.725 -1.299999) (xy -2.575 -1.499999) (xy -2.875 -1.499999)
+				(xy 2.725 1.299999) (xy 2.575 1.499999) (xy 2.875 1.499999)
 			)
 			(stroke
 				(width 0.15)
@@ -32551,8 +32551,8 @@
 			(uuid "273edf2d-4623-452d-aaa3-e33f4afcfd29")
 		)
 		(fp_line
-			(start -0.8 -1.4)
-			(end -1.6 -0.599999)
+			(start 0.8 1.4)
+			(end 1.6 0.599999)
 			(stroke
 				(width 0.1)
 				(type default)
@@ -32678,7 +32678,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -0 -0 -0)
+				(xyz 0 0 180)
 			)
 		)
 	)
@@ -38564,7 +38564,7 @@
 		(layer "B.Cu")
 		(uuid "2cdb6031-dcfb-457f-aa05-a8f358fb8e6a")
 		(at 90 40.3 -90.5)
-		(descr "RGB LED with integrated controller (https://www.lcsc.com/datasheet/C5149201.pdf)")
+		(descr "SK6812MINI-EA reverse-mount RGB LED (LCSC C5378731). Pads: 1 VDD, 2 DOUT, 3 GND, 4 DIN, not the MINI-E numbering. The cut corner and triangle mark the cut leg = pad 3 GND, not pad 1. Seen from the component side this is the datasheet BOTTOM VIEW (page 4)")
 		(tags "RGB LED NeoPixel Mini addressable")
 		(property "Reference" "D1808"
 			(at 0 2.6 89.5)
@@ -38647,8 +38647,8 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start 3.65 1.700001)
-			(end 3.649999 -1.7)
+			(start -3.65 -1.700001)
+			(end -3.649999 1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -38657,8 +38657,8 @@
 			(uuid "b0c76b28-7668-4d2c-a4c4-27aef80271ce")
 		)
 		(fp_line
-			(start -3.65 1.700001)
-			(end 3.65 1.700001)
+			(start 3.65 -1.700001)
+			(end -3.65 -1.700001)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -38667,8 +38667,8 @@
 			(uuid "deca3c1f-b70f-4ba4-905c-1efc9a28e63a")
 		)
 		(fp_line
-			(start -3.650001 -1.049999)
-			(end -3.65 1.700001)
+			(start 3.650001 1.049999)
+			(end 3.65 -1.700001)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -38677,8 +38677,8 @@
 			(uuid "1db351e6-2d5c-4589-858d-8a384a83c560")
 		)
 		(fp_line
-			(start -3.650001 -1.049999)
-			(end -3 -1.699999)
+			(start 3.650001 1.049999)
+			(end 3 1.699999)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -38687,8 +38687,8 @@
 			(uuid "6a66050b-7920-4fa0-8aae-0f67a889d487")
 		)
 		(fp_line
-			(start 3.649999 -1.7)
-			(end -3 -1.699999)
+			(start -3.649999 1.7)
+			(end 3 1.699999)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -38698,7 +38698,7 @@
 		)
 		(fp_poly
 			(pts
-				(xy -2.725 -1.3) (xy -2.575 -1.499999) (xy -2.875 -1.499999)
+				(xy 2.725 1.3) (xy 2.575 1.499999) (xy 2.875 1.499999)
 			)
 			(stroke
 				(width 0.15)
@@ -38933,8 +38933,8 @@
 			(uuid "60b42a5a-442d-4b68-99ee-e5ff278764a4")
 		)
 		(fp_line
-			(start -0.8 -1.4)
-			(end -1.6 -0.6)
+			(start 0.8 1.4)
+			(end 1.6 0.6)
 			(stroke
 				(width 0.1)
 				(type default)
@@ -39060,7 +39060,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -0 -0 -0)
+				(xyz 0 0 180)
 			)
 		)
 	)
@@ -42246,7 +42246,7 @@
 		(layer "B.Cu")
 		(uuid "3c0bbdc4-51e5-46bd-a203-2bcd01781ed3")
 		(at 80.595479 76.995479 -45.5)
-		(descr "RGB LED with integrated controller (https://www.lcsc.com/datasheet/C5149201.pdf)")
+		(descr "SK6812MINI-EA reverse-mount RGB LED (LCSC C5378731). Pads: 1 VDD, 2 DOUT, 3 GND, 4 DIN, not the MINI-E numbering. The cut corner and triangle mark the cut leg = pad 3 GND, not pad 1. Seen from the component side this is the datasheet BOTTOM VIEW (page 4)")
 		(tags "RGB LED NeoPixel Mini addressable")
 		(property "Reference" "D1906"
 			(at -0.000001 2.600006 134.5)
@@ -42329,8 +42329,8 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -3.650001 1.7)
-			(end 3.649999 1.7)
+			(start 3.650001 -1.7)
+			(end -3.649999 -1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -42339,8 +42339,8 @@
 			(uuid "a4edcb4b-f3af-4e5a-8f54-d3da3441b2f7")
 		)
 		(fp_line
-			(start -3.650002 -1.05)
-			(end -3.650001 1.7)
+			(start 3.650002 1.05)
+			(end 3.650001 -1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -42349,8 +42349,8 @@
 			(uuid "653c6b17-e1ce-4ad0-b6d1-bc5017c98425")
 		)
 		(fp_line
-			(start -3.650002 -1.05)
-			(end -3.000001 -1.7)
+			(start 3.650002 1.05)
+			(end 3.000001 1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -42359,8 +42359,8 @@
 			(uuid "cd2e2546-01ff-4cc8-baf3-544258be88ad")
 		)
 		(fp_line
-			(start 3.649999 1.7)
-			(end 3.649999 -1.7)
+			(start -3.649999 -1.7)
+			(end -3.649999 1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -42369,8 +42369,8 @@
 			(uuid "f9f6dcf5-5ecb-44fe-8983-6a6d0f1b2a10")
 		)
 		(fp_line
-			(start 3.649999 -1.7)
-			(end -3.000001 -1.7)
+			(start -3.649999 1.7)
+			(end 3.000001 1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -42380,7 +42380,7 @@
 		)
 		(fp_poly
 			(pts
-				(xy -2.725001 -1.3) (xy -2.575 -1.5) (xy -2.875 -1.5)
+				(xy 2.725001 1.3) (xy 2.575 1.5) (xy 2.875 1.5)
 			)
 			(stroke
 				(width 0.15)
@@ -42615,8 +42615,8 @@
 			(uuid "4d566f3b-94b7-4085-afcf-3c3c4c7b2660")
 		)
 		(fp_line
-			(start -0.8 -1.4)
-			(end -1.6 -0.599999)
+			(start 0.8 1.4)
+			(end 1.6 0.599999)
 			(stroke
 				(width 0.1)
 				(type default)
@@ -42742,7 +42742,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -0 -0 -0)
+				(xyz 0 0 180)
 			)
 		)
 	)
@@ -50402,7 +50402,7 @@
 		(layer "B.Cu")
 		(uuid "586d3a1a-92f6-4d64-a587-d790c8b9a842")
 		(at 99.40452 63.00452 134.5)
-		(descr "RGB LED with integrated controller (https://www.lcsc.com/datasheet/C5149201.pdf)")
+		(descr "SK6812MINI-EA reverse-mount RGB LED (LCSC C5378731). Pads: 1 VDD, 2 DOUT, 3 GND, 4 DIN, not the MINI-E numbering. The cut corner and triangle mark the cut leg = pad 3 GND, not pad 1. Seen from the component side this is the datasheet BOTTOM VIEW (page 4)")
 		(tags "RGB LED NeoPixel Mini addressable")
 		(property "Reference" "D1814"
 			(at -0.000001 2.600006 314.5)
@@ -50485,8 +50485,8 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start 3.650001 -1.7)
-			(end -3 -1.7)
+			(start -3.650001 1.7)
+			(end 3 1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -50495,8 +50495,8 @@
 			(uuid "9a4cdc23-9cf5-4372-a9a9-f8f5e723443f")
 		)
 		(fp_line
-			(start 3.65 1.7)
-			(end 3.650001 -1.7)
+			(start -3.65 -1.7)
+			(end -3.650001 1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -50505,8 +50505,8 @@
 			(uuid "0ac92247-126d-4a6a-8f03-1e70b9823591")
 		)
 		(fp_line
-			(start -3.65 -1.05)
-			(end -3 -1.7)
+			(start 3.65 1.05)
+			(end 3 1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -50515,8 +50515,8 @@
 			(uuid "1a1e106c-1ca1-4f92-b553-6bee6492c92c")
 		)
 		(fp_line
-			(start -3.65 -1.05)
-			(end -3.649999 1.7)
+			(start 3.65 1.05)
+			(end 3.649999 -1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -50525,8 +50525,8 @@
 			(uuid "094be4da-ac92-4614-867f-00a60509c07a")
 		)
 		(fp_line
-			(start -3.649999 1.7)
-			(end 3.65 1.7)
+			(start 3.649999 -1.7)
+			(end -3.65 -1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -50536,7 +50536,7 @@
 		)
 		(fp_poly
 			(pts
-				(xy -2.725 -1.3) (xy -2.574999 -1.5) (xy -2.874999 -1.5)
+				(xy 2.725 1.3) (xy 2.574999 1.5) (xy 2.874999 1.5)
 			)
 			(stroke
 				(width 0.15)
@@ -50771,8 +50771,8 @@
 			(uuid "a691700a-1b3f-448d-b881-9d51ef255b42")
 		)
 		(fp_line
-			(start -0.8 -1.4)
-			(end -1.6 -0.599999)
+			(start 0.8 1.4)
+			(end 1.6 0.599999)
 			(stroke
 				(width 0.1)
 				(type default)
@@ -50898,7 +50898,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -0 -0 -0)
+				(xyz 0 0 180)
 			)
 		)
 	)
@@ -51382,7 +51382,7 @@
 		(layer "B.Cu")
 		(uuid "597637cd-e6ea-4b0e-8b8a-9737a15cc41c")
 		(at 102.287597 48.51031 -158)
-		(descr "RGB LED with integrated controller (https://www.lcsc.com/datasheet/C5149201.pdf)")
+		(descr "SK6812MINI-EA reverse-mount RGB LED (LCSC C5378731). Pads: 1 VDD, 2 DOUT, 3 GND, 4 DIN, not the MINI-E numbering. The cut corner and triangle mark the cut leg = pad 3 GND, not pad 1. Seen from the component side this is the datasheet BOTTOM VIEW (page 4)")
 		(tags "RGB LED NeoPixel Mini addressable")
 		(property "Reference" "D1811"
 			(at 0.000002 2.600004 22)
@@ -51465,8 +51465,8 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start 3.65 1.699999)
-			(end 3.650001 -1.699999)
+			(start -3.65 -1.699999)
+			(end -3.650001 1.699999)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -51475,8 +51475,8 @@
 			(uuid "3ce72851-92b5-450c-9b59-9812f95d2d6b")
 		)
 		(fp_line
-			(start 3.650001 -1.699999)
-			(end -3 -1.699999)
+			(start -3.650001 1.699999)
+			(end 3 1.699999)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -51485,8 +51485,8 @@
 			(uuid "07482d27-08f9-400f-bbb8-c33a9ab799ae")
 		)
 		(fp_line
-			(start -3.65 1.7)
-			(end 3.65 1.699999)
+			(start 3.65 -1.7)
+			(end -3.65 -1.699999)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -51495,8 +51495,8 @@
 			(uuid "8ec5fcfa-9657-4554-985f-0965acf81dd9")
 		)
 		(fp_line
-			(start -3.65 -1.049999)
-			(end -3.65 1.7)
+			(start 3.65 1.049999)
+			(end 3.65 -1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -51505,8 +51505,8 @@
 			(uuid "85387c16-7a52-4e03-8c32-b6d95e638f02")
 		)
 		(fp_line
-			(start -3.65 -1.049999)
-			(end -3 -1.699999)
+			(start 3.65 1.049999)
+			(end 3 1.699999)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -51516,7 +51516,7 @@
 		)
 		(fp_poly
 			(pts
-				(xy -2.724999 -1.3) (xy -2.575 -1.499999) (xy -2.875 -1.499999)
+				(xy 2.724999 1.3) (xy 2.575 1.499999) (xy 2.875 1.499999)
 			)
 			(stroke
 				(width 0.15)
@@ -51751,8 +51751,8 @@
 			(uuid "e68b5b53-cf8b-40be-9db1-c3e06d2f628e")
 		)
 		(fp_line
-			(start -0.8 -1.4)
-			(end -1.6 -0.6)
+			(start 0.8 1.4)
+			(end 1.6 0.6)
 			(stroke
 				(width 0.1)
 				(type default)
@@ -51878,7 +51878,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -0 -0 -0)
+				(xyz 0 0 180)
 			)
 		)
 	)
@@ -52804,7 +52804,7 @@
 		(layer "B.Cu")
 		(uuid "5bac6eea-134a-4a3b-84d7-3f701cbfc11d")
 		(at 95.089689 41.312402 -113)
-		(descr "RGB LED with integrated controller (https://www.lcsc.com/datasheet/C5149201.pdf)")
+		(descr "SK6812MINI-EA reverse-mount RGB LED (LCSC C5378731). Pads: 1 VDD, 2 DOUT, 3 GND, 4 DIN, not the MINI-E numbering. The cut corner and triangle mark the cut leg = pad 3 GND, not pad 1. Seen from the component side this is the datasheet BOTTOM VIEW (page 4)")
 		(tags "RGB LED NeoPixel Mini addressable")
 		(property "Reference" "D1809"
 			(at -0.000002 2.600004 67)
@@ -52887,8 +52887,8 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start 3.649999 1.7)
-			(end 3.65 -1.699999)
+			(start -3.649999 -1.7)
+			(end -3.65 1.699999)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -52897,8 +52897,8 @@
 			(uuid "e0c84170-c6e8-40d7-8e98-eb91fe5bbf8c")
 		)
 		(fp_line
-			(start -3.65 1.7)
-			(end 3.649999 1.7)
+			(start 3.65 -1.7)
+			(end -3.649999 -1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -52907,8 +52907,8 @@
 			(uuid "10da3a40-d252-44ff-9c05-7127c1a429d5")
 		)
 		(fp_line
-			(start 3.65 -1.699999)
-			(end -3 -1.699999)
+			(start -3.65 1.699999)
+			(end 3 1.699999)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -52917,8 +52917,8 @@
 			(uuid "7c597dc0-fc36-415e-8e36-a0bd0b00ad44")
 		)
 		(fp_line
-			(start -3.650001 -1.049999)
-			(end -3.65 1.7)
+			(start 3.650001 1.049999)
+			(end 3.65 -1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -52927,8 +52927,8 @@
 			(uuid "7cc4a1b7-9851-47e3-a096-bb884658ae89")
 		)
 		(fp_line
-			(start -3.650001 -1.049999)
-			(end -3 -1.699999)
+			(start 3.650001 1.049999)
+			(end 3 1.699999)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -52938,7 +52938,7 @@
 		)
 		(fp_poly
 			(pts
-				(xy -2.725 -1.299999) (xy -2.575001 -1.5) (xy -2.875 -1.5)
+				(xy 2.725 1.299999) (xy 2.575001 1.5) (xy 2.875 1.5)
 			)
 			(stroke
 				(width 0.15)
@@ -53173,8 +53173,8 @@
 			(uuid "f97b1029-f7d1-429f-ac83-76e270c91fb3")
 		)
 		(fp_line
-			(start -0.8 -1.4)
-			(end -1.6 -0.6)
+			(start 0.8 1.4)
+			(end 1.6 0.6)
 			(stroke
 				(width 0.1)
 				(type default)
@@ -53300,7 +53300,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -0 -0 -0)
+				(xyz 0 0 180)
 			)
 		)
 	)
@@ -54219,7 +54219,7 @@
 		(layer "B.Cu")
 		(uuid "60cfbcd6-6faf-4c65-a888-32151bad865d")
 		(at 102.287597 58.689689 157)
-		(descr "RGB LED with integrated controller (https://www.lcsc.com/datasheet/C5149201.pdf)")
+		(descr "SK6812MINI-EA reverse-mount RGB LED (LCSC C5378731). Pads: 1 VDD, 2 DOUT, 3 GND, 4 DIN, not the MINI-E numbering. The cut corner and triangle mark the cut leg = pad 3 GND, not pad 1. Seen from the component side this is the datasheet BOTTOM VIEW (page 4)")
 		(tags "RGB LED NeoPixel Mini addressable")
 		(property "Reference" "D1813"
 			(at -0.000002 2.600004 337)
@@ -54302,8 +54302,8 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start 3.650002 -1.7)
-			(end -2.999999 -1.7)
+			(start -3.650002 1.7)
+			(end 2.999999 1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -54312,8 +54312,8 @@
 			(uuid "45e5f4d3-56d0-4cb6-a69b-242298205d1c")
 		)
 		(fp_line
-			(start 3.65 1.7)
-			(end 3.650002 -1.7)
+			(start -3.65 -1.7)
+			(end -3.650002 1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -54322,8 +54322,8 @@
 			(uuid "2ec3dcd3-79d6-405a-ad88-e1cfafdab33a")
 		)
 		(fp_line
-			(start -3.65 -1.049999)
-			(end -2.999999 -1.7)
+			(start 3.65 1.049999)
+			(end 2.999999 1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -54332,8 +54332,8 @@
 			(uuid "8f478332-e2e4-4b8a-b2af-e128a9a86f10")
 		)
 		(fp_line
-			(start -3.65 -1.049999)
-			(end -3.649999 1.7)
+			(start 3.65 1.049999)
+			(end 3.649999 -1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -54342,8 +54342,8 @@
 			(uuid "0b1cbd4d-8ffb-4bc8-9101-2ddb9d2e186d")
 		)
 		(fp_line
-			(start -3.649999 1.7)
-			(end 3.65 1.7)
+			(start 3.649999 -1.7)
+			(end -3.65 -1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -54353,7 +54353,7 @@
 		)
 		(fp_poly
 			(pts
-				(xy -2.725 -1.3) (xy -2.575 -1.5) (xy -2.874999 -1.5)
+				(xy 2.725 1.3) (xy 2.575 1.5) (xy 2.874999 1.5)
 			)
 			(stroke
 				(width 0.15)
@@ -54588,8 +54588,8 @@
 			(uuid "0376a5fc-8eb1-42a6-b2c9-21579c03330b")
 		)
 		(fp_line
-			(start -0.8 -1.4)
-			(end -1.6 -0.6)
+			(start 0.8 1.4)
+			(end 1.6 0.6)
 			(stroke
 				(width 0.1)
 				(type default)
@@ -54715,7 +54715,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -0 -0 -0)
+				(xyz 0 0 180)
 			)
 		)
 	)
@@ -57396,7 +57396,7 @@
 		(layer "B.Cu")
 		(uuid "6d1deb06-c4f4-4c59-b9a2-6e4039944558")
 		(at 84.91031 98.687597 67)
-		(descr "RGB LED with integrated controller (https://www.lcsc.com/datasheet/C5149201.pdf)")
+		(descr "SK6812MINI-EA reverse-mount RGB LED (LCSC C5378731). Pads: 1 VDD, 2 DOUT, 3 GND, 4 DIN, not the MINI-E numbering. The cut corner and triangle mark the cut leg = pad 3 GND, not pad 1. Seen from the component side this is the datasheet BOTTOM VIEW (page 4)")
 		(tags "RGB LED NeoPixel Mini addressable")
 		(property "Reference" "D1901"
 			(at -0.000002 2.600004 247)
@@ -57479,8 +57479,8 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -3.65 -1.05)
-			(end -3 -1.700002)
+			(start 3.65 1.05)
+			(end 3 1.700002)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -57489,8 +57489,8 @@
 			(uuid "a2375833-c5ef-4fb2-816a-cf851b240a74")
 		)
 		(fp_line
-			(start -3.65 -1.05)
-			(end -3.65 1.699999)
+			(start 3.65 1.05)
+			(end 3.65 -1.699999)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -57499,8 +57499,8 @@
 			(uuid "88799d2d-f075-4821-bee3-6b1acf27183a")
 		)
 		(fp_line
-			(start 3.65 -1.7)
-			(end -3 -1.700002)
+			(start -3.65 1.7)
+			(end 3 1.700002)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -57509,8 +57509,8 @@
 			(uuid "c8ade158-8ad1-4ca4-9c1b-24d93fe7170c")
 		)
 		(fp_line
-			(start -3.65 1.699999)
-			(end 3.65 1.699999)
+			(start 3.65 -1.699999)
+			(end -3.65 -1.699999)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -57519,8 +57519,8 @@
 			(uuid "72ac1f06-c87f-436d-bbc8-2bcba1186dd4")
 		)
 		(fp_line
-			(start 3.65 1.699999)
-			(end 3.65 -1.7)
+			(start -3.65 -1.699999)
+			(end -3.65 1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -57530,7 +57530,7 @@
 		)
 		(fp_poly
 			(pts
-				(xy -2.725 -1.3) (xy -2.575 -1.500001) (xy -2.875 -1.500001)
+				(xy 2.725 1.3) (xy 2.575 1.500001) (xy 2.875 1.500001)
 			)
 			(stroke
 				(width 0.15)
@@ -57765,8 +57765,8 @@
 			(uuid "c574f9d5-0b76-4c22-a71d-0970b6eb8a76")
 		)
 		(fp_line
-			(start -0.8 -1.4)
-			(end -1.6 -0.6)
+			(start 0.8 1.4)
+			(end 1.6 0.6)
 			(stroke
 				(width 0.1)
 				(type default)
@@ -57892,7 +57892,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -0 -0 -0)
+				(xyz 0 0 180)
 			)
 		)
 	)
@@ -61007,7 +61007,7 @@
 		(layer "B.Cu")
 		(uuid "7bfbe871-2c34-4aec-99b4-e8aff752b798")
 		(at 99.40452 44.195479 -135.5)
-		(descr "RGB LED with integrated controller (https://www.lcsc.com/datasheet/C5149201.pdf)")
+		(descr "SK6812MINI-EA reverse-mount RGB LED (LCSC C5378731). Pads: 1 VDD, 2 DOUT, 3 GND, 4 DIN, not the MINI-E numbering. The cut corner and triangle mark the cut leg = pad 3 GND, not pad 1. Seen from the component side this is the datasheet BOTTOM VIEW (page 4)")
 		(tags "RGB LED NeoPixel Mini addressable")
 		(property "Reference" "D1810"
 			(at -0.000001 2.600006 44.5)
@@ -61090,8 +61090,8 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start 3.649999 1.700001)
-			(end 3.65 -1.699999)
+			(start -3.649999 -1.700001)
+			(end -3.65 1.699999)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -61100,8 +61100,8 @@
 			(uuid "8b3134ad-a04a-4ec0-9c97-7f7be7b82445")
 		)
 		(fp_line
-			(start 3.65 -1.699999)
-			(end -3.000001 -1.699999)
+			(start -3.65 1.699999)
+			(end 3.000001 1.699999)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -61110,8 +61110,8 @@
 			(uuid "8d415ae7-4e54-41a9-8d40-577ad01c323f")
 		)
 		(fp_line
-			(start -3.65 1.700001)
-			(end 3.649999 1.700001)
+			(start 3.65 -1.700001)
+			(end -3.649999 -1.700001)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -61120,8 +61120,8 @@
 			(uuid "04ad4acd-f6c3-4e53-ba0a-8039ca76bb42")
 		)
 		(fp_line
-			(start -3.650001 -1.049999)
-			(end -3.65 1.700001)
+			(start 3.650001 1.049999)
+			(end 3.65 -1.700001)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -61130,8 +61130,8 @@
 			(uuid "f645c3c8-2eec-4e94-9caa-e38c39525237")
 		)
 		(fp_line
-			(start -3.650001 -1.049999)
-			(end -3.000001 -1.699999)
+			(start 3.650001 1.049999)
+			(end 3.000001 1.699999)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -61141,7 +61141,7 @@
 		)
 		(fp_poly
 			(pts
-				(xy -2.725 -1.299999) (xy -2.575 -1.499999) (xy -2.875 -1.499999)
+				(xy 2.725 1.299999) (xy 2.575 1.499999) (xy 2.875 1.499999)
 			)
 			(stroke
 				(width 0.15)
@@ -61376,8 +61376,8 @@
 			(uuid "87d48806-5e28-4510-a960-b51a066993b9")
 		)
 		(fp_line
-			(start -0.8 -1.4)
-			(end -1.6 -0.599999)
+			(start 0.8 1.4)
+			(end 1.6 0.599999)
 			(stroke
 				(width 0.1)
 				(type default)
@@ -61503,7 +61503,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -0 -0 -0)
+				(xyz 0 0 180)
 			)
 		)
 	)
@@ -68567,7 +68567,7 @@
 		(layer "B.Cu")
 		(uuid "8fe5ec8b-46e6-4908-9be4-2ab976a854ac")
 		(at 77.712402 48.51031 -23)
-		(descr "RGB LED with integrated controller (https://www.lcsc.com/datasheet/C5149201.pdf)")
+		(descr "SK6812MINI-EA reverse-mount RGB LED (LCSC C5378731). Pads: 1 VDD, 2 DOUT, 3 GND, 4 DIN, not the MINI-E numbering. The cut corner and triangle mark the cut leg = pad 3 GND, not pad 1. Seen from the component side this is the datasheet BOTTOM VIEW (page 4)")
 		(tags "RGB LED NeoPixel Mini addressable")
 		(property "Reference" "D1805"
 			(at -0.000002 2.600004 157)
@@ -68650,8 +68650,8 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -3.650002 1.7)
-			(end 3.649999 1.7)
+			(start 3.650002 -1.7)
+			(end -3.649999 -1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -68660,8 +68660,8 @@
 			(uuid "62974b25-e263-45ac-a9d6-f533ef1ef71c")
 		)
 		(fp_line
-			(start -3.650001 -1.05)
-			(end -3.650002 1.7)
+			(start 3.650001 1.05)
+			(end 3.650002 -1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -68670,8 +68670,8 @@
 			(uuid "54c951d5-b74c-49ee-b8c6-16c614908570")
 		)
 		(fp_line
-			(start -3.650001 -1.05)
-			(end -3 -1.7)
+			(start 3.650001 1.05)
+			(end 3 1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -68680,8 +68680,8 @@
 			(uuid "a0f44a11-07d9-40cd-a789-730091207070")
 		)
 		(fp_line
-			(start 3.649999 1.7)
-			(end 3.649999 -1.7)
+			(start -3.649999 -1.7)
+			(end -3.649999 1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -68690,8 +68690,8 @@
 			(uuid "c8ab9575-e4da-4a37-900f-d58b1f30cc06")
 		)
 		(fp_line
-			(start 3.649999 -1.7)
-			(end -3 -1.7)
+			(start -3.649999 1.7)
+			(end 3 1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -68701,7 +68701,7 @@
 		)
 		(fp_poly
 			(pts
-				(xy -2.725001 -1.3) (xy -2.575001 -1.500001) (xy -2.875001 -1.500001)
+				(xy 2.725001 1.3) (xy 2.575001 1.500001) (xy 2.875001 1.500001)
 			)
 			(stroke
 				(width 0.15)
@@ -68936,8 +68936,8 @@
 			(uuid "e78fe18b-c3cb-4ca4-a879-7d970d78e834")
 		)
 		(fp_line
-			(start -0.8 -1.4)
-			(end -1.6 -0.6)
+			(start 0.8 1.4)
+			(end 1.6 0.6)
 			(stroke
 				(width 0.1)
 				(type default)
@@ -69063,7 +69063,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -0 -0 -0)
+				(xyz 0 0 180)
 			)
 		)
 	)
@@ -73176,7 +73176,7 @@
 		(layer "B.Cu")
 		(uuid "a3f09c52-9c36-4ed0-81d8-6ce8ffd8eaa6")
 		(at 76.7 86.4)
-		(descr "RGB LED with integrated controller (https://www.lcsc.com/datasheet/C5149201.pdf)")
+		(descr "SK6812MINI-EA reverse-mount RGB LED (LCSC C5378731). Pads: 1 VDD, 2 DOUT, 3 GND, 4 DIN, not the MINI-E numbering. The cut corner and triangle mark the cut leg = pad 3 GND, not pad 1. Seen from the component side this is the datasheet BOTTOM VIEW (page 4)")
 		(tags "RGB LED NeoPixel Mini addressable")
 		(property "Reference" "D1904"
 			(at 0 2.6 180)
@@ -73259,8 +73259,8 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -3.65 -1.05)
-			(end -3.65 1.7)
+			(start 3.65 1.05)
+			(end 3.65 -1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -73269,8 +73269,8 @@
 			(uuid "72ad486f-4b98-4ff5-a883-bc3446e8bd64")
 		)
 		(fp_line
-			(start -3.65 -1.05)
-			(end -3 -1.7)
+			(start 3.65 1.05)
+			(end 3 1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -73279,8 +73279,8 @@
 			(uuid "6f78c9b0-51ab-4b9c-8843-625f91e99771")
 		)
 		(fp_line
-			(start -3.65 1.7)
-			(end 3.65 1.7)
+			(start 3.65 -1.7)
+			(end -3.65 -1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -73289,8 +73289,8 @@
 			(uuid "4d54ecd2-b950-404b-926c-3587e07f9f37")
 		)
 		(fp_line
-			(start 3.65 -1.7)
-			(end -3 -1.7)
+			(start -3.65 1.7)
+			(end 3 1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -73299,8 +73299,8 @@
 			(uuid "e44cb1b6-55e2-4c26-8374-adbbb334b979")
 		)
 		(fp_line
-			(start 3.65 1.7)
-			(end 3.65 -1.7)
+			(start -3.65 -1.7)
+			(end -3.65 1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -73310,7 +73310,7 @@
 		)
 		(fp_poly
 			(pts
-				(xy -2.725 -1.3) (xy -2.575 -1.5) (xy -2.875 -1.5)
+				(xy 2.725 1.3) (xy 2.575 1.5) (xy 2.875 1.5)
 			)
 			(stroke
 				(width 0.15)
@@ -73544,8 +73544,8 @@
 			(uuid "6b720b37-f22d-4878-9e61-ce53a4f9dc33")
 		)
 		(fp_line
-			(start -0.8 -1.4)
-			(end -1.6 -0.6)
+			(start 0.8 1.4)
+			(end 1.6 0.6)
 			(stroke
 				(width 0.1)
 				(type default)
@@ -73670,7 +73670,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -0 -0 -0)
+				(xyz 0 0 180)
 			)
 		)
 	)
@@ -77107,7 +77107,7 @@
 		(layer "B.Cu")
 		(uuid "aa76c7c2-4db3-4ce7-8b2b-40c16605eafe")
 		(at 80.595479 44.195479 -45.5)
-		(descr "RGB LED with integrated controller (https://www.lcsc.com/datasheet/C5149201.pdf)")
+		(descr "SK6812MINI-EA reverse-mount RGB LED (LCSC C5378731). Pads: 1 VDD, 2 DOUT, 3 GND, 4 DIN, not the MINI-E numbering. The cut corner and triangle mark the cut leg = pad 3 GND, not pad 1. Seen from the component side this is the datasheet BOTTOM VIEW (page 4)")
 		(tags "RGB LED NeoPixel Mini addressable")
 		(property "Reference" "D1806"
 			(at -0.000001 2.600006 134.5)
@@ -77190,8 +77190,8 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -3.650001 1.7)
-			(end 3.649999 1.7)
+			(start 3.650001 -1.7)
+			(end -3.649999 -1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -77200,8 +77200,8 @@
 			(uuid "21421040-9b4e-45a8-ae9a-4895caf0fe79")
 		)
 		(fp_line
-			(start -3.650002 -1.05)
-			(end -3.650001 1.7)
+			(start 3.650002 1.05)
+			(end 3.650001 -1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -77210,8 +77210,8 @@
 			(uuid "a8a49280-7ac0-40ef-9ddd-63b659fe2fb6")
 		)
 		(fp_line
-			(start -3.650002 -1.05)
-			(end -3.000001 -1.7)
+			(start 3.650002 1.05)
+			(end 3.000001 1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -77220,8 +77220,8 @@
 			(uuid "a6ad4b33-0160-4952-813a-bb47bebea04a")
 		)
 		(fp_line
-			(start 3.649999 1.7)
-			(end 3.649999 -1.7)
+			(start -3.649999 -1.7)
+			(end -3.649999 1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -77230,8 +77230,8 @@
 			(uuid "d66608e1-aade-4cc1-8f6f-e5ad5b01ab15")
 		)
 		(fp_line
-			(start 3.649999 -1.7)
-			(end -3.000001 -1.7)
+			(start -3.649999 1.7)
+			(end 3.000001 1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -77241,7 +77241,7 @@
 		)
 		(fp_poly
 			(pts
-				(xy -2.725001 -1.3) (xy -2.575 -1.5) (xy -2.875 -1.5)
+				(xy 2.725001 1.3) (xy 2.575 1.5) (xy 2.875 1.5)
 			)
 			(stroke
 				(width 0.15)
@@ -77476,8 +77476,8 @@
 			(uuid "28db9f44-d232-458a-8421-2709abdd73db")
 		)
 		(fp_line
-			(start -0.8 -1.4)
-			(end -1.6 -0.599999)
+			(start 0.8 1.4)
+			(end 1.6 0.599999)
 			(stroke
 				(width 0.1)
 				(type default)
@@ -77603,7 +77603,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -0 -0 -0)
+				(xyz 0 0 180)
 			)
 		)
 	)
@@ -77814,7 +77814,7 @@
 		(layer "B.Cu")
 		(uuid "ac2df74c-83a9-4c31-b0cf-6ed64f5599f3")
 		(at 80.595479 95.80452 44.5)
-		(descr "RGB LED with integrated controller (https://www.lcsc.com/datasheet/C5149201.pdf)")
+		(descr "SK6812MINI-EA reverse-mount RGB LED (LCSC C5378731). Pads: 1 VDD, 2 DOUT, 3 GND, 4 DIN, not the MINI-E numbering. The cut corner and triangle mark the cut leg = pad 3 GND, not pad 1. Seen from the component side this is the datasheet BOTTOM VIEW (page 4)")
 		(tags "RGB LED NeoPixel Mini addressable")
 		(property "Reference" "D1902"
 			(at -0.000001 2.600006 224.5)
@@ -77897,8 +77897,8 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -3.650001 -1.050001)
-			(end -3.000001 -1.700001)
+			(start 3.650001 1.050001)
+			(end 3.000001 1.700001)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -77907,8 +77907,8 @@
 			(uuid "547f909c-f3d4-4a4d-9f4f-7c419ca22d6d")
 		)
 		(fp_line
-			(start -3.650001 -1.050001)
-			(end -3.65 1.699999)
+			(start 3.650001 1.050001)
+			(end 3.65 -1.699999)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -77917,8 +77917,8 @@
 			(uuid "13b5d537-ab92-4a8c-b224-363e2a13c81a")
 		)
 		(fp_line
-			(start -3.65 1.699999)
-			(end 3.649999 1.699999)
+			(start 3.65 -1.699999)
+			(end -3.649999 -1.699999)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -77927,8 +77927,8 @@
 			(uuid "13a49490-4f1f-4a2e-a8f5-1018acd1bec0")
 		)
 		(fp_line
-			(start 3.65 -1.700001)
-			(end -3.000001 -1.700001)
+			(start -3.65 1.700001)
+			(end 3.000001 1.700001)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -77937,8 +77937,8 @@
 			(uuid "7d00ef98-0086-4504-9bf2-b3ded5a421b3")
 		)
 		(fp_line
-			(start 3.649999 1.699999)
-			(end 3.65 -1.700001)
+			(start -3.649999 -1.699999)
+			(end -3.65 1.700001)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -77948,7 +77948,7 @@
 		)
 		(fp_poly
 			(pts
-				(xy -2.725 -1.3) (xy -2.575 -1.500001) (xy -2.875 -1.5)
+				(xy 2.725 1.3) (xy 2.575 1.500001) (xy 2.875 1.5)
 			)
 			(stroke
 				(width 0.15)
@@ -78183,8 +78183,8 @@
 			(uuid "f7e1e001-6525-4e7d-99ba-298d0e093049")
 		)
 		(fp_line
-			(start -0.8 -1.4)
-			(end -1.6 -0.599999)
+			(start 0.8 1.4)
+			(end 1.6 0.599999)
 			(stroke
 				(width 0.1)
 				(type default)
@@ -78310,7 +78310,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -0 -0 -0)
+				(xyz 0 0 180)
 			)
 		)
 	)
@@ -80653,7 +80653,7 @@
 		(layer "B.Cu")
 		(uuid "b13bc8a8-654e-4782-a518-09b23efe7a10")
 		(at 102.287597 81.31031 -158)
-		(descr "RGB LED with integrated controller (https://www.lcsc.com/datasheet/C5149201.pdf)")
+		(descr "SK6812MINI-EA reverse-mount RGB LED (LCSC C5378731). Pads: 1 VDD, 2 DOUT, 3 GND, 4 DIN, not the MINI-E numbering. The cut corner and triangle mark the cut leg = pad 3 GND, not pad 1. Seen from the component side this is the datasheet BOTTOM VIEW (page 4)")
 		(tags "RGB LED NeoPixel Mini addressable")
 		(property "Reference" "D1911"
 			(at 0.000002 2.600004 22)
@@ -80736,8 +80736,8 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start 3.65 1.699999)
-			(end 3.650001 -1.699999)
+			(start -3.65 -1.699999)
+			(end -3.650001 1.699999)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -80746,8 +80746,8 @@
 			(uuid "0f9d5ca5-9bc7-436d-9af0-a5ca60f34263")
 		)
 		(fp_line
-			(start 3.650001 -1.699999)
-			(end -3 -1.699999)
+			(start -3.650001 1.699999)
+			(end 3 1.699999)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -80756,8 +80756,8 @@
 			(uuid "af44f53d-22f7-4811-86e8-a74e4b52e387")
 		)
 		(fp_line
-			(start -3.65 1.7)
-			(end 3.65 1.699999)
+			(start 3.65 -1.7)
+			(end -3.65 -1.699999)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -80766,8 +80766,8 @@
 			(uuid "879eb636-9f15-4a55-9033-745eadd31cb8")
 		)
 		(fp_line
-			(start -3.65 -1.049999)
-			(end -3.65 1.7)
+			(start 3.65 1.049999)
+			(end 3.65 -1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -80776,8 +80776,8 @@
 			(uuid "bdc2790a-f295-4986-b181-264d91d985ad")
 		)
 		(fp_line
-			(start -3.65 -1.049999)
-			(end -3 -1.699999)
+			(start 3.65 1.049999)
+			(end 3 1.699999)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -80787,7 +80787,7 @@
 		)
 		(fp_poly
 			(pts
-				(xy -2.724999 -1.3) (xy -2.575 -1.499999) (xy -2.875 -1.499999)
+				(xy 2.724999 1.3) (xy 2.575 1.499999) (xy 2.875 1.499999)
 			)
 			(stroke
 				(width 0.15)
@@ -81022,8 +81022,8 @@
 			(uuid "849f6c23-aca9-4c3c-8d61-f51d1cec73ff")
 		)
 		(fp_line
-			(start -0.8 -1.4)
-			(end -1.6 -0.6)
+			(start 0.8 1.4)
+			(end 1.6 0.6)
 			(stroke
 				(width 0.1)
 				(type default)
@@ -81149,7 +81149,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -0 -0 -0)
+				(xyz 0 0 180)
 			)
 		)
 	)
@@ -85538,7 +85538,7 @@
 		(layer "B.Cu")
 		(uuid "c526641e-2b4b-48a8-bdbc-1d35477d4089")
 		(at 95.089689 65.887597 112)
-		(descr "RGB LED with integrated controller (https://www.lcsc.com/datasheet/C5149201.pdf)")
+		(descr "SK6812MINI-EA reverse-mount RGB LED (LCSC C5378731). Pads: 1 VDD, 2 DOUT, 3 GND, 4 DIN, not the MINI-E numbering. The cut corner and triangle mark the cut leg = pad 3 GND, not pad 1. Seen from the component side this is the datasheet BOTTOM VIEW (page 4)")
 		(tags "RGB LED NeoPixel Mini addressable")
 		(property "Reference" "D1815"
 			(at 0.000002 2.600004 292)
@@ -85621,8 +85621,8 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start 3.650001 -1.7)
-			(end -2.999999 -1.7)
+			(start -3.650001 1.7)
+			(end 2.999999 1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -85631,8 +85631,8 @@
 			(uuid "b95984bd-3a01-44e4-8878-7484077d16bd")
 		)
 		(fp_line
-			(start 3.65 1.699999)
-			(end 3.650001 -1.7)
+			(start -3.65 -1.699999)
+			(end -3.650001 1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -85641,8 +85641,8 @@
 			(uuid "1835b28b-621a-4525-a00d-e1e567e2468d")
 		)
 		(fp_line
-			(start -3.65 -1.05)
-			(end -2.999999 -1.7)
+			(start 3.65 1.05)
+			(end 2.999999 1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -85651,8 +85651,8 @@
 			(uuid "c59d22c2-c2e3-47a8-987b-e1e1878b6756")
 		)
 		(fp_line
-			(start -3.65 -1.05)
-			(end -3.65 1.699999)
+			(start 3.65 1.05)
+			(end 3.65 -1.699999)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -85661,8 +85661,8 @@
 			(uuid "0b94e7b8-e46a-452d-8d5f-9d03641c8064")
 		)
 		(fp_line
-			(start -3.65 1.699999)
-			(end 3.65 1.699999)
+			(start 3.65 -1.699999)
+			(end -3.65 -1.699999)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -85672,7 +85672,7 @@
 		)
 		(fp_poly
 			(pts
-				(xy -2.724999 -1.300001) (xy -2.575 -1.5) (xy -2.874999 -1.5)
+				(xy 2.724999 1.300001) (xy 2.575 1.5) (xy 2.874999 1.5)
 			)
 			(stroke
 				(width 0.15)
@@ -85907,8 +85907,8 @@
 			(uuid "37b4d43b-b75e-46c2-9f3d-b06e28f68352")
 		)
 		(fp_line
-			(start -0.8 -1.4)
-			(end -1.6 -0.6)
+			(start 0.8 1.4)
+			(end 1.6 0.6)
 			(stroke
 				(width 0.1)
 				(type default)
@@ -86034,7 +86034,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -0 -0 -0)
+				(xyz 0 0 180)
 			)
 		)
 	)
@@ -86845,7 +86845,7 @@
 		(layer "B.Cu")
 		(uuid "cf3d45db-7d79-4471-ae17-8c3d0e383151")
 		(at 77.712402 81.31031 -23)
-		(descr "RGB LED with integrated controller (https://www.lcsc.com/datasheet/C5149201.pdf)")
+		(descr "SK6812MINI-EA reverse-mount RGB LED (LCSC C5378731). Pads: 1 VDD, 2 DOUT, 3 GND, 4 DIN, not the MINI-E numbering. The cut corner and triangle mark the cut leg = pad 3 GND, not pad 1. Seen from the component side this is the datasheet BOTTOM VIEW (page 4)")
 		(tags "RGB LED NeoPixel Mini addressable")
 		(property "Reference" "D1905"
 			(at -0.000002 2.600004 157)
@@ -86928,8 +86928,8 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -3.650002 1.7)
-			(end 3.649999 1.7)
+			(start 3.650002 -1.7)
+			(end -3.649999 -1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -86938,8 +86938,8 @@
 			(uuid "3719fcc4-3cf3-417c-841a-895ae07b53be")
 		)
 		(fp_line
-			(start -3.650001 -1.05)
-			(end -3.650002 1.7)
+			(start 3.650001 1.05)
+			(end 3.650002 -1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -86948,8 +86948,8 @@
 			(uuid "eb98a675-1212-43a8-b9ba-a722385ec1ba")
 		)
 		(fp_line
-			(start -3.650001 -1.05)
-			(end -3 -1.7)
+			(start 3.650001 1.05)
+			(end 3 1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -86958,8 +86958,8 @@
 			(uuid "cf6c0552-a6cd-4f85-9751-6a5c3f01d1b2")
 		)
 		(fp_line
-			(start 3.649999 1.7)
-			(end 3.649999 -1.7)
+			(start -3.649999 -1.7)
+			(end -3.649999 1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -86968,8 +86968,8 @@
 			(uuid "89abdbfb-e962-4064-b687-d9b224896120")
 		)
 		(fp_line
-			(start 3.649999 -1.7)
-			(end -3 -1.7)
+			(start -3.649999 1.7)
+			(end 3 1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -86979,7 +86979,7 @@
 		)
 		(fp_poly
 			(pts
-				(xy -2.725001 -1.3) (xy -2.575001 -1.500001) (xy -2.875001 -1.500001)
+				(xy 2.725001 1.3) (xy 2.575001 1.500001) (xy 2.875001 1.500001)
 			)
 			(stroke
 				(width 0.15)
@@ -87214,8 +87214,8 @@
 			(uuid "4fb2a991-574e-4404-971d-daee2934710b")
 		)
 		(fp_line
-			(start -0.8 -1.4)
-			(end -1.6 -0.6)
+			(start 0.8 1.4)
+			(end 1.6 0.6)
 			(stroke
 				(width 0.1)
 				(type default)
@@ -87341,7 +87341,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -0 -0 -0)
+				(xyz 0 0 180)
 			)
 		)
 	)
@@ -89298,7 +89298,7 @@
 		(layer "B.Cu")
 		(uuid "d0d4dbb9-b353-498e-ac9e-d114e16c4c7c")
 		(at 77.712402 91.489689 22)
-		(descr "RGB LED with integrated controller (https://www.lcsc.com/datasheet/C5149201.pdf)")
+		(descr "SK6812MINI-EA reverse-mount RGB LED (LCSC C5378731). Pads: 1 VDD, 2 DOUT, 3 GND, 4 DIN, not the MINI-E numbering. The cut corner and triangle mark the cut leg = pad 3 GND, not pad 1. Seen from the component side this is the datasheet BOTTOM VIEW (page 4)")
 		(tags "RGB LED NeoPixel Mini addressable")
 		(property "Reference" "D1903"
 			(at 0.000002 2.600004 202)
@@ -89381,8 +89381,8 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -3.650001 -1.05)
-			(end -3 -1.7)
+			(start 3.650001 1.05)
+			(end 3 1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -89391,8 +89391,8 @@
 			(uuid "fabb97c3-a5be-4b60-a89c-f5f10d74c447")
 		)
 		(fp_line
-			(start -3.650001 -1.05)
-			(end -3.650001 1.699999)
+			(start 3.650001 1.05)
+			(end 3.650001 -1.699999)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -89401,8 +89401,8 @@
 			(uuid "8baa5fa0-a3f6-4605-a9b6-ef2a12d26d82")
 		)
 		(fp_line
-			(start -3.650001 1.699999)
-			(end 3.649999 1.699999)
+			(start 3.650001 -1.699999)
+			(end -3.649999 -1.699999)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -89411,8 +89411,8 @@
 			(uuid "823801e0-986b-4cd0-96db-1671a1748bd2")
 		)
 		(fp_line
-			(start 3.65 -1.7)
-			(end -3 -1.7)
+			(start -3.65 1.7)
+			(end 3 1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -89421,8 +89421,8 @@
 			(uuid "64b51bab-7dc7-4632-b353-bb9fbda88bfc")
 		)
 		(fp_line
-			(start 3.649999 1.699999)
-			(end 3.65 -1.7)
+			(start -3.649999 -1.699999)
+			(end -3.65 1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -89432,7 +89432,7 @@
 		)
 		(fp_poly
 			(pts
-				(xy -2.725 -1.300001) (xy -2.575001 -1.5) (xy -2.874999 -1.5)
+				(xy 2.725 1.300001) (xy 2.575001 1.5) (xy 2.874999 1.5)
 			)
 			(stroke
 				(width 0.15)
@@ -89667,8 +89667,8 @@
 			(uuid "f6fb4c57-e0fe-4789-a076-e10349d606d7")
 		)
 		(fp_line
-			(start -0.8 -1.4)
-			(end -1.6 -0.6)
+			(start 0.8 1.4)
+			(end 1.6 0.6)
 			(stroke
 				(width 0.1)
 				(type default)
@@ -89794,7 +89794,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -0 -0 -0)
+				(xyz 0 0 180)
 			)
 		)
 	)
@@ -89802,7 +89802,7 @@
 		(layer "B.Cu")
 		(uuid "d13a231b-a4ed-4622-9d99-01e545096614")
 		(at 76.7 53.6)
-		(descr "RGB LED with integrated controller (https://www.lcsc.com/datasheet/C5149201.pdf)")
+		(descr "SK6812MINI-EA reverse-mount RGB LED (LCSC C5378731). Pads: 1 VDD, 2 DOUT, 3 GND, 4 DIN, not the MINI-E numbering. The cut corner and triangle mark the cut leg = pad 3 GND, not pad 1. Seen from the component side this is the datasheet BOTTOM VIEW (page 4)")
 		(tags "RGB LED NeoPixel Mini addressable")
 		(property "Reference" "D1804"
 			(at 0 2.6 180)
@@ -89885,8 +89885,8 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -3.65 -1.05)
-			(end -3.65 1.7)
+			(start 3.65 1.05)
+			(end 3.65 -1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -89895,8 +89895,8 @@
 			(uuid "1db2b1ec-00ed-4f99-b907-48f0e848f4ab")
 		)
 		(fp_line
-			(start -3.65 -1.05)
-			(end -3 -1.7)
+			(start 3.65 1.05)
+			(end 3 1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -89905,8 +89905,8 @@
 			(uuid "60d3a3c2-a3e8-4a6f-9306-306f8ce7747b")
 		)
 		(fp_line
-			(start -3.65 1.7)
-			(end 3.65 1.7)
+			(start 3.65 -1.7)
+			(end -3.65 -1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -89915,8 +89915,8 @@
 			(uuid "1e276a65-6d94-4455-a466-bbaba2b32c4c")
 		)
 		(fp_line
-			(start 3.65 -1.7)
-			(end -3 -1.7)
+			(start -3.65 1.7)
+			(end 3 1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -89925,8 +89925,8 @@
 			(uuid "38b41d14-0ae1-46c9-81cf-141a3dc6275a")
 		)
 		(fp_line
-			(start 3.65 1.7)
-			(end 3.65 -1.7)
+			(start -3.65 -1.7)
+			(end -3.65 1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -89936,7 +89936,7 @@
 		)
 		(fp_poly
 			(pts
-				(xy -2.725 -1.3) (xy -2.575 -1.5) (xy -2.875 -1.5)
+				(xy 2.725 1.3) (xy 2.575 1.5) (xy 2.875 1.5)
 			)
 			(stroke
 				(width 0.15)
@@ -90170,8 +90170,8 @@
 			(uuid "e5865094-f8a1-43cf-9c5e-ecf02d7e8ba4")
 		)
 		(fp_line
-			(start -0.8 -1.4)
-			(end -1.6 -0.6)
+			(start 0.8 1.4)
+			(end 1.6 0.6)
 			(stroke
 				(width 0.1)
 				(type default)
@@ -90296,7 +90296,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -0 -0 -0)
+				(xyz 0 0 180)
 			)
 		)
 	)
@@ -92882,7 +92882,7 @@
 		(layer "B.Cu")
 		(uuid "d6fb4dac-7841-446c-b7f7-01c5090c49bf")
 		(at 84.91031 41.312402 -68)
-		(descr "RGB LED with integrated controller (https://www.lcsc.com/datasheet/C5149201.pdf)")
+		(descr "SK6812MINI-EA reverse-mount RGB LED (LCSC C5378731). Pads: 1 VDD, 2 DOUT, 3 GND, 4 DIN, not the MINI-E numbering. The cut corner and triangle mark the cut leg = pad 3 GND, not pad 1. Seen from the component side this is the datasheet BOTTOM VIEW (page 4)")
 		(tags "RGB LED NeoPixel Mini addressable")
 		(property "Reference" "D1807"
 			(at 0.000002 2.600004 112)
@@ -92965,8 +92965,8 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -3.650001 1.7)
-			(end 3.649999 1.7)
+			(start 3.650001 -1.7)
+			(end -3.649999 -1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -92975,8 +92975,8 @@
 			(uuid "c3c2a2f3-7cb4-44f6-b373-884083656b71")
 		)
 		(fp_line
-			(start -3.650001 -1.049999)
-			(end -3.650001 1.7)
+			(start 3.650001 1.049999)
+			(end 3.650001 -1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -92985,8 +92985,8 @@
 			(uuid "642fa29f-21a5-42c2-9185-fe2e33284027")
 		)
 		(fp_line
-			(start -3.650001 -1.049999)
-			(end -3.000001 -1.699998)
+			(start 3.650001 1.049999)
+			(end 3.000001 1.699998)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -92995,8 +92995,8 @@
 			(uuid "f531ac74-897a-4e63-a9f5-e20b7bac838c")
 		)
 		(fp_line
-			(start 3.649999 1.7)
-			(end 3.65 -1.699999)
+			(start -3.649999 -1.7)
+			(end -3.65 1.699999)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -93005,8 +93005,8 @@
 			(uuid "0e2c0c78-5045-470f-b3ce-8100504674dd")
 		)
 		(fp_line
-			(start 3.65 -1.699999)
-			(end -3.000001 -1.699998)
+			(start -3.65 1.699999)
+			(end 3.000001 1.699998)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -93016,7 +93016,7 @@
 		)
 		(fp_poly
 			(pts
-				(xy -2.725 -1.3) (xy -2.575001 -1.5) (xy -2.875001 -1.499999)
+				(xy 2.725 1.3) (xy 2.575001 1.5) (xy 2.875001 1.499999)
 			)
 			(stroke
 				(width 0.15)
@@ -93251,8 +93251,8 @@
 			(uuid "613f67d6-ab74-44f9-9762-b9ba3378c013")
 		)
 		(fp_line
-			(start -0.8 -1.4)
-			(end -1.6 -0.6)
+			(start 0.8 1.4)
+			(end 1.6 0.6)
 			(stroke
 				(width 0.1)
 				(type default)
@@ -93378,7 +93378,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -0 -0 -0)
+				(xyz 0 0 180)
 			)
 		)
 	)
@@ -93586,7 +93586,7 @@
 		(layer "B.Cu")
 		(uuid "d9d16327-b63d-4c91-9519-8051983b4834")
 		(at 84.91031 74.112402 -68)
-		(descr "RGB LED with integrated controller (https://www.lcsc.com/datasheet/C5149201.pdf)")
+		(descr "SK6812MINI-EA reverse-mount RGB LED (LCSC C5378731). Pads: 1 VDD, 2 DOUT, 3 GND, 4 DIN, not the MINI-E numbering. The cut corner and triangle mark the cut leg = pad 3 GND, not pad 1. Seen from the component side this is the datasheet BOTTOM VIEW (page 4)")
 		(tags "RGB LED NeoPixel Mini addressable")
 		(property "Reference" "D1907"
 			(at 0.000002 2.600004 112)
@@ -93669,8 +93669,8 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -3.650001 1.7)
-			(end 3.649999 1.7)
+			(start 3.650001 -1.7)
+			(end -3.649999 -1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -93679,8 +93679,8 @@
 			(uuid "c19f4d92-a8af-4a6f-8ec8-e858babe5970")
 		)
 		(fp_line
-			(start -3.650001 -1.049999)
-			(end -3.650001 1.7)
+			(start 3.650001 1.049999)
+			(end 3.650001 -1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -93689,8 +93689,8 @@
 			(uuid "bbe40253-7ffb-45b8-9a83-dfd59b11fcf3")
 		)
 		(fp_line
-			(start -3.650001 -1.049999)
-			(end -3.000001 -1.699998)
+			(start 3.650001 1.049999)
+			(end 3.000001 1.699998)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -93699,8 +93699,8 @@
 			(uuid "67f91efa-7410-47b9-84c4-64f8e596ad0e")
 		)
 		(fp_line
-			(start 3.649999 1.7)
-			(end 3.65 -1.699999)
+			(start -3.649999 -1.7)
+			(end -3.65 1.699999)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -93709,8 +93709,8 @@
 			(uuid "319fb626-83b7-402c-995f-b5471b65b21c")
 		)
 		(fp_line
-			(start 3.65 -1.699999)
-			(end -3.000001 -1.699998)
+			(start -3.65 1.699999)
+			(end 3.000001 1.699998)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -93720,7 +93720,7 @@
 		)
 		(fp_poly
 			(pts
-				(xy -2.725 -1.3) (xy -2.575001 -1.5) (xy -2.875001 -1.499999)
+				(xy 2.725 1.3) (xy 2.575001 1.5) (xy 2.875001 1.499999)
 			)
 			(stroke
 				(width 0.15)
@@ -93955,8 +93955,8 @@
 			(uuid "e167185c-0fd2-4032-885f-dcfdbeb801df")
 		)
 		(fp_line
-			(start -0.8 -1.4)
-			(end -1.6 -0.6)
+			(start 0.8 1.4)
+			(end 1.6 0.6)
 			(stroke
 				(width 0.1)
 				(type default)
@@ -94082,7 +94082,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -0 -0 -0)
+				(xyz 0 0 180)
 			)
 		)
 	)
@@ -94090,7 +94090,7 @@
 		(layer "B.Cu")
 		(uuid "d9d6193c-f8d7-4d92-89cc-132311edb062")
 		(at 84.91031 65.887597 67)
-		(descr "RGB LED with integrated controller (https://www.lcsc.com/datasheet/C5149201.pdf)")
+		(descr "SK6812MINI-EA reverse-mount RGB LED (LCSC C5378731). Pads: 1 VDD, 2 DOUT, 3 GND, 4 DIN, not the MINI-E numbering. The cut corner and triangle mark the cut leg = pad 3 GND, not pad 1. Seen from the component side this is the datasheet BOTTOM VIEW (page 4)")
 		(tags "RGB LED NeoPixel Mini addressable")
 		(property "Reference" "D1801"
 			(at -0.000002 2.600004 247)
@@ -94173,8 +94173,8 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -3.65 -1.05)
-			(end -3 -1.700002)
+			(start 3.65 1.05)
+			(end 3 1.700002)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -94183,8 +94183,8 @@
 			(uuid "af351f2a-0397-48db-858b-36658b3bec1f")
 		)
 		(fp_line
-			(start -3.65 -1.05)
-			(end -3.65 1.699999)
+			(start 3.65 1.05)
+			(end 3.65 -1.699999)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -94193,8 +94193,8 @@
 			(uuid "d2207aff-8c6d-4f6b-9aa9-8648519d253b")
 		)
 		(fp_line
-			(start 3.65 -1.7)
-			(end -3 -1.700002)
+			(start -3.65 1.7)
+			(end 3 1.700002)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -94203,8 +94203,8 @@
 			(uuid "101c7be5-b03c-470c-a8aa-23dcaba68b56")
 		)
 		(fp_line
-			(start -3.65 1.699999)
-			(end 3.65 1.699999)
+			(start 3.65 -1.699999)
+			(end -3.65 -1.699999)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -94213,8 +94213,8 @@
 			(uuid "79b9f471-cdd5-4a8c-8eb9-d50cafe1eaee")
 		)
 		(fp_line
-			(start 3.65 1.699999)
-			(end 3.65 -1.7)
+			(start -3.65 -1.699999)
+			(end -3.65 1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -94224,7 +94224,7 @@
 		)
 		(fp_poly
 			(pts
-				(xy -2.725 -1.3) (xy -2.575 -1.500001) (xy -2.875 -1.500001)
+				(xy 2.725 1.3) (xy 2.575 1.500001) (xy 2.875 1.500001)
 			)
 			(stroke
 				(width 0.15)
@@ -94459,8 +94459,8 @@
 			(uuid "3f62ee82-6743-40e4-8a7b-b819bc127439")
 		)
 		(fp_line
-			(start -0.8 -1.4)
-			(end -1.6 -0.6)
+			(start 0.8 1.4)
+			(end 1.6 0.6)
 			(stroke
 				(width 0.1)
 				(type default)
@@ -94586,7 +94586,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -0 -0 -0)
+				(xyz 0 0 180)
 			)
 		)
 	)
@@ -100210,7 +100210,7 @@
 		(layer "B.Cu")
 		(uuid "eff576f8-e1c6-42d8-8a20-72aaebb028ca")
 		(at 102.287597 91.489689 157)
-		(descr "RGB LED with integrated controller (https://www.lcsc.com/datasheet/C5149201.pdf)")
+		(descr "SK6812MINI-EA reverse-mount RGB LED (LCSC C5378731). Pads: 1 VDD, 2 DOUT, 3 GND, 4 DIN, not the MINI-E numbering. The cut corner and triangle mark the cut leg = pad 3 GND, not pad 1. Seen from the component side this is the datasheet BOTTOM VIEW (page 4)")
 		(tags "RGB LED NeoPixel Mini addressable")
 		(property "Reference" "D1913"
 			(at -0.000002 2.600004 337)
@@ -100293,8 +100293,8 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start 3.650002 -1.7)
-			(end -2.999999 -1.7)
+			(start -3.650002 1.7)
+			(end 2.999999 1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -100303,8 +100303,8 @@
 			(uuid "753a08ea-8fc1-4c4e-ba17-2208188a54fc")
 		)
 		(fp_line
-			(start 3.65 1.7)
-			(end 3.650002 -1.7)
+			(start -3.65 -1.7)
+			(end -3.650002 1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -100313,8 +100313,8 @@
 			(uuid "6456bb68-3b54-4360-b947-5096c5f811a7")
 		)
 		(fp_line
-			(start -3.65 -1.049999)
-			(end -2.999999 -1.7)
+			(start 3.65 1.049999)
+			(end 2.999999 1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -100323,8 +100323,8 @@
 			(uuid "95d7591a-ce6a-4c45-a75b-6758a6c8a0f8")
 		)
 		(fp_line
-			(start -3.65 -1.049999)
-			(end -3.649999 1.7)
+			(start 3.65 1.049999)
+			(end 3.649999 -1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -100333,8 +100333,8 @@
 			(uuid "78cdc40b-223f-4eea-994b-7067556a30f7")
 		)
 		(fp_line
-			(start -3.649999 1.7)
-			(end 3.65 1.7)
+			(start 3.649999 -1.7)
+			(end -3.65 -1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -100344,7 +100344,7 @@
 		)
 		(fp_poly
 			(pts
-				(xy -2.725 -1.3) (xy -2.575 -1.5) (xy -2.874999 -1.5)
+				(xy 2.725 1.3) (xy 2.575 1.5) (xy 2.874999 1.5)
 			)
 			(stroke
 				(width 0.15)
@@ -100579,8 +100579,8 @@
 			(uuid "385b17f9-eb1f-41ef-bcac-140fa9677ba3")
 		)
 		(fp_line
-			(start -0.8 -1.4)
-			(end -1.6 -0.6)
+			(start 0.8 1.4)
+			(end 1.6 0.6)
 			(stroke
 				(width 0.1)
 				(type default)
@@ -100706,7 +100706,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -0 -0 -0)
+				(xyz 0 0 180)
 			)
 		)
 	)
@@ -100914,7 +100914,7 @@
 		(layer "B.Cu")
 		(uuid "f20cce82-ff95-424a-abe0-47dfa417477c")
 		(at 77.712402 58.689689 22)
-		(descr "RGB LED with integrated controller (https://www.lcsc.com/datasheet/C5149201.pdf)")
+		(descr "SK6812MINI-EA reverse-mount RGB LED (LCSC C5378731). Pads: 1 VDD, 2 DOUT, 3 GND, 4 DIN, not the MINI-E numbering. The cut corner and triangle mark the cut leg = pad 3 GND, not pad 1. Seen from the component side this is the datasheet BOTTOM VIEW (page 4)")
 		(tags "RGB LED NeoPixel Mini addressable")
 		(property "Reference" "D1803"
 			(at 0.000002 2.600004 202)
@@ -100997,8 +100997,8 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -3.650001 -1.05)
-			(end -3 -1.7)
+			(start 3.650001 1.05)
+			(end 3 1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -101007,8 +101007,8 @@
 			(uuid "ee4d28a3-49a8-4852-ace2-4763c83257df")
 		)
 		(fp_line
-			(start -3.650001 -1.05)
-			(end -3.650001 1.699999)
+			(start 3.650001 1.05)
+			(end 3.650001 -1.699999)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -101017,8 +101017,8 @@
 			(uuid "6a322a9f-92a9-4f10-ab82-ced74a286ed9")
 		)
 		(fp_line
-			(start -3.650001 1.699999)
-			(end 3.649999 1.699999)
+			(start 3.650001 -1.699999)
+			(end -3.649999 -1.699999)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -101027,8 +101027,8 @@
 			(uuid "cdfdd2dd-9192-46cf-85ca-d3f19e9a40aa")
 		)
 		(fp_line
-			(start 3.65 -1.7)
-			(end -3 -1.7)
+			(start -3.65 1.7)
+			(end 3 1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -101037,8 +101037,8 @@
 			(uuid "135918e9-c2f8-4c93-ac0c-d1a99709552e")
 		)
 		(fp_line
-			(start 3.649999 1.699999)
-			(end 3.65 -1.7)
+			(start -3.649999 -1.699999)
+			(end -3.65 1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -101048,7 +101048,7 @@
 		)
 		(fp_poly
 			(pts
-				(xy -2.725 -1.300001) (xy -2.575001 -1.5) (xy -2.874999 -1.5)
+				(xy 2.725 1.300001) (xy 2.575001 1.5) (xy 2.874999 1.5)
 			)
 			(stroke
 				(width 0.15)
@@ -101283,8 +101283,8 @@
 			(uuid "863338d5-d6bf-48c9-be5f-a0a2e2e1bcdc")
 		)
 		(fp_line
-			(start -0.8 -1.4)
-			(end -1.6 -0.6)
+			(start 0.8 1.4)
+			(end 1.6 0.6)
 			(stroke
 				(width 0.1)
 				(type default)
@@ -101410,7 +101410,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -0 -0 -0)
+				(xyz 0 0 180)
 			)
 		)
 	)
@@ -102405,7 +102405,7 @@
 		(layer "B.Cu")
 		(uuid "f68e3d17-ff1c-46f3-afdd-6ef3ccc94240")
 		(at 103.3 86.4 179.5)
-		(descr "RGB LED with integrated controller (https://www.lcsc.com/datasheet/C5149201.pdf)")
+		(descr "SK6812MINI-EA reverse-mount RGB LED (LCSC C5378731). Pads: 1 VDD, 2 DOUT, 3 GND, 4 DIN, not the MINI-E numbering. The cut corner and triangle mark the cut leg = pad 3 GND, not pad 1. Seen from the component side this is the datasheet BOTTOM VIEW (page 4)")
 		(tags "RGB LED NeoPixel Mini addressable")
 		(property "Reference" "D1912"
 			(at 0 2.6 359.5)
@@ -102488,8 +102488,8 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start 3.65 -1.7)
-			(end -2.999999 -1.699999)
+			(start -3.65 1.7)
+			(end 2.999999 1.699999)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -102498,8 +102498,8 @@
 			(uuid "2457a52a-b70a-4b5a-a42f-6ab9226e763d")
 		)
 		(fp_line
-			(start 3.650001 1.700001)
-			(end 3.65 -1.7)
+			(start -3.650001 -1.700001)
+			(end -3.65 1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -102508,8 +102508,8 @@
 			(uuid "d0fb513e-d3ac-4b0e-86c0-15a8728ade9c")
 		)
 		(fp_line
-			(start -3.65 -1.049999)
-			(end -2.999999 -1.699999)
+			(start 3.65 1.049999)
+			(end 2.999999 1.699999)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -102518,8 +102518,8 @@
 			(uuid "323bf984-9429-4867-bb0e-e12987ad9a8c")
 		)
 		(fp_line
-			(start -3.65 -1.049999)
-			(end -3.649999 1.700001)
+			(start 3.65 1.049999)
+			(end 3.649999 -1.700001)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -102528,8 +102528,8 @@
 			(uuid "f295082c-6c64-44fa-916c-62eb1cfc8c24")
 		)
 		(fp_line
-			(start -3.649999 1.700001)
-			(end 3.650001 1.700001)
+			(start 3.649999 -1.700001)
+			(end -3.650001 -1.700001)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -102539,7 +102539,7 @@
 		)
 		(fp_poly
 			(pts
-				(xy -2.724999 -1.3) (xy -2.574999 -1.499999) (xy -2.874999 -1.499999)
+				(xy 2.724999 1.3) (xy 2.574999 1.499999) (xy 2.874999 1.499999)
 			)
 			(stroke
 				(width 0.15)
@@ -102774,8 +102774,8 @@
 			(uuid "8322df50-98c5-4cf3-b296-713ad4765d8a")
 		)
 		(fp_line
-			(start -0.8 -1.4)
-			(end -1.6 -0.6)
+			(start 0.8 1.4)
+			(end 1.6 0.6)
 			(stroke
 				(width 0.1)
 				(type default)
@@ -102901,7 +102901,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -0 -0 -0)
+				(xyz 0 0 180)
 			)
 		)
 	)
@@ -104727,7 +104727,7 @@
 		(layer "B.Cu")
 		(uuid "fc712e1c-ff80-4228-a914-a0c037a8b116")
 		(at 99.40452 95.80452 134.5)
-		(descr "RGB LED with integrated controller (https://www.lcsc.com/datasheet/C5149201.pdf)")
+		(descr "SK6812MINI-EA reverse-mount RGB LED (LCSC C5378731). Pads: 1 VDD, 2 DOUT, 3 GND, 4 DIN, not the MINI-E numbering. The cut corner and triangle mark the cut leg = pad 3 GND, not pad 1. Seen from the component side this is the datasheet BOTTOM VIEW (page 4)")
 		(tags "RGB LED NeoPixel Mini addressable")
 		(property "Reference" "D1914"
 			(at -0.000001 2.600006 314.5)
@@ -104810,8 +104810,8 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start 3.650001 -1.7)
-			(end -3 -1.7)
+			(start -3.650001 1.7)
+			(end 3 1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -104820,8 +104820,8 @@
 			(uuid "06044e3f-93eb-4a63-ad56-dbb8e8943e29")
 		)
 		(fp_line
-			(start 3.65 1.7)
-			(end 3.650001 -1.7)
+			(start -3.65 -1.7)
+			(end -3.650001 1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -104830,8 +104830,8 @@
 			(uuid "2648f200-38c6-4465-94ad-ae51b82d0172")
 		)
 		(fp_line
-			(start -3.65 -1.05)
-			(end -3 -1.7)
+			(start 3.65 1.05)
+			(end 3 1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -104840,8 +104840,8 @@
 			(uuid "28776e73-02ad-47e9-bc49-7f86ccb2ce82")
 		)
 		(fp_line
-			(start -3.65 -1.05)
-			(end -3.649999 1.7)
+			(start 3.65 1.05)
+			(end 3.649999 -1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -104850,8 +104850,8 @@
 			(uuid "16eb7146-063b-4e34-86d0-202727b7aa40")
 		)
 		(fp_line
-			(start -3.649999 1.7)
-			(end 3.65 1.7)
+			(start 3.649999 -1.7)
+			(end -3.65 -1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -104861,7 +104861,7 @@
 		)
 		(fp_poly
 			(pts
-				(xy -2.725 -1.3) (xy -2.574999 -1.5) (xy -2.874999 -1.5)
+				(xy 2.725 1.3) (xy 2.574999 1.5) (xy 2.874999 1.5)
 			)
 			(stroke
 				(width 0.15)
@@ -105096,8 +105096,8 @@
 			(uuid "6c03480b-107c-47c4-86cc-ba691c663ccd")
 		)
 		(fp_line
-			(start -0.8 -1.4)
-			(end -1.6 -0.599999)
+			(start 0.8 1.4)
+			(end 1.6 0.599999)
 			(stroke
 				(width 0.1)
 				(type default)
@@ -105223,7 +105223,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -0 -0 -0)
+				(xyz 0 0 180)
 			)
 		)
 	)
@@ -106128,7 +106128,7 @@
 		(layer "B.Cu")
 		(uuid "ff229690-e84e-45b6-a426-e2423eae6a52")
 		(at 95.089689 74.112402 -113)
-		(descr "RGB LED with integrated controller (https://www.lcsc.com/datasheet/C5149201.pdf)")
+		(descr "SK6812MINI-EA reverse-mount RGB LED (LCSC C5378731). Pads: 1 VDD, 2 DOUT, 3 GND, 4 DIN, not the MINI-E numbering. The cut corner and triangle mark the cut leg = pad 3 GND, not pad 1. Seen from the component side this is the datasheet BOTTOM VIEW (page 4)")
 		(tags "RGB LED NeoPixel Mini addressable")
 		(property "Reference" "D1909"
 			(at -0.000002 2.600004 67)
@@ -106211,8 +106211,8 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start 3.649999 1.7)
-			(end 3.65 -1.699999)
+			(start -3.649999 -1.7)
+			(end -3.65 1.699999)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -106221,8 +106221,8 @@
 			(uuid "5a722ed5-b483-475c-9965-78295de8e715")
 		)
 		(fp_line
-			(start -3.65 1.7)
-			(end 3.649999 1.7)
+			(start 3.65 -1.7)
+			(end -3.649999 -1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -106231,8 +106231,8 @@
 			(uuid "2a691199-4f8e-4345-8443-3c74248f324a")
 		)
 		(fp_line
-			(start 3.65 -1.699999)
-			(end -3 -1.699999)
+			(start -3.65 1.699999)
+			(end 3 1.699999)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -106241,8 +106241,8 @@
 			(uuid "491133a0-c9ea-42f4-b11a-6f014300fd7f")
 		)
 		(fp_line
-			(start -3.650001 -1.049999)
-			(end -3.65 1.7)
+			(start 3.650001 1.049999)
+			(end 3.65 -1.7)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -106251,8 +106251,8 @@
 			(uuid "cd0460cb-5018-4843-a694-e9673642e4a8")
 		)
 		(fp_line
-			(start -3.650001 -1.049999)
-			(end -3 -1.699999)
+			(start 3.650001 1.049999)
+			(end 3 1.699999)
 			(stroke
 				(width 0.15)
 				(type solid)
@@ -106262,7 +106262,7 @@
 		)
 		(fp_poly
 			(pts
-				(xy -2.725 -1.299999) (xy -2.575001 -1.5) (xy -2.875 -1.5)
+				(xy 2.725 1.299999) (xy 2.575001 1.5) (xy 2.875 1.5)
 			)
 			(stroke
 				(width 0.15)
@@ -106497,8 +106497,8 @@
 			(uuid "08d8e87c-dd0c-452c-bc83-bb88a9bcadaf")
 		)
 		(fp_line
-			(start -0.8 -1.4)
-			(end -1.6 -0.6)
+			(start 0.8 1.4)
+			(end 1.6 0.6)
 			(stroke
 				(width 0.1)
 				(type default)
@@ -106624,7 +106624,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -0 -0 -0)
+				(xyz 0 0 180)
 			)
 		)
 	)

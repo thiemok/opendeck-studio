@@ -3,7 +3,7 @@
 	(generator "pcbnew")
 	(generator_version "10.0")
 	(layer "F.Cu")
-	(descr "RGB LED with integrated controller (https://www.lcsc.com/datasheet/C5149201.pdf)")
+	(descr "SK6812MINI-EA reverse-mount RGB LED (LCSC C5378731). Pads: 1 VDD, 2 DOUT, 3 GND, 4 DIN, not the MINI-E numbering. The cut corner and triangle mark the cut leg = pad 3 GND, not pad 1. Seen from the component side this is the datasheet BOTTOM VIEW (page 4)")
 	(tags "RGB LED NeoPixel Mini addressable")
 	(property "Reference" "REF**"
 		(at 0 -2.6 0)
@@ -58,8 +58,8 @@
 	(attr smd)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
-		(start -3.65 -1.7)
-		(end 3.65 -1.7)
+		(start 3.65 1.7)
+		(end -3.65 1.7)
 		(stroke
 			(width 0.15)
 			(type solid)
@@ -68,8 +68,8 @@
 		(uuid "03a2ae1a-a0d0-432d-88ec-e754b6ba1bf5")
 	)
 	(fp_line
-		(start -3.65 1.05)
-		(end -3.65 -1.7)
+		(start 3.65 -1.05)
+		(end 3.65 1.7)
 		(stroke
 			(width 0.15)
 			(type solid)
@@ -78,8 +78,8 @@
 		(uuid "aa3aaa3c-c7a6-48bb-82ef-336e76379b0d")
 	)
 	(fp_line
-		(start -3.65 1.05)
-		(end -3 1.7)
+		(start 3.65 -1.05)
+		(end 3 -1.7)
 		(stroke
 			(width 0.15)
 			(type solid)
@@ -88,8 +88,8 @@
 		(uuid "73dfe004-3d70-4f93-ab50-c42be7798898")
 	)
 	(fp_line
-		(start 3.65 -1.7)
-		(end 3.65 1.7)
+		(start -3.65 1.7)
+		(end -3.65 -1.7)
 		(stroke
 			(width 0.15)
 			(type solid)
@@ -98,8 +98,8 @@
 		(uuid "0e433606-cf45-408d-8590-356b4db6dfbe")
 	)
 	(fp_line
-		(start 3.65 1.7)
-		(end -3 1.7)
+		(start -3.65 -1.7)
+		(end 3 -1.7)
 		(stroke
 			(width 0.15)
 			(type solid)
@@ -109,7 +109,7 @@
 	)
 	(fp_poly
 		(pts
-			(xy -2.725 1.3) (xy -2.575 1.5) (xy -2.875 1.5)
+			(xy 2.725 -1.3) (xy 2.575 -1.5) (xy 2.875 -1.5)
 		)
 		(stroke
 			(width 0.15)
@@ -343,8 +343,8 @@
 		(uuid "36a66fee-c20e-4b68-a15c-463504b0e0d7")
 	)
 	(fp_line
-		(start -0.8 1.4)
-		(end -1.6 0.6)
+		(start 0.8 -1.4)
+		(end 1.6 -0.6)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -412,7 +412,7 @@
 			(xyz 1 1 1)
 		)
 		(rotate
-			(xyz -0 -0 -0)
+			(xyz 0 0 180)
 		)
 	)
 )
