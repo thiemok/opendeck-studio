@@ -5,16 +5,19 @@ Checklist for ordering the board from JLCPCB with the small parts already fitted
 ## 1. Before ordering
 
 - [x] **The 16 screen connectors are fixed.** Measured on a real ScreenKey on 2026-12-28: connector contact n meets LCD pin n. The keys were also turned so the pictures are upright. Fit one screen first all the same (see below).
-- [ ] The rough case ([THI-91](https://linear.app/thiemos-projects/issue/THI-91)) needs no more board changes, such as extra mounting holes.
+- [x] The rough case ([THI-91](https://linear.app/thiemos-projects/issue/THI-91)) needs no more board changes. Confirmed on 2026-12-29.
 - [ ] In KiCad's PCB editor, zones are refilled and the DRC, with the schematic comparison on, shows only the 22 accepted findings: 16 × hole inside courtyard, 4 × courtyards overlap, 2 × footprint differs from library (U2001, RN101).
 - [ ] `mise run pcb-check` reports nothing beyond those 22. It exits with an error because of them.
 - [ ] The version and date printed on both boards are right.
 - [ ] Everything is committed, so the ordered state can be found again.
 
-## 2. Ask JLC first
+## 2. The panel
 
-- [ ] **Do they assemble this panel?** The deck (300 × 76 mm) and carrier (80 × 43 mm) are two designs joined by breakaway tabs, 300 × 121 mm in an L shape. JLC recommends panels up to 250 × 250 mm for assembly. They say larger ones can be ordered at the customer's risk, because panels can bend or break at the tabs.
-- [ ] **What does it cost?** They charge more for a panel with different designs.
+The deck (300 × 76 mm) and carrier (80 × 43 mm) are two designs joined by four breakaway tabs, 300 × 121 mm in an L shape. We don't ask JLC beforehand; they check the files when we order.
+
+- JLC recommends panels up to 250 × 250 mm for assembly. They say larger ones can be ordered at the customer's risk, because panels can bend or break at the tabs.
+- The tabs are 5 mm wide with five 0.5 mm holes per row, 0.3 mm apart. For an edge of 50–100 mm, JLC suggests [three or four tabs, 3–5 mm wide](https://jlcpcb.com/blog/pcb-mouse-bites), and [at least 0.3 mm between holes](https://jlcpcb.com/blog/mouse-bite-panelization-guide).
+- They charge more for a panel with different designs. Check the price before paying.
 - If they refuse or it costs too much: order the deck and the carrier as two separate boards. A single board may be up to 470 × 500 mm.
 
 ## 3. Make the files
@@ -29,7 +32,7 @@ Position file and part list for assembly:
 
 Don't upload KiCad's own position file. KiCad gives the angles of parts on the back as seen from the front, JLC wants them as seen from the back, and some of JLC's footprints are turned as well. The tool corrects both. It leaves out everything in section 6 and the parts marked "Do not populate", and stops if a part's rotation has never been checked.
 
-- [ ] Look at the finished Gerbers once in KiCad's Gerber viewer or JLC's preview: outline with 2 mm corners, 30 LED cut-outs, 16 flex slots, 12 mounting holes.
+- [ ] Look at the finished Gerbers once in KiCad's Gerber viewer or JLC's preview: outline with 2 mm corners, 30 LED cut-outs, 16 flex slots, 12 mounting holes, four breakaway tabs.
 
 ## 4. Board settings
 
@@ -75,7 +78,7 @@ No M1.2 nuts at the screen flex for the first build. If the flex slips, the plan
 
 ## 7. When the boards arrive
 
-- [ ] Break the carrier off before fitting anything by hand.
+- [ ] Break the carrier off before fitting anything by hand. Hold both boards close to the tabs and bend them back and forth until all four snap. File the edges smooth if needed.
 - [ ] Before connecting power, measure +5V against GND at the test pads on the back (TP101, TP102), and +3V3 against GND at J102. Neither may be a short circuit.
 - [ ] Screw the carrier down before plugging in the ESP32-P4-ETH, which covers two of its holes.
 - [ ] Fit one screen first and test it before connecting the other 15.
