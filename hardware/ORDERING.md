@@ -81,6 +81,7 @@ No M1.2 nuts at the screen flex for the first build. If the flex slips, the plan
 
 ## 7. When the boards arrive
 
+- [ ] JLC adds two rails and two empty filler pieces beside the carrier. Snap the rails off first, along the scored lines at the deck's top edge and the carrier's bottom edge, away from the parts. Then break off the fillers, held to the deck by three 4 mm tabs. Those edges are rougher than the milled ones: file them if the case is tight.
 - [ ] Break the carrier off before fitting anything by hand. Hold both boards close to the tabs and bend them back and forth until all four snap. File the edges smooth if needed.
 - [ ] Before connecting power, measure +5V against GND at the test pads on the back (TP101, TP102), and +3V3 against GND at J102. Neither may be a short circuit.
 - [ ] Screw the carrier down before plugging in the ESP32-P4-ETH, which covers two of its holes.
