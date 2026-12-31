@@ -2330,7 +2330,7 @@
 				)
 			)
 		)
-		(property "Description" "Main-board end of the ESP32-P4-ETH link: 2x20 2.54 mm SMD box header (XFCN BH254VS-40P), P4-ETH pin n on position n; positions 21/22/39 +5V, 30/37 +3V3, 19/20/24 GND double the supply wiring"
+		(property "Description" "Main-board end of the ESP32-P4-ETH link: 2x20 2.54 mm SMD box header (XFCN BH254VS-40P), P4-ETH pin n on position n, except GPIO17 (P4 pin 5) on 19 and GPIO2 (P4 pin 15) on 23; positions 21/22/39 +5V, 30/37 +3V3, 5/15/20/24 GND double the supply wiring"
 			(at -0.508 -30.988 0)
 			(show_name no)
 			(do_not_autoplace no)

@@ -3352,7 +3352,7 @@
 		)
 		(uuid "36490a7d-bda4-45e2-8d14-2cd6902d89ef")
 	)
-	(text "ESP32-P4-ETH carrier (breakaway). U2001 pin n goes to J2001 position n; the positions of the P4's unused pins\n(19-22, 24, 30, 37, 39) carry extra +5V, +3V3 and GND. Supplies here are the carrier's own nets, joined to the\nmain board only through the ribbon cable."
+	(text "ESP32-P4-ETH carrier (breakaway). U2001 pin n goes to J2001 position n, except GPIO17 (pin 5) on 19 and GPIO2\n(pin 15) on 23. Positions 5, 15, 20-22, 24, 30, 37 and 39 carry extra +5V, +3V3 and GND. Supplies here are\nthe carrier's own nets, joined to the main board only through the ribbon cable."
 		(exclude_from_sim no)
 		(at 76.2 66.04 0)
 		(effects
