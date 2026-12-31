@@ -1,0 +1,33 @@
+(version 1)
+
+# JLCPCB limits for a 4-layer, 1 oz board, from
+# https://jlcpcb.com/capabilities/pcb-capabilities (checked 2026-12-23).
+# Limits that Board Setup > Constraints already covers are not repeated here.
+
+# "Pad Hole-to-Hole Spacing" 0.45 mm. Via to via is 0.2 mm, covered by Constraints.
+# The holes inside one breakaway tab are close together on purpose.
+(rule "JLC pad hole to hole"
+	(condition "A.Type == 'Pad' && !(A.memberOfFootprint('MB*') && B.memberOfFootprint('MB*'))")
+	(constraint hole_to_hole (min 0.45mm)))
+
+# "PTH to Track" 0.28 mm minimum, "Inner layer PTH pad hole to copper" 0.3 mm.
+# 0.3 mm on every layer covers both.
+(rule "JLC plated pad hole to copper"
+	(condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole'")
+	(constraint hole_clearance (min 0.3mm)))
+
+# "PTH annular ring", multilayer 1 oz: 0.20 mm recommended, 0.15 mm absolute minimum.
+(rule "JLC plated pad annular ring"
+	(condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole'")
+	(constraint annular_width (min 0.2mm)))
+
+# Our own rule, not JLC's: copper stays away from the holes where the boards snap apart.
+(rule "Copper away from the breakaway tabs"
+	(condition "A.memberOfFootprint('MB*') && B.Type != 'Pad'")
+	(constraint hole_clearance (min 0.8mm)))
+
+# Our own rule: an open via hole in a solder pad pulls solder away from the part.
+# U102 is left out, its ground pad has thermal vias on purpose.
+(rule "Via hole clear of solder pads"
+	(condition "A.Type == 'Via' && B.Type == 'Pad' && B.Pad_Type == 'SMD' && !B.memberOfFootprint('U102')")
+	(constraint physical_hole_clearance (min 0.1mm)))

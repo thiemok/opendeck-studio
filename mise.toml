@@ -23,3 +23,15 @@ run = "uv run --locked case"
 description = "Run the case-model tests"
 dir = "{{config_root}}/cad"
 run = "uv run --locked pytest"
+
+[tasks.pcb-check]
+description = "Run KiCad's electrical and design rule checks on hardware/ (reports in hardware/.work/reports/)"
+run = "{{config_root}}/tools/kicad/pcb-check"
+
+[tasks.kicad-tools-test]
+description = "Test the KiCad helper tools (MCP allowlist, JLC files)"
+run = "node --test {{config_root}}/tools/kicad/guard.test.ts {{config_root}}/tools/kicad/jlc.test.ts"
+
+[tasks.jlc-files]
+description = "Write the position file and part list for JLC assembly to hardware/.work/jlc/"
+run = "node {{config_root}}/tools/kicad/jlc-files.ts"

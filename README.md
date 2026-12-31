@@ -6,6 +6,8 @@ Current phase: proof of concept with off-the-shelf parts (two ST7735 LCD keys, a
 
 Case models (the THI-82 desk mock-ups so far) are built from parameters in [`cad/`](cad/README.md).
 
+The deck PCB is designed in KiCad in [`hardware/`](hardware/README.md).
+
 The requirements and stage plan are in [`docs/plans/2026-11-13-1722-feat-companion-network-deck-poc-plan.md`](docs/plans/2026-11-13-1722-feat-companion-network-deck-poc-plan.md).
 
 | Stage | Goal |

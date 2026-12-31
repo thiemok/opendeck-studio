@@ -17,6 +17,14 @@
         "COMPANION_SNAPSHOT_DIR": "tools/fake-deck/out/companion-mcp/snapshots",
         "COMPANION_PRESET_DIR": "tools/fake-deck/out/companion-mcp/presets"
       }
+    },
+    "kicad": {
+      "command": "tools/kicad/mcp-server",
+      "args": []
+    },
+    "pcbparts": {
+      "type": "http",
+      "url": "https://pcbparts.dev/mcp"
     }
   }
 }
