@@ -12,6 +12,8 @@
 /cad/out/
 /cad/.venv/
 /cad/**/__pycache__/
+# Makers' 3D models without a stated licence, kept locally only
+/cad/models/
 
 # KiCad (hardware/): tool scratch, backups and per-user state
 /hardware/.work/
