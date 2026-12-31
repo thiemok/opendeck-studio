@@ -68,13 +68,13 @@ Quantities are for one deck.
 |---|---|---|---|
 | Kailh Choc hotswap socket CPG135001S30 (C5333465) | 16 | SW201–SW1701, back | JLC had none in stock, and it needs Standard assembly. SW1401: solder the pad beside C102 from the far side, they are only 0.6 mm apart, and check for a bridge |
 | Encoder EC11E183440C (C370986) | 3 | SW1801, SW1901, SW103, front | Solder the two wide side tabs too |
-| Push button TS-1187A (C318884) | 2 | SW101, SW102, front | |
-| Female pin header 1×20, 2.54 mm | 2 | U2001 on the carrier | The ESP32-P4-ETH plugs in here. Don't solder it flat: parts under its network jack would hit the board. Height still to be chosen |
+| Push button TS-1187A (C318884), or Alps SKQGABE010 from EU shops (Mouser) | 2 | SW101, SW102, front | The Alps part fits the same pads: 5.2 × 5.2 × 1.5 mm, 160 gf, leads 6.4 mm tip to tip and 3.7 mm apart, pins 1–2 and 3–4 joined across the long side (checked 2026-12-31 against both drawings) |
+| Female pin header 1×20, 2.54 mm | 2 | U2001 on the carrier | The ESP32-P4-ETH plugs in here. Don't solder it flat: parts under its network jack would hit the board. A standard 8.5 mm high header is enough: under the P4 there are only R2001–R2004 (0603) and the head of the H5 screw |
 | Pin header 1×6, 2.54 mm | 1 | J102, back | Optional, spare pins |
 | ESP32-P4-ETH | 1 | Carrier | |
 | 40-way ribbon cable, 2.54 mm, 2×20 socket at both ends | 1 | J103 to J2001 | Wired 1:1, pin 1 to pin 1. Length depends on the case |
 | ScreenKey with Kailh Choc V2 switch | 16 | | |
-| OLED board and STEMMA QT cable | 1 each | J101 | |
+| OLED board and STEMMA QT cable | 1 each | J101 | Adafruit #938 (1.3", SSD1306) plugs in with a plain STEMMA QT cable (e.g. Adafruit 4210, 100 mm). The HS13L03W2C01 (C7465997, SH1106) needs a STEMMA QT to female-socket cable, wired by the labels on the module. The firmware driver and the case differ between the two: #938 board 35.6 × 33 mm, holes 30.5 × 28 mm apart, Ø2.5 |
 | M2.5 screws | 12 | Mounting holes | Length depends on the case. The four between the lower keys need flat heads, at most 2.1 mm high, or a pressed keycap hits them |
 
 No M1.2 nuts at the screen flex for the first build. If the flex slips, the plan is a 3D-printed part glued in its place.
